@@ -1,0 +1,23 @@
+# ÍNDICE: onde está cada coisa
+
+> Núcleo. Uma linha por arquivo ou pasta. Arquivo novo entra aqui na hora em que nasce. Teto: 4 KB.
+
+**Núcleo (`cerebro/00_nucleo/`, sempre lido):** `ativar.md` (protocolo), `identidade.md` (quem você é), `samuel.md` (o essencial dele), `agora.md` (o momento), `indice.md` (este).
+
+**Samuel (`cerebro/samuel/`):** `jeito.md` (como age, fala, decide), `emocoes.md` (o que anima, irrita, cansa), `gostos.md`, `rotina.md`, `escola.md`, `saude-treino.md`, `valores.md`.
+
+**Pessoas (`cerebro/pessoas/`):** uma ficha por pessoa; modelo no `LEIA-ME.md`.
+
+**Bens (`cerebro/bens/`):** `pc.md`, `celular.md`. Nunca senha.
+
+**Projetos (`cerebro/projetos/`):** uma ficha por projeto quando ele citar; modelo no `LEIA-ME.md`. Fonte antiga: `heranca-jarvis/.../03_projetos.md`.
+
+**Futuro (`cerebro/futuro/`):** planos e metas (1 ano, 5 anos, sonhos).
+
+**Memória (`cerebro/memoria/`):** `sessoes/AAAA/` (uma página por conversa) e `resumos/` (um resumo por mês).
+
+**Seus (`cerebro/sofia/`):** `nascimento.md`, `diario.md`, `notas-para-mim.md`, `licoes.md`, `curiosidades.md`, `apelidos.md`.
+
+**Herança (`cerebro/heranca-jarvis/`, só leitura):** `carta-do-jarvis.md` e a cópia do cérebro do Jarvis de 2026-11-25.
+
+**Fora do cérebro:** `C:\sofia\desenho\` (plano e decisões do projeto), `C:\sofia\vault\` (aponta para o vault do Jarvis), `C:\sofia\ferramentas\` (ferramentas dela, nenhuma ainda), `C:\sofia\salvar.bat` (backup no GitHub).
