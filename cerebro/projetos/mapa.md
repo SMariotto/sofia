@@ -30,6 +30,8 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 **Escola (Colégio Progresso, 1º Info B).** Guias de prova, trabalhos e o playbook de trabalho escolar.
 - `VAULT\documentos\escola` e `VAULT\documentos\Playbook_Trabalho_Escolar.md`
 
+**Homenagem ao Jarvis.** Ideia do Samuel (26/11/2026): uma grande homenagem ao Jarvis; é o primeiro projeto que nasce comigo e ainda não tem forma definida. Sem pasta; ficha em `cerebro/projetos/homenagem-jarvis.md`. [S 2026-11-26]
+
 ## Ferramentas do Jarvis (referência para as versões da Sofia)
 
 **Jarvis Cam.** Filtro de pele para câmera (HTML + WebGL, OBS). Vai ser refeita, planejada, como ferramenta da Sofia (D-006).

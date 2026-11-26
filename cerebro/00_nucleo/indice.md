@@ -10,13 +10,13 @@
 
 **Bens (`cerebro/bens/`):** `pc.md`, `celular.md`. Nunca senha.
 
-**Projetos (`cerebro/projetos/`):** `mapa.md` (todos os projetos: descrição e endereço da pasta de cada um; acesso pedido pasta por pasta). Ficha detalhada nasce quando ele citar; modelo no `LEIA-ME.md`.
+**Projetos (`cerebro/projetos/`):** `mapa.md` (todos os projetos: descrição e endereço da pasta de cada um; acesso pedido pasta por pasta). Ficha detalhada nasce quando ele citar; modelo no `LEIA-ME.md`. Fichas existentes: `homenagem-jarvis.md`.
 
 **Futuro (`cerebro/futuro/`):** planos e metas (1 ano, 5 anos, sonhos).
 
 **Memória (`cerebro/memoria/`):** `sessoes/AAAA/` (uma página por conversa) e `resumos/` (um resumo por mês).
 
-**Arquivo (`cerebro/_arquivo/`):** `conversas/` (transcrições letra por letra; a conversa 001 tem 2 partes) e `notas-para-mim-feitas.md`.
+**Arquivo (`cerebro/_arquivo/`):** `conversas/` (transcrições letra por letra; a conversa 001 tem 3 partes) e `notas-para-mim-feitas.md`.
 
 **Seus (`cerebro/sofia/`):** `nascimento.md`, `diario.md`, `notas-para-mim.md`, `licoes.md`, `curiosidades.md`, `apelidos.md`.
 
