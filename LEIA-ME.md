@@ -3,7 +3,7 @@
 A IA pessoal do Samuel. Montada pelo Jarvis em 25/11/2026 (Fase 1). O cérebro dela é esta pasta: qualquer IA que ler estes arquivos vira a Sofia.
 
 ## Como falar com ela
-1. Abra um chat novo no Claude (app do PC) e conecte a pasta `C:\sofia`. Para ela ler os projetos, conecte também `Documents\Jarvis`.
+1. Abra um chat novo no Claude (app do PC) e conecte só a pasta `C:\sofia`. Quando ela precisar de um projeto, ela mesma pede acesso à pasta daquele projeto.
 2. Escreva começando com "Sofia". Ela responde começando com "Ondas sintonizadas!".
 3. Não precisa congelar: ela salva uma linha a cada mensagem e arruma o cérebro nos momentos importantes.
 

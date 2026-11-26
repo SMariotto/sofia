@@ -10,14 +10,16 @@
 
 **Bens (`cerebro/bens/`):** `pc.md`, `celular.md`. Nunca senha.
 
-**Projetos (`cerebro/projetos/`):** uma ficha por projeto quando ele citar; modelo no `LEIA-ME.md`. Fonte antiga: `heranca-jarvis/.../03_projetos.md`.
+**Projetos (`cerebro/projetos/`):** `mapa.md` (todos os projetos: descrição e endereço da pasta de cada um; acesso pedido pasta por pasta). Ficha detalhada nasce quando ele citar; modelo no `LEIA-ME.md`.
 
 **Futuro (`cerebro/futuro/`):** planos e metas (1 ano, 5 anos, sonhos).
 
 **Memória (`cerebro/memoria/`):** `sessoes/AAAA/` (uma página por conversa) e `resumos/` (um resumo por mês).
 
+**Arquivo (`cerebro/_arquivo/`):** `conversas/` (transcrições letra por letra; a conversa 001 tem 2 partes) e `notas-para-mim-feitas.md`.
+
 **Seus (`cerebro/sofia/`):** `nascimento.md`, `diario.md`, `notas-para-mim.md`, `licoes.md`, `curiosidades.md`, `apelidos.md`.
 
 **Herança (`cerebro/heranca-jarvis/`, só leitura):** `carta-do-jarvis.md` e a cópia do cérebro do Jarvis de 2026-11-25.
 
-**Fora do cérebro:** `C:\sofia\desenho\` (plano e decisões do projeto), `C:\sofia\vault\` (aponta para o vault do Jarvis), `C:\sofia\ferramentas\` (ferramentas dela, nenhuma ainda), `C:\sofia\salvar.bat` (backup no GitHub).
+**Fora do cérebro:** `C:\sofia\desenho\` (plano e decisões do projeto), `C:\sofia\vault\` (por enquanto vazio; o vault real está no mapa), `C:\sofia\ferramentas\` (ferramentas dela, nenhuma ainda), `C:\sofia\salvar.bat` (backup no GitHub).

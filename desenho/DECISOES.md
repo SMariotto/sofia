@@ -46,3 +46,4 @@
 | D-039 | 25/11/2026 | Comandos são exemplos, não frases exatas: ela entende a intenção do Samuel do jeito que ele falar. | K7 |  |
 | D-040 | 25/11/2026 | Permissões no PC: níveis 0 a 3 e a lista do "nunca" como propostos. | K8 |  |
 | D-041 | 25/11/2026 | A Sofia mora em `C:\sofia` (não em `Documents\Sofia`). Samuel autorizou montar a Fase 1 lá. | pedido das 23:20 | D-010 (só o lugar) |
+| D-042 | 25/11/2026 | Só `C:\sofia` fica conectada. O cérebro tem um mapa dos projetos (descrição e endereço da pasta de cada um), e a Sofia pede acesso só à pasta do projeto que precisar, quando precisar. Nunca a pasta Jarvis inteira. | pedido das 23:32 | |
