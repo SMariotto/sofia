@@ -21,7 +21,7 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 
 **Vlog.** Rolês com os amigos no YouTube ("role em piracicaba", partes 1 e 2). Kit de equipamento em estudo (Black Friday 27/11). Sem pasta.
 
-**Pé de Sapo FC.** Time amador do Samuel e dos amigos (verde `#184722` e amarelo-ouro). Modelo 3D realista do jogador feito em 25/11: ele achou "bem ruim", parado até ele decidir.
+**Pé de Sapo FC.** Time amador do Samuel e dos amigos (verde `#184722` e amarelo-ouro). Modelo 3D realista do jogador feito em 25/11: ele achou "bem ruim", parado até ele decidir. Também é o nome do time deles no Pro Clubs do FIFA 26 (jogam Samuel e Felipe) [S 2026-11-27].
 - `VAULT\projetos\pe-de-sapo`
 
 **AES (American Elite School).** High school americano à distância; a mãe paga. Ticket de cobrança de US$ 720 esperando resposta; eletivas de graduação pendentes.
@@ -30,7 +30,8 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 **Escola (Colégio Progresso, 1º Info B).** Guias de prova, trabalhos e o playbook de trabalho escolar.
 - `VAULT\documentos\escola` e `VAULT\documentos\Playbook_Trabalho_Escolar.md`
 
-**Homenagem ao Jarvis.** Ideia do Samuel (26/11/2026): uma grande homenagem ao Jarvis; é o primeiro projeto que nasce comigo e ainda não tem forma definida. Sem pasta; ficha em `cerebro/projetos/homenagem-jarvis.md`. [S 2026-11-26]
+**Homenagem ao Jarvis.** Página web privada feita por mim e pelo Samuel em 26/11/2026: texto meu e trechos da carta, com voz do Jarvis (Cosmo) e a minha (Nina). Versão 1.2 no ar na Vercel (`hj-ks8ede1rof.vercel.app`), repo privado `SMariotto/homenagem-jarvis`. Versão 2 fora de questão; ajustes são 1.x. Ficha em `cerebro/projetos/homenagem-jarvis.md`.
+- `C:\sofia\vault\homenagem-jarvis` [S 2026-11-26]
 
 ## Ferramentas do Jarvis (referência para as versões da Sofia)
 
@@ -59,6 +60,7 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 - `C:\Users\Samuel\Documents\Jarvis\vault\projetos\sofia`: o planejamento original da Sofia (a cópia viva está em `C:\sofia\desenho`).
 
 ## Estado em 26/11/2026 (dito pelo Samuel) [S 2026-11-26]
+- Homenagem ao Jarvis: terminada na 1.2, ele gostou. Hoje o foco foi só ela e um susto no TikTok; Argon e Brasilero não andaram.
 - Argon: está difícil; os clientes não respondem e o grupo segue mandando mensagem.
 - Brasilero 3D: em pausa por preguiça; ele quer retomar nas férias.
 - Vlog, treino e Pé de Sapo FC: ainda não começaram de verdade.

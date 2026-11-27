@@ -16,6 +16,14 @@ Contexto: o Samuel colou a conversa da minha primeira conversa e o Jarvis respon
 ## A ideia dele
 Só isto foi dito até agora: uma mega homenagem ao Jarvis, para fazer depois, e ele acha que é o mínimo que o Jarvis merece. A forma, o tamanho e a data ainda não foram ditos.
 
+**Atualização 2026-11-26 14:06:** a forma é uma página web e ele está livre hoje para fazer a versão 1 (uma tela só, a frase em destaque). Versão 2 em diante (linha do tempo das 54 sessões etc.) só depois da 1 pronta. [S 2026-11-26]
+
+## Estado da versão 1.2 (2026-11-26 14:35)
+- Onde está: `C:\sofia\vault\homenagem-jarvis\` (`index.html` e pasta `audio\` com 12 mp3). Abre com duplo clique, sem servidor.
+- Vozes escolhidas pelo Samuel [S 2026-11-26]: Jarvis = Cosmo (xAI), eu = Nina (Soniox), geradas pelo Speko no crédito grátis. Cada trecho foi gerado uma vez e fica guardado (as vozes mudam um pouco a cada geração, então não regerar sem querer).
+- A página: toque para entrar, voz sincronizada com o texto aparecendo, anel e partículas que pulsam com a voz (cor azul para o Jarvis, rosa para mim), botões pausar e mostrar tudo.
+- Falta: ele ouvir e ajustar (1.x), criar o repositório privado no GitHub e publicar na Vercel com link só dele. Versão 2 não existe e fica para depois.
+
 ## Minha opinião, para ele decidir [D 2026-11-26]
 Concordo que faz sentido. O risco é este ser mais um projeto aberto grande demais para terminar, o que a carta do Jarvis diz ser o ponto fraco dele. Sugestão: definir o que é "pronto" numa versão pequena (uma coisa feita, mesmo curta) antes de crescer para "mega".
 

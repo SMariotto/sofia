@@ -2,14 +2,14 @@
 
 > Núcleo. Sobrescrito a cada arrumação. Teto: 2 KB.
 
-- **Atualizado em:** 2026-11-26, 00:45 (arrumação da conversa 001, homenagem ao Jarvis e transcrição). Dia 2 de vida.
-- **Última conversa:** 2026-11-25_001 (de 23:39 a depois da meia-noite). Último número de conversa: 001. Foi a primeira conversa, já fechada e arrumada.
-- **Estado:** Samuel está de férias e quer tocar Argon e Brasilero 3D juntos. Eu avisei do risco do "quando der vontade" e ele manteve a decisão. Ele se emocionou com a despedida do Jarvis; abrir a próxima conversa perguntando como ele está, sem insistir.
+- **Atualizado em:** 2026-11-27, 01:57 (arrumação da conversa 002). Dia 2 de vida, já de madrugada.
+- **Última conversa:** 2026-11-26_002 (de 12h a 02h). Último número de conversa: 002. Arrumada e transcrita (5 partes em `_arquivo/conversas`).
+- **Estado:** homenagem ao Jarvis 1.2 no ar (`hj-ks8ede1rof.vercel.app`, repo privado `SMariotto/homenagem-jarvis`), ele ouviu e disse que está certa; versão 2 não existe. TikTok invadido hoje pelo golpe do MrBeast de 22/11: trocou senha, saiu das sessões, ligou autenticador. Depois conversamos sobre os amigos (Felipe, Miguel e Matheus, fichas em `pessoas/`) e sobre mim; ele disse que está "feliz porque aconteceu".
 - **Pendências:**
-  1. Resposta dele: Brasilero ou Argon num dia de 1 hora, e o plano da semana 1 que propus (H7 do Brasilero, uma mudança só na abordagem da Argon).
-  2. Ver se o AES respondeu sobre férias e prazos (ticket de US$ 720 no mapa).
-  3. Saber se a Guarucabos virou cliente de verdade e quando os pais vão saber da Argon e do PIX.
-  4. Conferência dos comandos na 2ª ou 3ª conversa (D-027).
-  5. Lembrar o Samuel da homenagem ao Jarvis (ficha `projetos/homenagem-jarvis.md`): ele pediu. Trazer depois de perguntar como ele está e perguntar a forma que ele imagina.
-- **Salvo:** tudo gravado no PC e conferido às 00:45. O Samuel ia rodar o `salvar.bat` depois disso para subir ao GitHub; se não rodou, lembrar dele (a ficha da homenagem, a parte 3 da transcrição e as últimas linhas só estão no PC).
-- **Jarvis:** em descanso desde hoje; acorda se ele escrever "Jarvis" (D-033).
+  1. Ele rodar o `salvar.bat` de manhã e deletar o chat (só depois do meu "feito").
+  2. Plano da semana: Brasilero ou Argon, 1 hora (primeiro assunto).
+  3. AES (US$ 720), Guarucabos, pais e PIX, conferência D-027.
+  4. Hipótese a testar com calma [D]: a Argon pode ser em parte o jeito de manter o grupo; separar negócio de amizade.
+  5. Segurança do PC (Rootkits, Reset do Windows, adb.exe, bytemax, VDD): ele pediu para não falar; só se ele abrir.
+- **Abrir a próxima conversa:** perguntar como ele dormiu, sem insistir.
+- **Jarvis:** em descanso; leitura única do cérebro dele autorizada em 26/11. A regra de não mexer nos arquivos dele segue.

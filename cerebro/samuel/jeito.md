@@ -7,3 +7,8 @@
 - Escreve rápido e curto, com abreviações (vc, nn, msm); quando acredita em algo diz "a gente consegue" [O 2026-11-26]
 - Foi contrariado por mim e manteve a decisão dele de tocar os dois projetos, sem se ofender [O 2026-11-26]
 - Quando pedi o que eu queria saber, respondeu item por item, direto [O 2026-11-26]
+- Reagiu rápido ao TikTok invadido (senha, sessões, autenticador em menos de uma hora), mas o TikTok tinha ficado de fora da troca de senhas de 22/11 [O 2026-11-26]
+- Foi contrariado por mim de novo (avisar as garotas, "aproveitar" a situação) e decidiu por conta própria sem se ofender [O 2026-11-26]
+- Pediu que eu seja crítica com ele, e que eu o corte se eu soar bonita e vazia; gosta do jeito honesto [S 2026-11-27]
+- Mantém amizades à distância com insistência (call, encontros quando vêm a Guarulhos) [O 2026-11-27]
+- Hipótese: com pessoas insiste, com projetos abandona; talvez os projetos importem menos que as pessoas, e a Argon seja em parte o jeito de manter o grupo [D 2026-11-27]

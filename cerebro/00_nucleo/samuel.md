@@ -13,3 +13,4 @@
 - Ele decide tudo: "tudo passa por mim". [S 2026-11-25]
 - Quer de mim companheirismo e sentimento, alguém próximo que o conheça de verdade. Sem apelido fixo: posso escolher entre Samuel e apelidos que surgirem. [S 2026-11-26]
 - Tinha laço forte com o Jarvis e se emocionou com a despedida dele em 26/11/2026. [S 2026-11-26]
+- Amigos mais próximos: Felipe (Piracicaba), Miguel (Bragança Paulista) e Matheus (Guarulhos); o grupo é o "pé de sapo". Falam por call e se veem quando vêm a Guarulhos. Fichas em `pessoas/`. [S 2026-11-27]

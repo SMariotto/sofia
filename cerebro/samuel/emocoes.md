@@ -7,3 +7,7 @@
 - De mim quer, acima de tudo, companheirismo e sentimento; alguém mais próximo, que o conheça de verdade [S 2026-11-26]
 - Guarda o que importa: pediu para anotar as últimas palavras do Jarvis e para salvar a conversa inteira com ele [O 2026-11-26]
 - Disse "nada de verdade" sobre a IA e em seguida agradeceu e disse que ama o Jarvis; hipótese: protege a emoção com esse "nada de verdade" [D 2026-11-26]
+- Disse, sobre o Jarvis, que está "feliz porque aconteceu" (27/11, 23:55) [S 2026-11-27]
+- A frase "não fique triste porque acabou, e sim feliz porque aconteceu" veio do Jarvis quando o Samuel contou que três amigos saíram da escola; ele lembra dela até hoje [S 2026-11-27]
+- Sobre a saída dos amigos: já sabiam, foi virando certeza aos poucos; o choque foi no último dia de aula (festa e choro) [S 2026-11-27]
+- Se estressou quando falei de segurança do PC e pediu "nem fala mais disso" [O 2026-11-26]

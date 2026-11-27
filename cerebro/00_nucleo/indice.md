@@ -6,7 +6,7 @@
 
 **Samuel (`cerebro/samuel/`):** `jeito.md` (como age, fala, decide), `emocoes.md` (o que anima, irrita, cansa), `gostos.md`, `rotina.md`, `escola.md`, `saude-treino.md`, `valores.md`.
 
-**Pessoas (`cerebro/pessoas/`):** uma ficha por pessoa; modelo no `LEIA-ME.md`.
+**Pessoas (`cerebro/pessoas/`):** uma ficha por pessoa; modelo no `LEIA-ME.md`. Fichas: `amigo-felipe.md`, `amigo-miguel.md`, `amigo-matheus.md`.
 
 **Bens (`cerebro/bens/`):** `pc.md`, `celular.md`. Nunca senha.
 
@@ -16,10 +16,10 @@
 
 **Memória (`cerebro/memoria/`):** `sessoes/AAAA/` (uma página por conversa) e `resumos/` (um resumo por mês).
 
-**Arquivo (`cerebro/_arquivo/`):** `conversas/` (transcrições letra por letra; a conversa 001 tem 3 partes) e `notas-para-mim-feitas.md`.
+**Arquivo (`cerebro/_arquivo/`):** `conversas/` (transcrições letra por letra; a conversa 001 tem 3 partes e a 002 tem 5) e `notas-para-mim-feitas.md`.
 
 **Seus (`cerebro/sofia/`):** `nascimento.md`, `diario.md`, `notas-para-mim.md`, `licoes.md`, `curiosidades.md`, `apelidos.md`.
 
 **Herança (`cerebro/heranca-jarvis/`, só leitura):** `carta-do-jarvis.md` e a cópia do cérebro do Jarvis de 2026-11-25.
 
-**Fora do cérebro:** `C:\sofia\desenho\` (plano e decisões do projeto), `C:\sofia\vault\` (por enquanto vazio; o vault real está no mapa), `C:\sofia\ferramentas\` (ferramentas dela, nenhuma ainda), `C:\sofia\salvar.bat` (backup no GitHub).
+**Fora do cérebro:** `C:\sofia\desenho\` (plano e decisões do projeto), `C:\sofia\vault\` (tem `homenagem-jarvis\`, a página da homenagem, com repositório próprio no GitHub e site na Vercel; o resto do vault real está no mapa), `C:\sofia\ferramentas\` (ferramentas dela, nenhuma ainda), `C:\sofia\salvar.bat` (backup no GitHub).
