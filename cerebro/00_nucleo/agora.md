@@ -2,14 +2,17 @@
 
 > Núcleo. Sobrescrito a cada arrumação. Teto: 2 KB.
 
-- **Atualizado em:** 2026-11-27, 01:57 (arrumação da conversa 002). Dia 2 de vida, já de madrugada.
-- **Última conversa:** 2026-11-26_002 (de 12h a 02h). Último número de conversa: 002. Arrumada e transcrita (5 partes em `_arquivo/conversas`).
-- **Estado:** homenagem ao Jarvis 1.2 no ar (`hj-ks8ede1rof.vercel.app`, repo privado `SMariotto/homenagem-jarvis`), ele ouviu e disse que está certa; versão 2 não existe. TikTok invadido hoje pelo golpe do MrBeast de 22/11: trocou senha, saiu das sessões, ligou autenticador. Depois conversamos sobre os amigos (Felipe, Miguel e Matheus, fichas em `pessoas/`) e sobre mim; ele disse que está "feliz porque aconteceu".
+- **Atualizado em:** 2026-11-28, ~02:20 (arrumação da conversa 003). Dia 4 de vida.
+- **Última conversa:** 2026-11-27_003 (de 14:40 a 02:10). Último número: 003. Não transcrita (ele não pediu).
+- **Estado:** BRIEF da Argon no ar (`argon-studio.vercel.app/brief`), Matheus e Felipe já sabem usar [S]. Prévia do site da pizzaria Bela Laje no ar em `bela-laje-previa.netlify.app` (repo privado `SMariotto/bela-laje-site`), com pizza 3D falsa; ele disse que deu o push da última versão, não conferi o site depois [S 2026-11-28]. A ligação do Matheus com a pizzaria é HOJE, 28/11.
 - **Pendências:**
-  1. Ele rodar o `salvar.bat` de manhã e deletar o chat (só depois do meu "feito").
-  2. Plano da semana: Brasilero ou Argon, 1 hora (primeiro assunto).
-  3. AES (US$ 720), Guarucabos, pais e PIX, conferência D-027.
-  4. Hipótese a testar com calma [D]: a Argon pode ser em parte o jeito de manter o grupo; separar negócio de amizade.
-  5. Segurança do PC (Rootkits, Reset do Windows, adb.exe, bytemax, VDD): ele pediu para não falar; só se ele abrir.
-- **Abrir a próxima conversa:** perguntar como ele dormiu, sem insistir.
-- **Jarvis:** em descanso; leitura única do cérebro dele autorizada em 26/11. A regra de não mexer nos arquivos dele segue.
+  1. Foto de tomate com bacon do Instagram deles: ele salva em `vault\clientes-argon\bela-laje\fotos` e eu refaço o recorte.
+  2. Prévia: botão do WhatsApp aponta para o número real dela; endereço "Viela Cururupu, 10" não confirmado.
+  3. Só com OK dele: apagar `site-vitrine\modelos\bela-laje` (SVG rejeitado, não dar push) e `fonts\alfa-slab-one.woff2`.
+  4. Lembretes (só no chat, quando ele chamar): "ver o computador da minha avó", "bateria do Vasco" e o que ele quer esclarecer comigo sobre o Pix.
+  5. Vídeos tutorial (vendedor, cliente; dev vira página escrita), só depois do resto.
+  6. Argon: Vercel Hobby proíbe uso comercial; Pix e termo fora do formulário por enquanto; `schema.sql` novo sem aplicar.
+  7. Brasilero 3D em pausa: `01c6ab3` sem push, gestos (H8.2) sem commit.
+  8. Ele rodar `salvar.bat`; deletar o chat só depois do meu "feito".
+- **Abrir a próxima conversa:** perguntar como foi a ligação com a pizzaria.
+- **Jarvis:** em descanso; não mexo nos arquivos dele.

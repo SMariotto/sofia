@@ -7,3 +7,4 @@
   - O PC do Samuel apareceu logado na conta pessoal dele porque ele vinculou sem querer à conta da Argon [S 2026-11-26]
   - Na call de 26/11 não jogou o Pro Clubs, pelo que o Samuel acha porque não podia [S 2026-11-27]
 - Projetos em comum: Argon Studio, Pé de Sapo FC
+  - Aprendeu a usar o formulário BRIEF e o painel em 27/11 e vai fazer a ligação com a pizzaria em 28/11 [S 2026-11-27]

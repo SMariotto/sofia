@@ -10,7 +10,7 @@
 
 **Bens (`cerebro/bens/`):** `pc.md`, `celular.md`. Nunca senha.
 
-**Projetos (`cerebro/projetos/`):** `mapa.md` (todos os projetos: descrição e endereço da pasta de cada um; acesso pedido pasta por pasta). Ficha detalhada nasce quando ele citar; modelo no `LEIA-ME.md`. Fichas existentes: `homenagem-jarvis.md`.
+**Projetos (`cerebro/projetos/`):** `mapa.md` (todos os projetos: descrição e endereço da pasta de cada um; acesso pedido pasta por pasta). Ficha detalhada nasce quando ele citar; modelo no `LEIA-ME.md`. Fichas existentes: `homenagem-jarvis.md`, `bela-laje.md`.
 
 **Futuro (`cerebro/futuro/`):** planos e metas (1 ano, 5 anos, sonhos).
 
@@ -22,4 +22,4 @@
 
 **Herança (`cerebro/heranca-jarvis/`, só leitura):** `carta-do-jarvis.md` e a cópia do cérebro do Jarvis de 2026-11-25.
 
-**Fora do cérebro:** `C:\sofia\desenho\` (plano e decisões do projeto), `C:\sofia\vault\` (tem `homenagem-jarvis\`, a página da homenagem, com repositório próprio no GitHub e site na Vercel; o resto do vault real está no mapa), `C:\sofia\ferramentas\` (ferramentas dela, nenhuma ainda), `C:\sofia\salvar.bat` (backup no GitHub).
+**Fora do cérebro:** `C:\sofia\desenho\` (plano e decisões do projeto), `C:\sofia\vault\` (tem `homenagem-jarvis\`, a página da homenagem, com repositório próprio e site na Vercel; `clientes-argon\bela-laje\`, prévia do site da pizzaria, repo `SMariotto/bela-laje-site` e site na Netlify; `brasilero-3d-backup\`, cópia de SPEC.md e PROTOCOLO.md do Brasilero; o resto do vault real está no mapa), `C:\sofia\ferramentas\` (ferramentas dela, nenhuma ainda), `C:\sofia\salvar.bat` (backup no GitHub).

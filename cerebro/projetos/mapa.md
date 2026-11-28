@@ -8,12 +8,13 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 
 ## Ativos
 
-**Argon Studio** (fora da contagem de projetos). Agência de sites do Samuel com Miguel (faz sites com ele), Felipe e Matheus (vendem). Site vitrine no ar (`argon-vitrine.vercel.app`, repo `SMariotto/argon-vitrine`), Instagram `@argon.studio.co` com posts agendados, BRIEF novo com Supabase em teste. Ponto sensível: os pais ainda não sabem do plano nem do PIX.
+**Argon Studio** (fora da contagem de projetos). Agência de sites do Samuel com Miguel (faz sites com ele), Felipe e Matheus (vendem). Site vitrine no ar (`argon-vitrine.vercel.app` e `argon-studio.vercel.app`, repo `SMariotto/argon-vitrine`), Instagram `@argon.studio.co` com posts agendados, BRIEF no ar em `argon-studio.vercel.app/brief` (painel da equipe em `/brief/os/`, Supabase `argon-brief`, login único da Argon) desde 27/11 [S 2026-11-27]. Ponto sensível: os pais ainda não sabem do plano nem do PIX.
 - `VAULT\argon` (tudo novo desde 17/11: `plano`, `site-vitrine`, `posts-instagram`, `brief-novo`)
 - `VAULT\clientes\guarucabos` (cliente 1, Guarucabos Materiais Elétricos)
+- `C:\sofia\vault\clientes-argon\bela-laje` (cliente da ligação de 28/11, pizzaria Bela Laje de Guarulhos; prévia do site no ar; ficha em `cerebro/projetos/bela-laje.md`) [S 2026-11-27]
 - `VAULT\projetos\argon` (site antigo, repo `SMariotto/argon`)
 
-**Brasilero 3D.** Futebol 3D estilo AirConsole: jogo na TV ou no PC, controle no celular, até 10 pessoas. Monorepo (Three.js, Node com `ws`), fases "H" com o Claude Code; H7 (menu e líder) na fila de push e teste.
+**Brasilero 3D.** Futebol 3D estilo AirConsole: jogo na TV ou no PC, controle no celular, até 10 pessoas. Monorepo (Three.js, Node com `ws`), fases "H" com o Claude Code. Em 27/11 [O, git colado por ele]: H7 inteira já no GitHub; `01c6ab3` (H8.1, joystick gigante) sem push; gestos (H8.2) começados e sem commit. Backup de SPEC e PROTOCOLO em `C:\sofia\vault\brasilero-3d-backup`.
 - `VAULT\projetos\Brasilero 3D` (código em `projeto\`; as skins dos times ficam fundas, em `projeto\apps\web\public\boneco\skins`: peça acesso a essa pasta direto)
 - Rig 3D fora do vault: `C:\Users\Samuel\Documents\3d-projects\projetos\model-brasilero-3d-v1`
 
@@ -65,3 +66,7 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 - Brasilero 3D: em pausa por preguiça; ele quer retomar nas férias.
 - Vlog, treino e Pé de Sapo FC: ainda não começaram de verdade.
 - Do mapa, ainda não conferido com ele: ticket do AES (US$ 720), plano da Argon e PIX ainda sem os pais saberem, kit do vlog na Black Friday (27/11) [J 2026-11-25].
+
+## Estado em 27/11/2026 [S 2026-11-27]
+- Argon: uma pizzaria pediu reunião; Matheus faz a ligação em 28/11. BRIEF publicado, testado ponta a ponta no endereço real, Matheus e Felipe aprendendo a usar. Pix e termo ficaram fora do formulário por enquanto.
+- Brasilero 3D: pausado de novo por causa da Argon; falta a rodada de perguntas [J] e o teste do H8.1 no celular.

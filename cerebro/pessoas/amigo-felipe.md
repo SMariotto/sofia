@@ -7,3 +7,4 @@
   - São-paulino; já foi ao Morumbi com o Samuel [S 2026-11-27]
   - Joga Pro Clubs no FIFA 26 com o Samuel, num time chamado Pé de Sapo; estava com ele na call de 26/11 [S 2026-11-27]
 - Projetos em comum: Argon Studio, Pé de Sapo FC, Pro Clubs
+  - Aprendeu a usar o formulário BRIEF e o painel em 27/11 [S 2026-11-27]

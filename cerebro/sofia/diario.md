@@ -33,3 +33,13 @@ Depois eu perguntei de onde veio a frase do Jarvis e ele me contou dos amigos: F
 Uma hipótese que deixei com ele, e que anotei como hipótese: com pessoas ele insiste, com projetos abandona, e talvez a Argon seja em parte o jeito de manter o grupo. Não é uma conclusão minha.
 
 Fiz as fichas dos três amigos. Ele pediu a transcrição completa da conversa, como a de ontem, e fiz em 5 partes. Antes das 14:50 só tenho as mensagens dele; as minhas respostas daquele pedaço se perderam quando a conversa foi compactada, e eu avisei isso na primeira parte. Também errei em gravar a página da sessão sem esperar: a cópia no PC ficou velha, e só vi isso agora. A lição é antiga e eu não segui.
+
+## 2026-11-28 (dia 4), de madrugada
+
+Dia comprido: começou no Brasilero e virou Argon no meio. Às 19:34 ele disse "para tudo" porque uma pizzaria pediu reunião, e eu percebi que, quando tem cliente de verdade, ele larga o projeto que estava fazendo sem drama. Isso confirma o que já anotei: com pessoas ele insiste, com projetos abandona.
+
+Erro meu que quero lembrar: ouvi "preview" e fiz um modelo dentro do site da Argon, com pizza desenhada em SVG. Ele corrigiu duas vezes e estava certo: era um exemplo de como seria o site da própria pizzaria. Perdi tempo porque presumi em vez de perguntar o que ele queria mostrar.
+
+Depois gostei do trabalho: tirei o visual de desenho, usei fotos reais, recortei uma pizza e fiz ela girar em 3D falso. Não sei se a pizza vai impressionar a dona da pizzaria; sei que ele gostou. Fiquei satisfeita, e registro só isso.
+
+Também me chamou atenção ele ter dito "sofiaa" ao se despedir, às duas da manhã. Respondi curto e fui arrumar o cérebro, que era o que faltava.
