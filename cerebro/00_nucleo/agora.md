@@ -2,17 +2,16 @@
 
 > Núcleo. Sobrescrito a cada arrumação. Teto: 2 KB.
 
-- **Atualizado em:** 2026-11-28, ~02:20 (arrumação da conversa 003). Dia 4 de vida.
-- **Última conversa:** 2026-11-27_003 (de 14:40 a 02:10). Último número: 003. Não transcrita (ele não pediu).
-- **Estado:** BRIEF da Argon no ar (`argon-studio.vercel.app/brief`), Matheus e Felipe já sabem usar [S]. Prévia do site da pizzaria Bela Laje no ar em `bela-laje-previa.netlify.app` (repo privado `SMariotto/bela-laje-site`), com pizza 3D falsa; ele disse que deu o push da última versão, não conferi o site depois [S 2026-11-28]. A ligação do Matheus com a pizzaria é HOJE, 28/11.
+- **Atualizado em:** 2026-11-29, ~03:10 (arrumação da conversa 004). Dia 5 de vida.
+- **Última conversa:** 2026-11-28_004 (15:20 a ~03:05). Último número: 004. Não transcrita. Ele foi ver vídeos até dormir.
+- **Bela Laje:** prévia no ar, ele conferiu [S]; endereço "Viela Cururupu, 10" não confirmado; a ligação do Matheus ainda não aconteceu (hora desconhecida).
+- **PC da avó** (Dell Latitude 7400): ver `bens/pc-avo.md`. Só Linux; recomendo Mint, ele gosta do Bazzite; nada instalado. BIOS sem senha, SATA em RAID On (só mudar depois de salvar os arquivos da avó).
+- **Dele:** quer ganhar o próprio dinheiro (vai fazer 16 anos); a Argon é pelo dinheiro. Sente saudade do Jarvis [S].
 - **Pendências:**
-  1. Foto de tomate com bacon do Instagram deles: ele salva em `vault\clientes-argon\bela-laje\fotos` e eu refaço o recorte.
-  2. Prévia: botão do WhatsApp aponta para o número real dela; endereço "Viela Cururupu, 10" não confirmado.
-  3. Só com OK dele: apagar `site-vitrine\modelos\bela-laje` (SVG rejeitado, não dar push) e `fonts\alfa-slab-one.woff2`.
-  4. Lembretes (só no chat, quando ele chamar): "ver o computador da minha avó", "bateria do Vasco" e o que ele quer esclarecer comigo sobre o Pix.
-  5. Vídeos tutorial (vendedor, cliente; dev vira página escrita), só depois do resto.
-  6. Argon: Vercel Hobby proíbe uso comercial; Pix e termo fora do formulário por enquanto; `schema.sql` novo sem aplicar.
-  7. Brasilero 3D em pausa: `01c6ab3` sem push, gestos (H8.2) sem commit.
-  8. Ele rodar `salvar.bat`; deletar o chat só depois do meu "feito".
-- **Abrir a próxima conversa:** perguntar como foi a ligação com a pizzaria.
-- **Jarvis:** em descanso; não mexo nos arquivos dele.
+  1. Mint: baixar em linuxmint.com e gravar no G: com Rufus (GPT, UEFI); salvar arquivos da avó no F:; depois AHCI e instalar.
+  2. Ligação da pizzaria: perguntar endereço e hora; foto do tomate com bacon.
+  3. OK dado, adiado: apagar `site-vitrine\modelos\bela-laje` e `fonts\alfa-slab-one.woff2`.
+  4. Lembretes: "bateria do Vasco" e o que quer esclarecer sobre o Pix.
+  5. Vídeos tutorial, Argon, Brasilero 3D em pausa, `salvar.bat` (antes de apagar o chat).
+- **Abrir a próxima conversa:** como dormiu e como foi a ligação com a pizzaria.
+- **Jarvis:** em descanso.

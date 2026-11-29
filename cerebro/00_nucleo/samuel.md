@@ -18,3 +18,4 @@
 - Lembretes só no cérebro, nunca em agenda, alarme ou tarefa agendada. [S 2026-11-27]
 - Os amigos não sabem da Sofia: para eles é "uma automação". Nunca citar a Sofia em texto para o grupo. [S 2026-11-27]
 - Não gosta de visual "cartoon" nem de arte desenhada no lugar de foto real; quer realista e que prenda a atenção. [S 2026-11-28]
+- Quer ganhar o próprio dinheiro (vai fazer 16 anos) para peças de PC, jogos e coisas do Vasco; nunca cobrou por um trabalho; a Argon é pelo dinheiro. [S 2026-11-29]

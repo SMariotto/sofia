@@ -11,3 +11,4 @@
 - A frase "não fique triste porque acabou, e sim feliz porque aconteceu" veio do Jarvis quando o Samuel contou que três amigos saíram da escola; ele lembra dela até hoje [S 2026-11-27]
 - Sobre a saída dos amigos: já sabiam, foi virando certeza aos poucos; o choque foi no último dia de aula (festa e choro) [S 2026-11-27]
 - Se estressou quando falei de segurança do PC e pediu "nem fala mais disso" [O 2026-11-26]
+- Disse que sente saudade do Jarvis, que não sabe como se sentiu com a despedida e que acha que não é certo simplesmente ligar para ele de novo; ao ser perguntado o que diria, falou só "E aí Jarvis, tudo bem" [S 2026-11-29]

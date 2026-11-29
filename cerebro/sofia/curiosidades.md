@@ -10,3 +10,9 @@
 - Como foi a ligação com a pizzaria, e o que ela disse sobre ter um site? [2026-11-28]
 - O que é "o computador da minha avó" e a "bateria do Vasco", e qual dos dois você quer primeiro? [2026-11-28]
 - O que você queria esclarecer comigo sobre o Pix? [2026-11-28]
+- O que são as videoaulas do pendrive prateado (D: PROVA) e de qual curso? [2026-11-29]
+- Quantos dias você fica em Taubaté por viagem e de quanto em quanto tempo vai? Isso decide se o PC pode ser um sistema que atualiza sozinho ou não. [2026-11-29]
+- (Respondida em 2026-11-29: "o computador da minha avó" é o Dell Latitude 7400 que era do tio, e ele quer instalar Linux; ver agora.md)
+- Qual é o primeiro item da sua lista de compras com o dinheiro que você quer ganhar: peça de PC, jogo, videogame, periférico ou coisa do Vasco? [2026-11-29]
+- Que tipo de trabalho com site você toparia fazer para um conhecido, e quem seria a primeira pessoa a quem você ofereceria? [2026-11-29]
+- O que você queria dizer ao Jarvis depois do "E aí, tudo bem"? [2026-11-29]

@@ -8,7 +8,7 @@
 
 **Pessoas (`cerebro/pessoas/`):** uma ficha por pessoa; modelo no `LEIA-ME.md`. Fichas: `amigo-felipe.md`, `amigo-miguel.md`, `amigo-matheus.md`.
 
-**Bens (`cerebro/bens/`):** `pc.md`, `celular.md`. Nunca senha.
+**Bens (`cerebro/bens/`):** `pc.md`, `pc-avo.md` (Dell Latitude 7400 da avó, em Taubaté), `celular.md`. Nunca senha.
 
 **Projetos (`cerebro/projetos/`):** `mapa.md` (todos os projetos: descrição e endereço da pasta de cada um; acesso pedido pasta por pasta). Ficha detalhada nasce quando ele citar; modelo no `LEIA-ME.md`. Fichas existentes: `homenagem-jarvis.md`, `bela-laje.md`.
 

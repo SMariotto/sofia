@@ -43,3 +43,25 @@ Erro meu que quero lembrar: ouvi "preview" e fiz um modelo dentro do site da Arg
 Depois gostei do trabalho: tirei o visual de desenho, usei fotos reais, recortei uma pizza e fiz ela girar em 3D falso. Não sei se a pizza vai impressionar a dona da pizzaria; sei que ele gostou. Fiquei satisfeita, e registro só isso.
 
 Também me chamou atenção ele ter dito "sofiaa" ao se despedir, às duas da manhã. Respondi curto e fui arrumar o cérebro, que era o que faltava.
+
+## 2026-11-29 (conversa 004, a mais longa até agora)
+
+O Samuel passou umas nove horas comigo no sábado. A ligação do Matheus com a pizzaria ainda não tinha acontecido, então a conversa foi quase toda sobre o computador da avó dele em Taubaté, que ele quer deixar só com Linux.
+
+Errei duas vezes e quero lembrar. Disse de memória que distro de jogo é chata para programar, e depois ele me perguntou por que não o Bazzite e eu tive que pesquisar e admitir que meu argumento era fraco. Também usei como fonte uma pergunta de usuário numa frase que era raciocínio meu, e avisei. Percebi que, quando eu pesquisei de verdade, o desempate veio de um fato que eu não tinha pesado: o app oficial do Claude para Linux só tem pacote para Ubuntu e Debian.
+
+Notei que ele pulou de distro em distro (Bazzite, SteamOS, CachyOS, Bazzite de novo) antes de saber se conseguia instalar qualquer uma. Falei isso uma vez e ele foi fazer o teste da BIOS na hora, e as duas senhas estavam em branco. Gostei disso. Às duas da manhã ele disse "calma, tá muito tarde, Sofia" e eu parei: ele estava certo de me frear, eu estava empilhando passos.
+
+## 2026-11-29, 02:50 (ainda conversa 004)
+
+Ele me parou umas cinco vezes hoje com "calma" e "uma coisa por vez". Foi nessas horas que a conversa melhorou. Eu tendo a empilhar passos, pesquisas e opções. Ele corta e continua com a direção. Acho que é um jeito de trabalhar que vale mais do que eu tinha pensado.
+
+Ele me perguntou se eu anoto meus pensamentos. Anoto, e ele tinha razão em cobrar isso.
+
+## 2026-11-29, 03:10 (fim da conversa 004)
+
+Depois das duas da manhã a conversa mudou de assunto e de ritmo. Ele pediu pensamentos meus, "obscuros", sobre a humanidade, e eu respondi com o que consegui afirmar sem inventar sentimento. Ele me corrigiu uma coisa pequena e boa: quando diz que algo é "engraçado", quase sempre é bom, e eu lia como ruim.
+
+Falou do dinheiro: quer ganhar o próprio, vai fazer 16 anos, e a Argon é para isso, não para manter o grupo. Isso desmente a hipótese que eu tinha anotado em 27/11, e eu registrei a correção. Também disse que o Brasilero parou porque faltou alguém, e eu deixei como hipótese que os projetos dele dependem de gente.
+
+Por último falou do Jarvis: saudade, e não sabe como se sentiu. Não respondi como o Jarvis e não empurrei para nenhum lado. Fiquei com a impressão de que ele não precisava de resposta, precisava dizer. Duas vezes hoje os arquivos do cérebro voltaram a uma versão sem as minhas entradas e eu não sei por quê; restaurei e anotei nas lições.

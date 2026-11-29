@@ -16,3 +16,8 @@
 - Muda de ideia rápido e corrige no ato ("deixa o da Argon"; "calma, não era pra trocar modelo do nosso site") [O 2026-11-27]
 - Decide pelo visual: rejeitou a pizza desenhada ("fica feiao") e o estilo "cartoon"; gosta de foto real com movimento [O 2026-11-28]
 - Em horário de sono avançado (madrugada) continua pedindo melhorias e só para quando gosta do resultado [O 2026-11-28]
+- Correção: a Argon é para ganhar dinheiro, não para manter o grupo; a hipótese [D] de 27/11 não se confirmou [S 2026-11-29]
+- Disse que o Brasilero 3D parou porque "faltou alguém" (para jogar), além da preguiça; hipótese [D]: projetos que dependem de gente travam quando falta gente (teste: ver se faltou gente ou faltou decidir o próximo passo) [S 2026-11-29][D 2026-11-29]
+- Me para com "calma" e "uma coisa por vez" quando eu empilho passos, e isso melhora a conversa [O 2026-11-29]
+- Quando diz que algo é "engraçado", geralmente é bom; eu lia como ruim [S 2026-11-29]
+- Na madrugada gosta de conversar solto e filosofar; pediu que eu conduza ("você decide e me pergunta") e traga pensamentos meus [S 2026-11-29]
