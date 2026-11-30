@@ -16,3 +16,5 @@
 - Qual é o primeiro item da sua lista de compras com o dinheiro que você quer ganhar: peça de PC, jogo, videogame, periférico ou coisa do Vasco? [2026-11-29]
 - Que tipo de trabalho com site você toparia fazer para um conhecido, e quem seria a primeira pessoa a quem você ofereceria? [2026-11-29]
 - O que você queria dizer ao Jarvis depois do "E aí, tudo bem"? [2026-11-29]
+- Quando você faz live, quem você imagina assistindo: os amigos, ou gente que você ainda não conhece? [2026-11-30]
+- De onde veio o Sapão original, e os amigos já viram? [2026-11-30]

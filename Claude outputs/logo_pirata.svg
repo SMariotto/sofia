@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1260 520" width="1260" height="520">
+<svg x="0" y="0" width="500" height="517" viewBox="0 0 600 620" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <radialGradient id="skin" cx="35%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#f4f1ea"/><stop offset="0.55" stop-color="#d9d5cb"/><stop offset="1" stop-color="#a9a499"/>
+    </radialGradient>
+    <radialGradient id="skinH" cx="38%" cy="25%" r="90%">
+      <stop offset="0" stop-color="#f6f3ec"/><stop offset="0.6" stop-color="#dcd8ce"/><stop offset="1" stop-color="#b3aea3"/>
+    </radialGradient>
+    <clipPath id="bodyclip"><ellipse cx="300" cy="410" rx="142" ry="128"/></clipPath>
+    <g id="thigh">
+      <path d="M222 372 C140 345 72 410 84 488 C89 523 108 544 140 550 L246 542 C226 505 232 440 262 404 Z" fill="url(#skin)"/>
+      <path d="M118 470 C130 500 160 520 205 524" fill="none" stroke-width="6"/>
+      <circle cx="150" cy="420" r="5" fill="#111" opacity=".25" stroke="none"/>
+      <circle cx="175" cy="445" r="4" fill="#111" opacity=".25" stroke="none"/>
+      <circle cx="132" cy="455" r="4" fill="#111" opacity=".25" stroke="none"/>
+      <circle cx="185" cy="400" r="3.5" fill="#111" opacity=".25" stroke="none"/>
+      <ellipse cx="92" cy="556" rx="24" ry="13" fill="url(#skin)"/>
+      <ellipse cx="128" cy="563" rx="24" ry="13" fill="url(#skin)"/>
+      <ellipse cx="166" cy="562" rx="24" ry="13" fill="url(#skin)"/>
+    </g>
+    <g id="arm">
+      <path d="M204 538 C203 505 210 475 221 455 C224 449 230 448 236 450 L260 459 C268 462 272 468 270 476 C262 497 246 512 246 538 Z" fill="url(#skin)"/>
+      <ellipse cx="196" cy="552" rx="15" ry="11" fill="url(#skin)"/>
+      <ellipse cx="222" cy="557" rx="15" ry="11" fill="url(#skin)"/>
+      <ellipse cx="248" cy="552" rx="15" ry="11" fill="url(#skin)"/>
+    </g>
+    <path id="armfp" d="M204 538 C203 505 210 475 221 455 C224 449 230 448 236 450 L260 459 C268 462 272 468 270 476 C262 497 246 512 246 538 Z" fill="url(#skin)"/>
+    <path id="armfs" d="M204 538 C203 505 210 475 221 455 C224 449 230 448 236 450 L260 459 C268 462 272 468 270 476 C262 497 246 512 246 538 Z" fill="none"/>
+    <g id="armfh"><ellipse cx="196" cy="552" rx="15" ry="11" fill="url(#skin)"/><ellipse cx="222" cy="557" rx="15" ry="11" fill="url(#skin)"/><ellipse cx="248" cy="552" rx="15" ry="11" fill="url(#skin)"/></g>
+    <mask id="semfrente" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="620">
+      <rect width="600" height="620" fill="#fff"/>
+      <path d="M204 538 C203 505 210 475 221 455 C224 449 230 448 236 450 L260 459 C268 462 272 468 270 476 C262 497 246 512 246 538 Z" fill="#000"/>
+    </mask>
+    <path id="armbp" d="M238 372 L298 372 C290 430 262 488 246 538 L204 538 C200 500 214 440 238 372 Z" fill="url(#skin)"/>
+    <path id="armbs" d="M238 372 L298 372 C290 430 262 488 246 538 L204 538 C200 500 214 440 238 372 Z" fill="none"/>
+    <g id="armbh"><ellipse cx="196" cy="552" rx="15" ry="11" fill="url(#skin)"/><ellipse cx="222" cy="557" rx="15" ry="11" fill="url(#skin)"/><ellipse cx="248" cy="552" rx="15" ry="11" fill="url(#skin)"/></g>
+    <filter id="goo" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4.4" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -10.5"/>
+    </filter>
+    <path id="armc" d="M-12,0 L-12,-12 Q-16,-46 -33,-74 L33,-74 Q16,-46 12,-12 L12,0 Z"/>
+    <g id="oc">
+      <use xlink:href="#armc"/>
+      <use xlink:href="#armc" transform="rotate(90)"/>
+      <use xlink:href="#armc" transform="rotate(180)"/>
+      <use xlink:href="#armc" transform="rotate(270)"/>
+    </g>
+  <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="620">
+      <rect width="600" height="620" fill="#fff"/>
+      <g transform="translate(292 418) scale(0.7)" fill="#000" stroke="#000" stroke-width="22" stroke-linejoin="round"><use xlink:href="#oc"/></g>
+    </mask>
+  <clipPath id="regfaixa"><rect x="30" y="362" width="540" height="96" transform="rotate(-30 300 410)"/></clipPath>
+    <mask id="nobanda" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="620">
+      <rect width="600" height="620" fill="#fff"/>
+      <rect x="30" y="362" width="540" height="96" fill="#000" transform="rotate(-30 300 410)"/>
+    </mask>
+  </defs>
+
+  <!-- sombra no chão -->
+  <g>
+  <ellipse cx="300" cy="580" rx="230" ry="20" fill="#111" opacity=".28"/>
+
+  <g stroke="#111" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- coxas e pés traseiros -->
+    <use xlink:href="#thigh"/>
+    <use xlink:href="#thigh" transform="translate(600 0) scale(-1 1)"/>
+    <!-- corpo -->
+    <ellipse cx="300" cy="410" rx="142" ry="128" fill="url(#skin)"/>
+    <g clip-path="url(#bodyclip)" stroke="none">
+      <!-- sombra inferior da barriga -->
+      <ellipse cx="330" cy="520" rx="170" ry="70" fill="#111" opacity=".16"/>
+    </g>
+    <!-- contorno do corpo: fica por baixo dos bracos -->
+    <ellipse cx="300" cy="410" rx="142" ry="128" fill="none"/>
+    <!-- braco de tras: so o preenchimento (escondido onde a faixa passa) -->
+    <g mask="url(#nobanda)"><use xlink:href="#armbp" stroke="none" transform="translate(600 0) scale(-1 1)"/></g>
+    <!-- braco da frente: so o preenchimento -->
+    <use xlink:href="#armfp" stroke="none"/>
+    <!-- tinta unida: faixa + contorno do braco, com cantos arredondados nas emendas -->
+    <g stroke="none" filter="url(#goo)">
+      <g clip-path="url(#bodyclip)">
+        <g mask="url(#gap)"><g mask="url(#semfrente)">
+          <rect x="30" y="362" width="540" height="96" fill="#111" transform="rotate(-30 300 410)"/>
+        </g></g>
+      </g>
+      <g mask="url(#nobanda)">
+        <use xlink:href="#armbs" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="round" transform="translate(600 0) scale(-1 1)"/>
+      </g>
+      <use xlink:href="#armfs" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="round"/>
+    </g>
+    <use xlink:href="#armbh" transform="translate(600 0) scale(-1 1)"/>
+    <use xlink:href="#armfh"/>
+    <g transform="translate(0 -30)">
+    <!-- papo -->
+    <ellipse cx="300" cy="340" rx="100" ry="46" fill="url(#skinH)"/>
+    <!-- cabeca -->
+    <path d="M136 292 C124 214 196 172 300 172 C404 172 476 214 464 292 C458 338 384 356 300 356 C216 356 142 338 136 292 Z" fill="url(#skinH)"/>
+    <circle cx="260" cy="205" r="4" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="300" cy="196" r="4" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="340" cy="205" r="4" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="300" cy="224" r="3" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="170" cy="272" r="3.5" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="430" cy="272" r="3.5" fill="#111" opacity=".25" stroke="none"/>
+    <!-- olhos saltados -->
+    <circle cx="212" cy="202" r="52" fill="url(#skinH)"/>
+    <circle cx="388" cy="202" r="52" fill="url(#skinH)"/>
+    <circle cx="214" cy="208" r="36" fill="#e9e4c6" stroke-width="5"/>
+    <circle cx="386" cy="208" r="36" fill="#e9e4c6" stroke-width="5"/>
+    <ellipse cx="224" cy="216" rx="26" ry="15" fill="#111" stroke="none"/>
+    <ellipse cx="396" cy="216" rx="26" ry="15" fill="#111" stroke="none"/>
+    <circle cx="214" cy="212" r="5" fill="#fff" stroke="none"/>
+    <circle cx="386" cy="212" r="5" fill="#fff" stroke="none"/>
+    <!-- palpebras (olhar de deboche) -->
+    <path d="M176 212 A38 38 0 0 1 252 204 L252 214 Q214 224 176 212 Z" fill="url(#skinH)" stroke-width="7"/>
+    <path d="M348 204 A38 38 0 0 1 424 212 Q386 224 348 214 Z" fill="url(#skinH)" stroke-width="7"/>
+    <!-- sobrancelhas -->
+    <path d="M168 168 Q214 138 262 176" fill="none" stroke-width="13"/>
+    <path d="M338 176 Q386 138 432 168" fill="none" stroke-width="13"/>
+    <!-- narinas -->
+    <ellipse cx="282" cy="268" rx="6" ry="4" fill="#111" stroke="none"/>
+    <ellipse cx="318" cy="268" rx="6" ry="4" fill="#111" stroke="none"/>
+    <!-- boca com sorriso torto -->
+    <path d="M148 300 Q220 346 300 342 Q390 340 456 292" fill="none" stroke-width="9"/>
+    </g>
+  </g>
+
+  </g>
+  <!-- cruz da Ordem de Cristo (a do Vasco), toda vermelha -->
+  <g transform="translate(292 418) scale(0.7)" fill="#c8102e"><use xlink:href="#oc"/></g>
+</svg>
+
+<path d="M551.5 306.54V190.39Q551.5 182.79999999999998 548.28 177.27999999999997Q545.06 171.76 540.23 171.76V166.7Q541.84 166.47 565.3 152.67Q566.91 153.13 569.21 153.935Q571.51 154.73999999999998 575.3050000000001 158.42Q579.1 162.1 579.1 166.93Q580.48 166.23999999999998 586.92 162.56Q603.94 152.9 607.965 152.9Q611.99 152.9 616.935 157.04000000000002Q621.88 161.18 624.41 166.93Q624.87 166.7 633.84 162.1Q651.78 152.9 655.46 152.9Q662.82 152.9 669.26 162.56Q675.7 172.22 675.7 180.26999999999998V295.96Q675.7 308.61 686.97 310.91V315.97L661.9 330.0Q656.84 327.93 652.47 323.21500000000003Q648.1 318.5 648.1 314.36V201.66Q648.1 187.85999999999999 643.615 182.45499999999998Q639.13 177.04999999999998 627.4 176.59V295.96Q627.4 308.61 638.67 310.91V315.97L613.6 330.0Q608.54 327.93 604.17 323.21500000000003Q599.8 318.5 599.8 314.36V201.66Q599.8 187.17 595.545 181.88Q591.29 176.59 579.1 176.59V294.58Q579.1 303.09 580.94 306.77Q582.78 310.45 588.53 310.45V317.58L541.38 337.36L537.7 330.0Q542.76 330.0 547.36 324.02Q551.5 318.27 551.5 306.54ZM772.0 229.26V294.35Q772.0 302.86 774.76 306.195Q777.5200000000001 309.53 783.2700000000001 310.91V315.97L758.2 330.0Q753.1400000000001 327.93 748.7700000000001 323.21500000000003Q744.4000000000001 318.5 744.4000000000001 314.59L715.6500000000001 330.0Q714.96 329.54 713.58 328.735Q712.2 327.93 708.865 325.28499999999997Q705.5300000000001 322.64 703.0 319.65Q696.1 312.06 696.1 302.4V264.68Q696.1 261.0 708.0600000000001 255.25Q720.0200000000001 249.5 731.98 245.82L744.1700000000001 241.91Q744.1700000000001 228.8 737.27 223.625Q730.37 218.45 710.59 218.45V211.55Q746.24 198.9 750.61 198.9Q758.2 198.9 765.1 208.79000000000002Q772.0 218.68 772.0 229.26ZM744.4000000000001 304.24V252.26Q738.6500000000001 254.32999999999998 735.7750000000001 255.71Q732.9000000000001 257.09000000000003 729.6800000000001 260.08Q723.7 265.6 723.7 279.17V294.12Q723.7 300.1 727.2650000000001 303.895Q730.83 307.69 735.2 307.69Q739.57 307.69 744.4000000000001 304.24ZM785.73 212.7 811.03 198.9Q812.64 199.35999999999999 814.825 200.165Q817.01 200.97 820.8050000000001 204.64999999999998Q824.6 208.32999999999998 824.6 212.93Q825.75 212.47 835.525 205.685Q845.3 198.9 848.06 198.9Q855.42 198.9 861.8599999999999 208.56Q868.3 218.22 868.3 226.26999999999998V237.54L844.61 250.88L840.7 247.66Q840.7 228.33999999999997 837.02 225.57999999999998Q832.88 222.58999999999997 824.6 222.58999999999997V295.96Q824.6 309.99 834.03 311.83V316.89L810.8 330.0Q805.74 327.93 801.37 323.21500000000003Q797.0 318.5 797.0 314.36V238.0Q797.0 227.88 793.435 222.82Q789.87 217.76 785.73 217.76ZM914.0 214.54V295.96Q914.0 309.99 923.43 311.83V316.89L900.1999999999999 330.0Q895.14 327.93 890.77 323.21500000000003Q886.4 318.5 886.4 314.36V232.94Q886.4 218.91 876.97 217.07V212.01L900.1999999999999 198.9Q905.26 200.97 909.63 205.685Q914.0 210.39999999999998 914.0 214.54ZM882.9499999999999 170.15V156.12Q882.9499999999999 155.42999999999998 892.4949999999999 151.86499999999998Q902.04 148.29999999999998 903.535 148.29999999999998Q905.03 148.29999999999998 907.905 152.20999999999998Q910.78 156.12 910.78 160.26V177.04999999999998Q910.78 177.73999999999998 901.5799999999999 181.305Q892.38 184.87 890.31 184.87Q888.24 184.87 885.595 180.845Q882.9499999999999 176.82 882.9499999999999 170.15ZM939.0 296.42V220.06Q939.0 218.45 965.22 208.675Q991.44 198.9 995.35 198.9Q999.26 198.9 1007.1949999999999 208.32999999999998Q1015.13 217.76 1015.13 225.35V308.61Q1015.13 310.45 989.9449999999999 320.225Q964.76 330.0 959.125 330.0Q953.49 330.0 946.245 320.11Q939.0 310.22 939.0 296.42ZM978.33 308.84Q982.7 308.84 987.3 305.16V237.31Q987.3 220.29 975.57 220.29Q970.97 220.29 966.6 223.74V291.82Q966.6 308.84 978.33 308.84ZM1067.73 174.98V202.35H1079.46L1077.16 213.62H1067.73V295.96Q1067.73 309.99 1077.16 311.83V316.89L1053.93 330.0Q1048.8700000000001 327.93 1044.5 323.21500000000003Q1040.13 318.5 1040.13 314.36V213.85H1030.7L1033.0 204.19Q1039.9 204.19 1049.6750000000002 194.875Q1059.45 185.56 1061.2900000000002 174.98ZM1120.33 174.98V202.35H1132.06L1129.76 213.62H1120.33V295.96Q1120.33 309.99 1129.76 311.83V316.89L1106.53 330.0Q1101.47 327.93 1097.1 323.21500000000003Q1092.73 318.5 1092.73 314.36V213.85H1083.3L1085.6 204.19Q1092.5 204.19 1102.275 194.875Q1112.05 185.56 1113.89 174.98ZM1145.33 296.42V220.06Q1145.33 218.45 1171.55 208.675Q1197.77 198.9 1201.6799999999998 198.9Q1205.59 198.9 1213.525 208.32999999999998Q1221.46 217.76 1221.46 225.35V308.61Q1221.46 310.45 1196.275 320.225Q1171.09 330.0 1165.455 330.0Q1159.82 330.0 1152.5749999999998 320.11Q1145.33 310.22 1145.33 296.42ZM1184.6599999999999 308.84Q1189.03 308.84 1193.6299999999999 305.16V237.31Q1193.6299999999999 220.29 1181.8999999999999 220.29Q1177.3 220.29 1172.9299999999998 223.74V291.82Q1172.9299999999998 308.84 1184.6599999999999 308.84Z" fill="#f4f1ea" stroke="#111" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/>
+<rect x="548" y="372" width="687" height="12" fill="#c8102e"/>
+</svg>

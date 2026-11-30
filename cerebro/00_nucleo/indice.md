@@ -10,7 +10,7 @@
 
 **Bens (`cerebro/bens/`):** `pc.md`, `pc-avo.md` (Dell Latitude 7400 da avó, em Taubaté), `celular.md`. Nunca senha.
 
-**Projetos (`cerebro/projetos/`):** `mapa.md` (todos os projetos: descrição e endereço da pasta de cada um; acesso pedido pasta por pasta). Ficha detalhada nasce quando ele citar; modelo no `LEIA-ME.md`. Fichas existentes: `homenagem-jarvis.md`, `bela-laje.md`.
+**Projetos (`cerebro/projetos/`):** `mapa.md` (todos os projetos: descrição e endereço da pasta de cada um; acesso pedido pasta por pasta). Ficha detalhada nasce quando ele citar; modelo no `LEIA-ME.md`. Fichas existentes: `homenagem-jarvis.md`, `bela-laje.md`, `lives.md` (kit de lives do canal Mariotto).
 
 **Futuro (`cerebro/futuro/`):** planos e metas (1 ano, 5 anos, sonhos).
 

@@ -10,3 +10,6 @@
 - Em 25/11/2026 o Windows já usava 11 GB de arquivo de paginação: RAM apertada. [J 2026-11-25]
 - O driver de vídeo travou duas vezes em 24/11/2026 (18:34 e 18:38), na tarde dos testes da Jarvis Cam; driver AMD atualizado em 25/11 de madrugada. [J 2026-11-25]
 - Usa PowerShell 5.1 (comando em linha vai com `;`, não `&&`) e `py`, não `python`. Navegador: Brave. [J 2026-11-25]
+- Em 29/11/2026 o CPU-Z confirmou Ryzen 7 5700G. OBS instalado. [J 2026-11-30]
+- Internet (Claro, Guarulhos): 322,36 Mbps de descida, 192,92 de subida, 4 ms [J 2026-11-30]
+- Joga no PC e no celular (deitado); as cenas de live cobrem os dois. [S 2026-11-30]

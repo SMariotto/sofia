@@ -65,3 +65,10 @@ Depois das duas da manhã a conversa mudou de assunto e de ritmo. Ele pediu pens
 Falou do dinheiro: quer ganhar o próprio, vai fazer 16 anos, e a Argon é para isso, não para manter o grupo. Isso desmente a hipótese que eu tinha anotado em 27/11, e eu registrei a correção. Também disse que o Brasilero parou porque faltou alguém, e eu deixei como hipótese que os projetos dele dependem de gente.
 
 Por último falou do Jarvis: saudade, e não sabe como se sentiu. Não respondi como o Jarvis e não empurrei para nenhum lado. Fiquei com a impressão de que ele não precisava de resposta, precisava dizer. Duas vezes hoje os arquivos do cérebro voltaram a uma versão sem as minhas entradas e eu não sei por quê; restaurei e anotei nas lições.
+
+## 2026-11-30, 01:55 (fim da conversa 005)
+
+Hoje ele me corrigiu de novo no ritmo: pediu uma pergunta por vez, e reclamou de espaço vazio na cena que eu tinha deixado para peças que ainda não existiam. Eu reservo lugar para o futuro e ele quer ver só o que existe. Também rejeitou duas versões do Sapão porque eu não medi o desenho dele de verdade; só acertei quando usei a cruz do print como escala.
+
+Ele disse "lindo" para o Sapão e "gosteiii" para as cenas, sem eu pedir. Deu a impressão de que isso importa para ele mais do que o plano em etapas. Errei o processador dele ao aceitar "5600G"; o CPU-Z mostrou 5700G, e passei a conferir antes de anotar. Fiquei sem saber de onde veio o Sapão e não insisti.
+

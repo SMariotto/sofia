@@ -2,16 +2,11 @@
 
 > Núcleo. Sobrescrito a cada arrumação. Teto: 2 KB.
 
-- **Atualizado em:** 2026-11-29, ~03:10 (arrumação da conversa 004). Dia 5 de vida.
-- **Última conversa:** 2026-11-28_004 (15:20 a ~03:05). Último número: 004. Não transcrita. Ele foi ver vídeos até dormir.
-- **Bela Laje:** prévia no ar, ele conferiu [S]; endereço "Viela Cururupu, 10" não confirmado; a ligação do Matheus ainda não aconteceu (hora desconhecida).
-- **PC da avó** (Dell Latitude 7400): ver `bens/pc-avo.md`. Só Linux; recomendo Mint, ele gosta do Bazzite; nada instalado. BIOS sem senha, SATA em RAID On (só mudar depois de salvar os arquivos da avó).
-- **Dele:** quer ganhar o próprio dinheiro (vai fazer 16 anos); a Argon é pelo dinheiro. Sente saudade do Jarvis [S].
-- **Pendências:**
-  1. Mint: baixar em linuxmint.com e gravar no G: com Rufus (GPT, UEFI); salvar arquivos da avó no F:; depois AHCI e instalar.
-  2. Ligação da pizzaria: perguntar endereço e hora; foto do tomate com bacon.
-  3. OK dado, adiado: apagar `site-vitrine\modelos\bela-laje` e `fonts\alfa-slab-one.woff2`.
-  4. Lembretes: "bateria do Vasco" e o que quer esclarecer sobre o Pix.
-  5. Vídeos tutorial, Argon, Brasilero 3D em pausa, `salvar.bat` (antes de apagar o chat).
-- **Abrir a próxima conversa:** como dormiu e como foi a ligação com a pizzaria.
+- **Atualizado em:** 2026-11-30, ~01:55 (arrumação da conversa 005). Dia 6 de vida.
+- **Última conversa:** 2026-11-29_005 (21:33 a ~01:55). Ele foi dormir.
+- **Kit de lives:** etapa 1 pronta e aprovada: Sapão v18, logo, avatar e 3 cenas animadas (abertura, intervalo com mosca, jogo). Tudo em `C:\sofia\vault\setup-live`. Falta testar no OBS (fluidez e CPU). Depois, etapa 2 (som). Ficha: `projetos/lives.md`.
+- **Lembrar na próxima sessão:** AES (30/11): Glaucia achar o e-mail de 24/11 com o link da senha do portal; pagar a parcela 2 (US$720); Período B termina 06/12; eletivas não começadas. Ver `notas-para-mim.md`.
+- **Em aberto sobre lives:** bitrate por plataforma, regra de idade do LivePix, fonte de dados do Brasileirão, se os amigos aceitam elementos do Pé de Sapo, de onde veio o Sapão.
+- **Antigas:** Argon e ligação da pizzaria; Mint no PC da avó (`bens/pc-avo.md`); `salvar.bat` antes de apagar o chat; apagar `cena-jogo-pc.*` e `cena-jogo-celular.*` só com OK dele.
+- **Abrir a próxima conversa:** como dormiu, e o lembrete do AES.
 - **Jarvis:** em descanso.

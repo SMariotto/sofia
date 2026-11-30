@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 620" width="1200" height="1240">
+  <defs>
+    <radialGradient id="skin" cx="35%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#f4f1ea"/><stop offset="0.55" stop-color="#d9d5cb"/><stop offset="1" stop-color="#a9a499"/>
+    </radialGradient>
+    <radialGradient id="skinH" cx="38%" cy="25%" r="90%">
+      <stop offset="0" stop-color="#f6f3ec"/><stop offset="0.6" stop-color="#dcd8ce"/><stop offset="1" stop-color="#b3aea3"/>
+    </radialGradient>
+    <clipPath id="bodyclip"><ellipse cx="300" cy="410" rx="142" ry="128"/></clipPath>
+    <g id="thigh">
+      <path d="M222 372 C140 345 72 410 84 488 C89 523 108 544 140 550 L246 542 C226 505 232 440 262 404 Z" fill="url(#skin)"/>
+      <path d="M118 470 C130 500 160 520 205 524" fill="none" stroke-width="6"/>
+      <circle cx="150" cy="420" r="5" fill="#111" opacity=".25" stroke="none"/>
+      <circle cx="175" cy="445" r="4" fill="#111" opacity=".25" stroke="none"/>
+      <circle cx="132" cy="455" r="4" fill="#111" opacity=".25" stroke="none"/>
+      <circle cx="185" cy="400" r="3.5" fill="#111" opacity=".25" stroke="none"/>
+      <ellipse cx="92" cy="556" rx="24" ry="13" fill="url(#skin)"/>
+      <ellipse cx="128" cy="563" rx="24" ry="13" fill="url(#skin)"/>
+      <ellipse cx="166" cy="562" rx="24" ry="13" fill="url(#skin)"/>
+    </g>
+    <g id="arm">
+      <path d="M230 452 C224 436 248 428 264 438 C274 444 279 452 281 460 C262 486 246 508 246 538 L204 538 C200 508 208 480 230 452 Z" fill="url(#skin)"/>
+      <ellipse cx="196" cy="552" rx="15" ry="11" fill="url(#skin)"/>
+      <ellipse cx="222" cy="557" rx="15" ry="11" fill="url(#skin)"/>
+      <ellipse cx="248" cy="552" rx="15" ry="11" fill="url(#skin)"/>
+    </g>
+    <path id="armc" d="M-12,0 L-12,-12 Q-16,-46 -33,-74 L33,-74 Q16,-46 12,-12 L12,0 Z"/>
+    <g id="oc">
+      <use xlink:href="#armc"/>
+      <use xlink:href="#armc" transform="rotate(90)"/>
+      <use xlink:href="#armc" transform="rotate(180)"/>
+      <use xlink:href="#armc" transform="rotate(270)"/>
+    </g>
+  <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="620">
+      <rect width="600" height="620" fill="#fff"/>
+      <g transform="translate(292 418) scale(0.7)" fill="#000" stroke="#000" stroke-width="22" stroke-linejoin="round"><use xlink:href="#oc"/></g>
+    </mask>
+  <clipPath id="regfaixa"><rect x="30" y="362" width="540" height="96" transform="rotate(-30 300 410)"/></clipPath>
+    <mask id="nobanda" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="620">
+      <rect width="600" height="620" fill="#fff"/>
+      <rect x="30" y="362" width="540" height="96" fill="#000" transform="rotate(-30 300 410)"/>
+    </mask>
+  </defs>
+
+  <!-- sombra no chão -->
+  <g>
+  <ellipse cx="300" cy="580" rx="230" ry="20" fill="#111" opacity=".28"/>
+
+  <g stroke="#111" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- coxas e pés traseiros -->
+    <use xlink:href="#thigh"/>
+    <use xlink:href="#thigh" transform="translate(600 0) scale(-1 1)"/>
+    <!-- corpo -->
+    <ellipse cx="300" cy="410" rx="142" ry="128" fill="url(#skin)"/>
+    <g clip-path="url(#bodyclip)" stroke="none">
+      <!-- sombra inferior da barriga -->
+      <ellipse cx="330" cy="520" rx="170" ry="70" fill="#111" opacity=".16"/>
+    </g>
+    <!-- contorno do corpo: fica por baixo dos bracos -->
+    <ellipse cx="300" cy="410" rx="142" ry="128" fill="none"/>
+    <!-- bracos -->
+    <g mask="url(#nobanda)"><use xlink:href="#arm" transform="translate(600 0) scale(-1 1)"/></g>
+    <!-- faixa: fica na frente do braco esquerdo -->
+    <g clip-path="url(#bodyclip)" stroke="none">
+      <!-- faixa (com recorte em volta da cruz) -->
+      <g mask="url(#gap)">
+      <rect x="30" y="362" width="540" height="96" fill="#111" transform="rotate(-30 300 410)"/>
+      </g>
+    </g>
+    <!-- braco na frente da faixa -->
+    <use xlink:href="#arm"/>
+    <g transform="translate(0 -30)">
+    <!-- papo -->
+    <ellipse cx="300" cy="340" rx="100" ry="46" fill="url(#skinH)"/>
+    <!-- cabeca -->
+    <path d="M136 292 C124 214 196 172 300 172 C404 172 476 214 464 292 C458 338 384 356 300 356 C216 356 142 338 136 292 Z" fill="url(#skinH)"/>
+    <circle cx="260" cy="205" r="4" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="300" cy="196" r="4" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="340" cy="205" r="4" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="300" cy="224" r="3" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="170" cy="272" r="3.5" fill="#111" opacity=".25" stroke="none"/>
+    <circle cx="430" cy="272" r="3.5" fill="#111" opacity=".25" stroke="none"/>
+    <!-- olhos saltados -->
+    <circle cx="212" cy="202" r="52" fill="url(#skinH)"/>
+    <circle cx="388" cy="202" r="52" fill="url(#skinH)"/>
+    <circle cx="214" cy="208" r="36" fill="#e9e4c6" stroke-width="5"/>
+    <circle cx="386" cy="208" r="36" fill="#e9e4c6" stroke-width="5"/>
+    <ellipse cx="224" cy="216" rx="26" ry="15" fill="#111" stroke="none"/>
+    <ellipse cx="396" cy="216" rx="26" ry="15" fill="#111" stroke="none"/>
+    <circle cx="214" cy="212" r="5" fill="#fff" stroke="none"/>
+    <circle cx="386" cy="212" r="5" fill="#fff" stroke="none"/>
+    <!-- palpebras (olhar de deboche) -->
+    <path d="M176 212 A38 38 0 0 1 252 204 L252 214 Q214 224 176 212 Z" fill="url(#skinH)" stroke-width="7"/>
+    <path d="M348 204 A38 38 0 0 1 424 212 Q386 224 348 214 Z" fill="url(#skinH)" stroke-width="7"/>
+    <!-- sobrancelhas -->
+    <path d="M168 168 Q214 138 262 176" fill="none" stroke-width="13"/>
+    <path d="M338 176 Q386 138 432 168" fill="none" stroke-width="13"/>
+    <!-- narinas -->
+    <ellipse cx="282" cy="268" rx="6" ry="4" fill="#111" stroke="none"/>
+    <ellipse cx="318" cy="268" rx="6" ry="4" fill="#111" stroke="none"/>
+    <!-- boca com sorriso torto -->
+    <path d="M148 300 Q220 346 300 342 Q390 340 456 292" fill="none" stroke-width="9"/>
+    </g>
+  </g>
+
+  </g>
+  <!-- cruz da Ordem de Cristo (a do Vasco), toda vermelha -->
+  <g transform="translate(292 418) scale(0.7)" fill="#c8102e"><use xlink:href="#oc"/></g>
+</svg>
