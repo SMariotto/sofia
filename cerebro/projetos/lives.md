@@ -82,3 +82,4 @@ Só passa para a etapa seguinte quando a anterior foi usada numa live de verdade
 - 01:41 [S]: aprovou fazer o intervalo. Fiz intervalo-animado.html (mesma base animada da abertura, título VOLTAMOS JÁ, contagem de 10 min por padrão). Etapa 1 completa: abertura, jogo e intervalo. Só falta ele reagir e testar tudo no OBS.
 - 01:45 [S]: pediu no intervalo o sapo dando língua numa mosca, e uma animação na cena de jogo; disse que não dá para testar no OBS agora. Feito: intervalo com mosca (voo em zigue-zague, língua, engole, a cada 16 s) e jogo-animado.html (molduras entrando, barrinha deslizando, brilho na webcam, plaquinha animada). Parâmetro ?seek=N para congelar num instante (teste). Verificado só por quadros parados. Teste no OBS adiado.
 - 01:49 [S]: aprovou o intervalo com a mosca e o jogo animado ("gosteiiii"). Etapa 1 pronta, falta só o teste no OBS.
+- 30/11: OBS e cenas em `lives-obs.md`; câmera do celular em `camera-celular.md`.

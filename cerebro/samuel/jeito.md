@@ -21,3 +21,7 @@
 - Me para com "calma" e "uma coisa por vez" quando eu empilho passos, e isso melhora a conversa [O 2026-11-29]
 - Quando diz que algo é "engraçado", geralmente é bom; eu lia como ruim [S 2026-11-29]
 - Na madrugada gosta de conversar solto e filosofar; pediu que eu conduza ("você decide e me pergunta") e traga pensamentos meus [S 2026-11-29]
+- Separa projetos: "isso é projeto novo, hotkeys"; me corrigiu quando encaixei o atalho no app da câmera [O 2026-11-30]
+- Corta o que não quer sem cerimônia ("não quero fazer isso não, tira isso de botões extras") [O 2026-11-30]
+- Aprova com uma palavra ("certinho", "perfeito"); quando algo falha, diz o sintoma curto ("nada funciona no painel") e deixa o diagnóstico comigo [O 2026-11-30]
+- Corrige quando presumo que ele já fez algo: "calma, n fiz nada disso ai, vou dormir" [O 2026-12-01]

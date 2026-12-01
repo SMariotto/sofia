@@ -1,0 +1,238 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0b0b0d"><title>Câmera do celular</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{margin:0;height:100%;background:#0b0b0d;color:#f4f1ea;font:16px system-ui,sans-serif;overflow:hidden}
+#app{display:grid;height:100%;grid-template-columns:1.15fr 1fr;grid-template-rows:auto 1fr;gap:10px;padding:10px}
+@media (orientation:portrait){#app{grid-template-columns:1fr;grid-template-rows:auto 38vh 1fr}}
+header{grid-column:1/-1;display:flex;align-items:center;gap:10px;justify-content:space-between}
+#hora{font-size:34px;font-weight:700;letter-spacing:1px}
+.pill{padding:5px 10px;border-radius:99px;background:#1a1a1f;font-size:13px;color:#aaa;white-space:nowrap}
+.pill.ok{color:#7be29a}.pill.ruim{color:#ff7b8a}.pill.aviso{color:#ffd166}
+#previa{position:relative;border-radius:14px;overflow:hidden;background:#000;min-height:0}
+#previa video{width:100%;height:100%;object-fit:contain;background:#000}
+#previa .tag{position:absolute;left:8px;top:8px}
+#botoes{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start;overflow-y:auto;min-height:0}
+button{font:inherit;color:inherit;border:0;border-radius:14px;background:#1a1a1f;padding:14px 8px;min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+button b{font-size:17px}button small{color:#9a9aa3;font-size:12px}
+button:active{background:#26262d}
+button.off{background:#5a1420}button.off small{color:#ffb3bd}
+button.luz{background:#f4f1ea;color:#111}button.luz small{color:#555}
+button.go{background:#c8102e;grid-column:1/-1;min-height:72px}button.go b{font-size:22px}
+#luz{position:fixed;inset:0;background:#fff;display:none;z-index:50}
+#luz.quente{background:#ffe9c9}
+#luz .x{position:absolute;right:14px;top:14px;width:52px;height:52px;min-height:0;padding:0;border-radius:50%;background:rgba(0,0,0,.12);color:#444;font-size:26px}
+#luz .tom{position:absolute;left:14px;top:14px;min-height:0;padding:10px 14px;background:rgba(0,0,0,.12);color:#444;border-radius:99px;flex-direction:row}
+#luz .dica{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:rgba(0,0,0,.3);font-size:13px}
+#aj{position:fixed;inset:0;background:rgba(11,11,13,.97);z-index:40;display:none;flex-direction:column;padding:12px;gap:8px;overflow:auto}
+#aj h2{margin:0;font-size:19px;display:flex;justify-content:space-between;align-items:center}
+#aj .lin{background:#1a1a1f;border-radius:12px;padding:8px 12px;display:grid;grid-template-columns:130px 1fr 70px;gap:10px;align-items:center;font-size:14px}
+#aj .lin input[type=range]{width:100%;height:30px}
+#aj .lin select{grid-column:2/4;background:#26262d;color:inherit;border:0;border-radius:8px;padding:8px;font:inherit}
+#aj .lin output{text-align:right;color:#9a9aa3;font-size:13px}
+#aj .acoes{display:flex;gap:8px}#aj .acoes button{min-height:52px;flex:1}
+#aj .nota{color:#9a9aa3;font-size:13px;line-height:1.4}
+#msg{position:fixed;left:10px;right:10px;bottom:10px;background:#2a1116;color:#ffb3bd;border-radius:12px;padding:10px 12px;display:none;z-index:60;font-size:14px}
+</style></head><body>
+<div id="app">
+ <header><div id="hora">--:--</div><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><span class="pill" id="pCPU" style="display:none"></span><span class="pill" id="pRAM" style="display:none"></span><span class="pill" id="pPC">PC: ...</span><span class="pill" id="pOBS">OBS: ...</span><span class="pill" id="pFmt">sem câmera</span></div></header>
+ <div id="previa"><video id="pv" autoplay muted playsinline></video><span class="pill tag" id="pBit"></span></div>
+ <div id="botoes">
+  <button class="go" id="bLigar"><b>Ligar câmera</b><small>abre a câmera e o microfone e manda para o OBS</small></button>
+  <button id="bMic"><b>Microfone ligado</b><small>toque para mutar</small></button>
+  <button id="bCam"><b>Câmera ligada</b><small>toque para deixar preta</small></button>
+  <button class="luz" id="bLuz"><b>Luz branca</b><small>tela clara para iluminar</small></button>
+  <button id="bTroca"><b>Trocar câmera</b><small id="sTroca">frontal</small></button>
+  <button id="bQual"><b>Qualidade</b><small id="sQual">1080p</small></button>
+  <button id="bFps"><b>Taxa de quadros</b><small id="sFps">30 fps</small></button>
+  <button id="bAj"><b>Ajustes da câmera</b><small>exposição, cor, zoom</small></button>
+  <button id="bFlash"><b>Flash</b><small id="sFlash">só na câmera traseira</small></button>
+  <button id="bTela"><b>Tela cheia</b><small>esconde as barras</small></button>
+ </div>
+</div>
+<div id="luz"><button class="x" id="luzX">&times;</button><button class="tom" id="luzTom">Tom: branco</button><div class="dica">toque duas vezes para voltar &middot; deixe o brilho do celular no máximo</div></div>
+<div id="aj"><h2><span>Ajustes da câmera</span><button id="ajX" style="min-height:44px;padding:8px 16px">Fechar</button></h2><div id="ajLista"></div>
+ <div class="acoes"><button id="ajAuto"><b>Voltar ao automático</b></button><button id="ajSalvar"><b>Salvar estes ajustes</b></button></div>
+ <div class="nota" id="ajNota"></div></div>
+<div id="msg"></div>
+<script>
+var $=function(i){return document.getElementById(i)};
+var P=new URLSearchParams(location.search);
+var stream=null,pc=null,ws=null,sender={v:null,a:null},obsPresente=false,recebendo=false;
+var torchOn=false,micOn=true,camOn=true,facing='user',quals=[[1920,1080,'1080p'],[1280,720,'720p'],[854,480,'480p']],qi=0,wake=null,fps=30;
+function msg(t){var m=$('msg');m.textContent=t;m.style.display=t?'block':'none';if(t)setTimeout(function(){if(m.textContent===t)m.style.display='none'},6000)}
+function pill(id,txt,cls){var e=$(id);e.textContent=txt;e.className='pill'+(cls?' '+cls:'')}
+function relogio(){var d=new Date();$('hora').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
+setInterval(relogio,1000);relogio();
+
+/* ---- servidor (PC) ---- */
+function conectar(){
+  ws=new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/ws?papel=celular');
+  ws.onopen=function(){pill('pPC','PC: conectado','ok');setTimeout(enviarEstado,300)};
+  ws.onclose=function(){pill('pPC','PC: sem conexão','ruim');obsPresente=false;pill('pOBS','OBS: ?','');setTimeout(conectar,1500)};
+  ws.onmessage=async function(e){
+    var m=JSON.parse(e.data);
+    if(m.tipo==='presentes'){obsPresente=m.papeis.indexOf('obs')>=0;marcaOBS()}
+    else if(m.tipo==='entrou'&&m.papel==='obs'){obsPresente=true;marcaOBS();oferecer()}
+    else if(m.tipo==='obs-pronto'){obsPresente=true;marcaOBS();oferecer()}
+    else if(m.tipo==='saiu'&&m.papel==='obs'){obsPresente=false;recebendo=false;marcaOBS()}
+    else if(m.tipo==='resposta'&&pc){try{await pc.setRemoteDescription({type:'answer',sdp:m.sdp})}catch(x){}}
+    else if(m.tipo==='candidato'&&pc&&m.c){try{await pc.addIceCandidate(m.c)}catch(x){}}
+    else if(m.tipo==='obs-recebendo'){recebendo=true;marcaOBS()}
+    else if(m.tipo==='entrou'&&m.papel==='painel'||m.tipo==='pedir-estado'){enviarEstado()}
+    else if(m.tipo==='cmd'){try{await comando(m)}catch(x){}enviarEstado()}
+  };
+}
+function marcaOBS(){pill('pOBS',obsPresente?(recebendo?'OBS: recebendo':'OBS: aberto'):'OBS: fechado',obsPresente?'ok':'ruim')}
+function enviar(o){if(ws&&ws.readyState===1)ws.send(JSON.stringify(o))}
+conectar();
+
+/* ---- uso do PC ---- */
+function nivel(v,a,b){return v>=b?'ruim':(v>=a?'aviso':'ok')}
+async function lerPC(){
+  if(!ws||ws.readyState!==1)return;
+  try{var r=await fetch('/stats',{cache:'no-store'}),d=await r.json();
+    if(!d.ok){$('pCPU').style.display=$('pRAM').style.display='none';return}
+    pill('pCPU','CPU '+d.cpu+'%',nivel(d.cpu,70,90));
+    pill('pRAM','RAM '+d.ram+'% ('+d.ram_usada_gb+'/'+d.ram_total_gb+' GB)',nivel(d.ram,80,90));
+    $('pCPU').style.display=$('pRAM').style.display='';
+  }catch(x){$('pCPU').style.display=$('pRAM').style.display='none'}
+}
+setInterval(lerPC,2000);
+
+/* ---- camera e microfone ---- */
+async function abrir(){
+  var q=quals[qi];
+  var s=await navigator.mediaDevices.getUserMedia({
+    video:{facingMode:{ideal:facing},width:{ideal:q[0]},height:{ideal:q[1]},frameRate:{ideal:fps}},
+    audio:{echoCancellation:false,noiseSuppression:true,autoGainControl:false}});
+  return s;
+}
+async function ligar(){
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+    msg('O Chrome bloqueou a câmera nesta página porque a conexão não é segura. Use o endereço http://localhost:8765/celular (com adb reverse) ou ative "Insecure origins treated as secure" em chrome://flags com este endereço.');return}
+  try{
+    if(stream)stream.getTracks().forEach(function(t){t.stop()});
+    stream=await abrir();
+  }catch(e){msg('Não consegui abrir a câmera ou o microfone: '+e.name+'. Permita o acesso quando o Chrome perguntar.');return}
+  stream.getAudioTracks().forEach(function(t){t.enabled=micOn});
+  stream.getVideoTracks().forEach(function(t){t.enabled=camOn});
+  var pv=$('pv');pv.srcObject=stream;pv.style.transform=facing==='user'?'scaleX(-1)':'none';
+  var st=stream.getVideoTracks()[0].getSettings();
+  pill('pFmt',(st.width||'?')+'x'+(st.height||'?')+' '+Math.round(st.frameRate||0)+'fps','ok');
+  $('bLigar').querySelector('b').textContent='Câmera ligada';$('bLigar').querySelector('small').textContent='toque para reabrir';
+  if(facingAtual!==facing){atuais={};torchOn=false;facingAtual=facing}
+  chave=chaveBase+'_'+facing;travaTela();aplicaSalvos();oferecer();
+}
+async function oferecer(){
+  if(!stream||!obsPresente)return;
+  if(pc){try{pc.close()}catch(x){}}
+  recebendo=false;marcaOBS();
+  pc=new RTCPeerConnection({iceServers:[]});
+  pc.onicecandidate=function(e){if(e.candidate)enviar({tipo:'candidato',c:e.candidate})};
+  stream.getTracks().forEach(function(t){var s=pc.addTrack(t,stream);if(t.kind==='video')sender.v=s;else sender.a=s});
+  try{var p=sender.v.getParameters();if(!p.encodings||!p.encodings.length)p.encodings=[{}];p.encodings[0].maxBitrate=8000000;await sender.v.setParameters(p)}catch(x){}
+  var o=await pc.createOffer();await pc.setLocalDescription(o);
+  enviar({tipo:'oferta',sdp:pc.localDescription.sdp});
+}
+$('bLigar').onclick=ligar;
+
+/* ---- botoes ---- */
+$('bMic').onclick=function(){micOn=!micOn;if(stream)stream.getAudioTracks().forEach(function(t){t.enabled=micOn});
+  var b=$('bMic');b.className=micOn?'':'off';b.querySelector('b').textContent=micOn?'Microfone ligado':'Microfone mutado';b.querySelector('small').textContent=micOn?'toque para mutar':'toque para ligar'};
+$('bCam').onclick=function(){camOn=!camOn;if(stream)stream.getVideoTracks().forEach(function(t){t.enabled=camOn});
+  var b=$('bCam');b.className=camOn?'':'off';b.querySelector('b').textContent=camOn?'Câmera ligada':'Câmera preta';b.querySelector('small').textContent=camOn?'toque para deixar preta':'toque para ligar'};
+$('bTroca').onclick=async function(){facing=facing==='user'?'environment':'user';$('sTroca').textContent=facing==='user'?'frontal':'traseira';if(stream)await ligar()};
+$('bQual').onclick=async function(){qi=(qi+1)%quals.length;$('sQual').textContent=quals[qi][2];if(stream)await ligar()};
+$('bTela').onclick=function(){var d=document.documentElement;if(document.fullscreenElement)document.exitFullscreen();else if(d.requestFullscreen)d.requestFullscreen().catch(function(){})};
+/* ---- ajustes da camera ---- */
+$('bFps').onclick=async function(){fps=fps===30?60:30;$('sFps').textContent=fps+' fps';if(stream)await ligar()};
+var CTRL=[['exposureCompensation','Exposição (brilho)'],['exposureTime','Tempo de exposição'],['iso','ISO (sensibilidade)'],['colorTemperature','Temperatura de cor'],['brightness','Brilho'],['contrast','Contraste'],['saturation','Saturação'],['sharpness','Nitidez'],['zoom','Zoom'],['focusDistance','Foco manual']];
+var MODOS=[['exposureMode','Modo de exposição'],['whiteBalanceMode','Balanço de branco'],['focusMode','Modo de foco']];
+var chaveBase='camcel_ajustes_'+location.host,chave=chaveBase+'_user',facingAtual='user';
+function salvos(){try{return JSON.parse(localStorage.getItem(chave)||'{}')}catch(x){return {}}}
+var atuais={};
+async function aplica(o){var t=stream&&stream.getVideoTracks()[0];if(!t)return false;
+  o=Object.assign({},o);var cp=t.getCapabilities?t.getCapabilities():{};
+  function manual(m,ks){for(var i=0;i<ks.length;i++){if(o[ks[i]]!==undefined&&cp[m]&&cp[m].indexOf('manual')>=0){o[m]='manual';atuais[m]='manual';return}}}
+  manual('exposureMode',['exposureTime','iso']);manual('whiteBalanceMode',['colorTemperature']);manual('focusMode',['focusDistance']);
+  try{await t.applyConstraints({advanced:[o]});return true}catch(x){return false}}
+async function aplicaSalvos(){var sv=salvos(),ks=Object.keys(sv);if(!ks.length)return;var ok=0;for(var i=0;i<ks.length;i++){var o={};o[ks[i]]=sv[ks[i]];if(await aplica(o)){ok++;atuais[ks[i]]=sv[ks[i]]}}}
+function abreAjustes(){
+  if(!stream){msg('Ligue a câmera primeiro.');return}
+  var t=stream.getVideoTracks()[0],cap=t.getCapabilities?t.getCapabilities():{},set=t.getSettings(),L=$('ajLista');L.innerHTML='';var n=0,tem=[];
+  MODOS.forEach(function(m){var c=cap[m[0]];if(!c||!c.length)return;n++;tem.push(m[0]);
+    var d=document.createElement('div');d.className='lin';d.innerHTML='<span>'+m[1]+'</span><span></span><span></span>';var sel=document.createElement('select');
+    c.forEach(function(v){var op=document.createElement('option');op.value=v;op.textContent=v;if((atuais[m[0]]||set[m[0]])===v)op.selected=true;sel.appendChild(op)});
+    sel.onchange=function(){atuais[m[0]]=sel.value;var o={};o[m[0]]=sel.value;aplica(o)};d.appendChild(sel);L.appendChild(d)});
+  CTRL.forEach(function(c){var r=cap[c[0]];if(!r||r.min===undefined||r.max===undefined)return;n++;tem.push(c[0]);
+    var d=document.createElement('div');d.className='lin';var v=atuais[c[0]]!==undefined?atuais[c[0]]:(set[c[0]]!==undefined?set[c[0]]:r.min);
+    d.innerHTML='<span>'+c[1]+'</span><input type="range" min="'+r.min+'" max="'+r.max+'" step="'+(r.step||(r.max-r.min)/100)+'" value="'+v+'"><output></output>';
+    var i=d.querySelector('input'),out=d.querySelector('output');out.textContent=Number(v).toFixed(r.step&&r.step>=1?0:2);
+    i.oninput=function(){var x=parseFloat(i.value);out.textContent=x.toFixed(r.step&&r.step>=1?0:2);atuais[c[0]]=x;var o={};o[c[0]]=x;aplica(o)};L.appendChild(d)});
+  $('ajNota').textContent=n?('Controles que esta câmera aceita: '+tem.join(', ')+'. Mexer no tempo de exposição ou no ISO pode pedir que o modo de exposição esteja em manual. "Voltar ao automático" reabre a câmera.'):'Esta câmera não informou nenhum controle ajustável pelo navegador.';
+  $('aj').style.display='flex';
+}
+$('bAj').onclick=abreAjustes;
+$('ajX').onclick=function(){$('aj').style.display='none'};
+$('ajSalvar').onclick=function(){try{localStorage.setItem(chave,JSON.stringify(atuais));msg('Ajustes salvos. Serão reaplicados ao ligar a câmera.')}catch(x){msg('Não deu para salvar.')}};
+$('ajAuto').onclick=async function(){atuais={};try{localStorage.removeItem(chave)}catch(x){}$('aj').style.display='none';await ligar()};
+/* luz branca */
+var ultimoToque=0,quente=false;
+function luz(on){$('luz').style.display=on?'block':'none'}
+$('bLuz').onclick=function(){luz(true)};
+$('luzX').onclick=function(e){e.stopPropagation();luz(false)};
+$('luzTom').onclick=function(e){e.stopPropagation();quente=!quente;$('luz').className=quente?'quente':'';this.textContent='Tom: '+(quente?'quente':'branco')};
+$('luz').addEventListener('click',function(){var t=Date.now();if(t-ultimoToque<350)luz(false);ultimoToque=t});
+/* tela sempre ligada */
+async function travaTela(){try{if(navigator.wakeLock)wake=await navigator.wakeLock.request('screen')}catch(x){}}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&stream)travaTela()});
+/* taxa de envio */
+setInterval(async function(){if(!pc||pc.connectionState!=='connected'){$('pBit').textContent='';return}
+  try{var r=await pc.getStats(),b=0,t=0;r.forEach(function(s){if(s.type==='outbound-rtp'&&s.kind==='video'){b=s.bytesSent;t=s.timestamp}});
+    if(window.__b0){var kbps=(b-window.__b0)*8/(t-window.__t0);$('pBit').textContent=(kbps/1000).toFixed(1)+' Mbps'}window.__b0=b;window.__t0=t}catch(x){}},2000);
+
+/* ---- controle remoto (painel no PC) ---- */
+aplicaSalvos=async function(){var alvo=Object.assign({},salvos(),atuais),ks=Object.keys(alvo);delete alvo.torch;for(var i=0;i<ks.length;i++){if(ks[i]==='torch')continue;var o={};o[ks[i]]=alvo[ks[i]];if(await aplica(o))atuais[ks[i]]=alvo[ks[i]]}};
+function caps(){
+  var t=stream&&stream.getVideoTracks()[0];if(!t||!t.getCapabilities)return [];var cap=t.getCapabilities(),set=t.getSettings(),out=[];
+  MODOS.forEach(function(m){var c=cap[m[0]];if(c&&c.length)out.push({k:m[0],nome:m[1],tipo:'modo',opcoes:c,valor:atuais[m[0]]||set[m[0]]})});
+  CTRL.forEach(function(c){var r=cap[c[0]];if(r&&r.min!==undefined&&r.max!==undefined)out.push({k:c[0],nome:c[1],tipo:'faixa',min:r.min,max:r.max,step:r.step||(r.max-r.min)/100,valor:atuais[c[0]]!==undefined?atuais[c[0]]:set[c[0]]})});
+  return out;
+}
+function enviarEstado(){
+  enviar({tipo:'estado',ligado:!!stream,mic:micOn,cam:camOn,luz:$('luz').style.display==='block',quente:quente,facing:facing,qual:quals[qi][2],fps:fps,fmt:$('pFmt').textContent,caps:caps(),torchOk:temTorch(),torch:torchOn});
+}
+function temTorch(){var t=stream&&stream.getVideoTracks()[0];if(!t||!t.getCapabilities)return false;var c=t.getCapabilities();return !!c.torch}
+function marcaFlash(){var ok=temTorch(),b=$('bFlash');b.className=torchOn?'luz':'';b.querySelector('b').textContent=torchOn?'Flash ligado':'Flash';$('sFlash').textContent=!stream?'ligue a câmera':(ok?(torchOn?'toque para apagar':'toque para acender'):(facing==='user'?'só na câmera traseira':'esta câmera não tem flash'))}
+async function setFlash(v){if(!temTorch()){torchOn=false;marcaFlash();return false}var ok=await aplica({torch:!!v});if(ok)torchOn=!!v;marcaFlash();return ok}
+var _ligar=ligar;ligar=async function(){await _ligar();if(torchOn)await setFlash(true);else marcaFlash();enviarEstado()};$('bLigar').onclick=ligar;
+var _luz=luz;luz=function(on){_luz(on);enviarEstado()};
+function setTom(q){quente=q;$('luz').className=q?'quente':'';$('luzTom').textContent='Tom: '+(q?'quente':'branco')}
+function setMic(v){micOn=v;if(stream)stream.getAudioTracks().forEach(function(t){t.enabled=micOn});var b=$('bMic');b.className=micOn?'':'off';b.querySelector('b').textContent=micOn?'Microfone ligado':'Microfone mutado';b.querySelector('small').textContent=micOn?'toque para mutar':'toque para ligar'}
+function setCam(v){camOn=v;if(stream)stream.getVideoTracks().forEach(function(t){t.enabled=camOn});var b=$('bCam');b.className=camOn?'':'off';b.querySelector('b').textContent=camOn?'Câmera ligada':'Câmera preta';b.querySelector('small').textContent=camOn?'toque para deixar preta':'toque para ligar'}
+$('bFlash').onclick=async function(){if(!stream){msg('Ligue a câmera primeiro.');return}if(!temTorch()){msg(facing==='user'?'O flash só funciona na câmera traseira. Toque em Trocar câmera.':'Esta câmera não informou flash para o navegador.');return}await setFlash(!torchOn);enviarEstado()};
+$('bMic').onclick=function(){setMic(!micOn);enviarEstado()};
+$('bCam').onclick=function(){setCam(!camOn);enviarEstado()};
+$('luzTom').onclick=function(e){e.stopPropagation();setTom(!quente);enviarEstado()};
+async function comando(m){
+  var a=m.acao;
+  if(a==='ligar')await ligar();
+  else if(a==='mic')setMic(m.valor===undefined?!micOn:!!m.valor);
+  else if(a==='cam')setCam(m.valor===undefined?!camOn:!!m.valor);
+  else if(a==='luz')luz(m.valor===undefined?$('luz').style.display!=='block':!!m.valor);
+  else if(a==='tom')setTom(m.valor===undefined?!quente:!!m.valor);
+  else if(a==='troca'){facing=facing==='user'?'environment':'user';$('sTroca').textContent=facing==='user'?'frontal':'traseira';if(stream)await ligar()}
+  else if(a==='qual'){qi=(qi+1)%quals.length;$('sQual').textContent=quals[qi][2];if(stream)await ligar()}
+  else if(a==='fps'){fps=fps===30?60:30;$('sFps').textContent=fps+' fps';if(stream)await ligar()}
+  else if(a==='flash'){if(stream&&temTorch())await setFlash(m.valor===undefined?!torchOn:!!m.valor)}
+  else if(a==='ajuste'&&m.chave){atuais[m.chave]=m.valor;var o={};o[m.chave]=m.valor;await aplica(o)}
+  else if(a==='salvar'){try{localStorage.setItem(chave,JSON.stringify(atuais))}catch(x){}}
+  else if(a==='auto'){atuais={};try{localStorage.removeItem(chave)}catch(x){}if(stream)await ligar()}
+}
+/* abrir a camera sozinho: ?auto=1 liga e lembra; ?auto=0 desliga o modo */
+(function(){var a=P.get('auto');try{if(a==='0')localStorage.removeItem('camcel_auto');else if(a==='1')localStorage.setItem('camcel_auto','1')}catch(x){}
+ var on=false;try{on=localStorage.getItem('camcel_auto')==='1'}catch(x){}
+ if(on)setTimeout(function(){ligar()},800)})();
+</script></body></html>

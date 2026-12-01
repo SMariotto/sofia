@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Moldura do chat</title>
+<style>
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:transparent}
+body.fundo{background:radial-gradient(ellipse at 50% 40%,#5a4a42,#1a1614)}
+#chat{position:absolute;box-sizing:border-box;left:30px;top:30px;width:380px;height:420px;border-radius:12px;background:rgba(12,12,12,.62);outline:3px solid #f4f1ea;outline-offset:2px;animation:inL .9s .1s cubic-bezier(.2,.9,.3,1) both}
+#chat:after{content:"";position:absolute;left:0;bottom:-7px;width:90px;height:5px;background:#c8102e;animation:slide 7s ease-in-out infinite;will-change:transform}
+@keyframes slide{0%,100%{transform:translateX(0)}50%{transform:translateX(290px)}}
+@keyframes inL{from{transform:translateX(-120px);opacity:0}to{transform:none;opacity:1}}
+body.leve #chat:after{display:none}
+</style></head><body>
+<div id="chat"></div>
+<script>
+// Moldura do chat, para ligar e desligar no olhinho do OBS. Camadas: camera, camera-cheia.html, este arquivo, chat (fonte Navegador em 30, 30, 380 x 420).
+var P=new URLSearchParams(location.search);
+if(P.get('leve')==='1')document.body.classList.add('leve');
+if(P.get('fundo')==='1')document.body.classList.add('fundo');
+</script></body></html>

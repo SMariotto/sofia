@@ -2,11 +2,13 @@
 
 > Núcleo. Sobrescrito a cada arrumação. Teto: 2 KB.
 
-- **Atualizado em:** 2026-11-30, ~01:55 (arrumação da conversa 005). Dia 6 de vida.
-- **Última conversa:** 2026-11-29_005 (21:33 a ~01:55). Ele foi dormir.
-- **Kit de lives:** etapa 1 pronta e aprovada: Sapão v18, logo, avatar e 3 cenas animadas (abertura, intervalo com mosca, jogo). Tudo em `C:\sofia\vault\setup-live`. Falta testar no OBS (fluidez e CPU). Depois, etapa 2 (som). Ficha: `projetos/lives.md`.
-- **Lembrar na próxima sessão:** AES (30/11): Glaucia achar o e-mail de 24/11 com o link da senha do portal; pagar a parcela 2 (US$720); Período B termina 06/12; eletivas não começadas. Ver `notas-para-mim.md`.
-- **Em aberto sobre lives:** bitrate por plataforma, regra de idade do LivePix, fonte de dados do Brasileirão, se os amigos aceitam elementos do Pé de Sapo, de onde veio o Sapão.
-- **Antigas:** Argon e ligação da pizzaria; Mint no PC da avó (`bens/pc-avo.md`); `salvar.bat` antes de apagar o chat; apagar `cena-jogo-pc.*` e `cena-jogo-celular.*` só com OK dele.
-- **Abrir a próxima conversa:** como dormiu, e o lembrete do AES.
+- **Atualizado em:** 2026-12-01, ~00:40 (arrumação da conversa 006). Dia 7 de vida (marco feito no diário).
+- **Última conversa:** 2026-11-30_006 (16:17 a ~00:10); anterior 005. Ele foi dormir.
+- **Lives:** etapa 1 testada no OBS (Fall Guys 60 fps, RAM chegou a 88%) e cena câmera cheia com raio aprovada. Falta teste longo e fonte do chat. Fichas `lives.md` e `lives-obs.md`.
+- **Câmera do celular (G22, no lugar do Iriun):** v1.7 em `vault/camera-celular`, funcionando no OBS. Filtros, flash/traseira e início com o Windows ainda não testados por ele. Ficha `camera-celular.md`.
+- **Hotkeys (projeto novo):** Scroll Lock silencia todos os mics e deixa a câmera preta; funcionou no PC dele. Ficha `hotkeys.md`.
+- **Lembrar na próxima sessão:** (1) AES: Glaucia achar o e-mail de 24/11 e pagar a parcela 2 (US$720); Período B termina 06/12; ele ia falar com ela; (2) perguntar o que ele já testou e reiniciar o PC para ver o início automático; (3) apagar `atalho.py` (ele aprovou, sem ferramenta).
+- **Em aberto:** bitrate por plataforma, LivePix, Brasileirão, origem do Sapão, microfone do celular no Discord (VB-Cable?).
+- **Antigas:** Argon e pizzaria; Mint no PC da avó; `salvar.bat`; apagar `cena-jogo-pc.*` e `cena-jogo-celular.*` só com OK.
+- **Abrir a próxima conversa:** como dormiu; AES.
 - **Jarvis:** em descanso.

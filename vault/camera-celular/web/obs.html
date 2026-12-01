@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Camera do celular (OBS)</title>
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
+#v,#gl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+#v.fora{inset:auto;left:0;top:0;width:2px;height:2px;opacity:.01;pointer-events:none}
+#gl{display:none}
+#info{position:absolute;left:12px;bottom:12px;color:#9cf;font:14px system-ui;display:none;text-shadow:0 0 4px #000;z-index:5}
+</style></head><body>
+<video id="v" autoplay playsinline></video><canvas id="gl"></canvas><div id="info"></div>
+<script>
+// Fonte Navegador do OBS: recebe a camera e o microfone do celular e aplica os filtros de imagem.
+// Opcoes: ?fit=contain  ?espelho=1  ?debug=1  ?mascara=1 (mostra onde o filtro de pele age)  ?teste=arquivo.mp4  ?f=suavizar:0.6,ruido:0.2
+var P=new URLSearchParams(location.search),v=document.getElementById('v'),gl_c=document.getElementById('gl'),info=document.getElementById('info');
+var fit=P.get('fit')==='contain'?'contain':'cover';v.style.objectFit=fit;gl_c.style.objectFit=fit;
+if(P.get('espelho')==='1'){v.style.transform='scaleX(-1)';gl_c.style.transform='scaleX(-1)'}
+if(P.get('debug')==='1')info.style.display='block';
+function dbg(t){info.textContent=t}
+
+/* ---------- filtros (WebGL) ---------- */
+var F={ligado:true,suavizar:0,ruido:0,brilho:0,contraste:0,saturacao:0,nitidez:0};
+if(P.get('f'))P.get('f').split(',').forEach(function(p){var a=p.split(':');F[a[0]]=parseFloat(a[1])});
+var falhaGL=false,gl=null,prog=null,tex=null,U={},ativoGL=false,mascara=P.get('mascara')==='1';
+var VS='attribute vec2 p;varying vec2 uv;void main(){uv=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}';
+var FS='precision highp float;varying vec2 uv;uniform sampler2D t;uniform vec2 px;uniform float sm,rd,br,ct,sa,nt,dbg;\n'+
+'float cbm(vec3 c){return -0.168736*c.r-0.331264*c.g+0.5*c.b;}float crm(vec3 c){return 0.5*c.r-0.418688*c.g-0.081312*c.b;}\n'+
+'void main(){vec3 c0=texture2D(t,uv).rgb;float am=max(rd,sm);vec3 o=c0;float mk=0.;\n'+
+'if(am>0.001||dbg>0.5){float R=3.+4.*am,sr=0.05+0.11*am;vec3 acc=c0;float w=1.;\n'+
+' for(int i=0;i<20;i++){float a=float(i)*2.39996,r=sqrt((float(i)+.5)/20.)*R;vec2 d=vec2(cos(a),sin(a))*r*px;vec3 s=texture2D(t,uv+d).rgb;vec3 df=s-c0;float ww=exp(-dot(df,df)/(2.*sr*sr))*exp(-r*r/(2.*R*R*.45));acc+=s*ww;w+=ww;}\n'+
+' vec3 B=acc/w;float y=dot(B,vec3(.299,.587,.114));float cb=cbm(B),cr=crm(B);\n'+
+' mk=smoothstep(-.11,-.08,cb)*(1.-smoothstep(.01,.04,cb))*smoothstep(.06,.09,cr)*(1.-smoothstep(.2,.24,cr))*smoothstep(.12,.24,y);\n'+
+' float k=clamp(max(rd,sm*mk),0.,1.);o=mix(c0,B,k*.92);}\n'+
+'if(nt>0.001){vec3 a=(texture2D(t,uv+vec2(px.x,0.)).rgb+texture2D(t,uv-vec2(px.x,0.)).rgb+texture2D(t,uv+vec2(0.,px.y)).rgb+texture2D(t,uv-vec2(0.,px.y)).rgb)*.25;o+=nt*1.6*(c0-a);}\n'+
+'o+=br*.35;o=(o-.5)*(1.+ct)+.5;float l=dot(o,vec3(.299,.587,.114));o=mix(vec3(l),o,1.+sa);\n'+
+'if(dbg>0.5)o=mix(o,vec3(1.,0.,0.),mk*.6);gl_FragColor=vec4(clamp(o,0.,1.),1.);}';
+function sh(t,s){var x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x}
+function iniciarGL(){
+  gl=gl_c.getContext('webgl',{premultipliedAlpha:false,preserveDrawingBuffer:false,antialias:false});if(!gl)return false;
+  prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,VS));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(prog);gl.useProgram(prog);
+  var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  var l=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+  ['t','px','sm','rd','br','ct','sa','nt','dbg'].forEach(function(n){U[n]=gl.getUniformLocation(prog,n)});
+  tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  return true;
+}
+function precisaFiltro(){return F.ligado&&(F.suavizar>0||F.ruido>0||F.brilho!==0||F.contraste!==0||F.saturacao!==0||F.nitidez>0||mascara)}
+function aplicaModo(){
+  var on=precisaFiltro();
+  if(on&&!gl&&falhaGL)on=false;
+  if(on&&!gl){try{if(!iniciarGL()){gl=null;on=false;falhaGL=true}}catch(x){gl=null;on=false;falhaGL=true;dbg('filtro indisponivel: '+x.message);console.error(x.message)}}
+  ativoGL=on;
+  gl_c.style.display=on?'block':'none';
+  if(on)v.classList.add('fora');else v.classList.remove('fora');
+  if(on)pedeQuadro();
+}
+var pendente=false;
+function pedeQuadro(){
+  if(pendente||!ativoGL)return;pendente=true;
+  if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(function(){pendente=false;desenha()});
+  else requestAnimationFrame(function(){pendente=false;desenha()});
+}
+function desenha(){
+  if(!ativoGL)return;
+  if(v.videoWidth>0&&v.readyState>=2){
+    var w=Math.min(v.videoWidth,1920),h=Math.round(w*v.videoHeight/v.videoWidth);
+    if(gl_c.width!==w||gl_c.height!==h){gl_c.width=w;gl_c.height=h}
+    gl.viewport(0,0,w,h);gl.bindTexture(gl.TEXTURE_2D,tex);
+    try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,v)}catch(x){}
+    gl.uniform1i(U.t,0);gl.uniform2f(U.px,1/w,1/h);
+    gl.uniform1f(U.sm,F.suavizar);gl.uniform1f(U.rd,F.ruido);gl.uniform1f(U.br,F.brilho);gl.uniform1f(U.ct,F.contraste);
+    gl.uniform1f(U.sa,F.saturacao);gl.uniform1f(U.nt,F.nitidez);gl.uniform1f(U.dbg,mascara?1:0);
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  }
+  pedeQuadro();
+}
+v.addEventListener('playing',pedeQuadro);v.addEventListener('seeked',function(){setTimeout(function(){pendente=false;pedeQuadro();desenha()},50)});v.addEventListener('loadeddata',pedeQuadro);
+function novosFiltros(o){for(var k in o){if(k==='ligado')F.ligado=!!o[k];else if(typeof o[k]==='number')F[k]=o[k]}aplicaModo()}
+
+/* ---------- conexao com o celular ---------- */
+var ws,pc=null,fila=[];
+function conectar(){
+  ws=new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/ws?papel=obs');
+  ws.onopen=function(){dbg('servidor ok, aguardando celular');ws.send(JSON.stringify({tipo:'obs-pronto'}))};
+  ws.onclose=function(){dbg('servidor caiu, tentando de novo');setTimeout(conectar,1500)};
+  ws.onmessage=async function(e){
+    var m=JSON.parse(e.data);
+    if(m.tipo==='oferta')await receber(m);
+    else if(m.tipo==='candidato'&&m.c){if(pc&&pc.remoteDescription)try{await pc.addIceCandidate(m.c)}catch(x){}else fila.push(m.c)}
+    else if(m.tipo==='saiu'&&m.papel==='celular'){dbg('celular saiu');}
+    else if(m.tipo==='filtro-estado'||m.tipo==='filtro'){novosFiltros(m.valores||{});ws.send(JSON.stringify({tipo:'obs-filtros'}))}
+    else if(m.tipo==='pedir-obs'){ws.send(JSON.stringify({tipo:'obs-filtros'}))}
+  };
+}
+async function receber(m){
+  if(pc){try{pc.close()}catch(x){}}
+  fila=[];
+  pc=new RTCPeerConnection({iceServers:[]});
+  pc.onicecandidate=function(e){if(e.candidate)ws.send(JSON.stringify({tipo:'candidato',c:e.candidate}))};
+  pc.ontrack=function(e){
+    if(v.srcObject!==e.streams[0])v.srcObject=e.streams[0];
+    try{e.receiver.jitterBufferTarget=60}catch(x){}
+    v.play().catch(function(){v.muted=true;v.play()});
+    dbg('recebendo '+e.track.kind);
+  };
+  pc.onconnectionstatechange=function(){dbg('conexao: '+pc.connectionState);if(pc.connectionState==='connected')ws.send(JSON.stringify({tipo:'obs-recebendo'}))};
+  await pc.setRemoteDescription({type:'offer',sdp:m.sdp});
+  while(fila.length){try{await pc.addIceCandidate(fila.shift())}catch(x){}}
+  var a=await pc.createAnswer();await pc.setLocalDescription(a);
+  ws.send(JSON.stringify({tipo:'resposta',sdp:pc.localDescription.sdp}));
+}
+if(P.get('teste')){v.src=P.get('teste');v.loop=true;v.muted=true;if(P.get('t')){v.addEventListener('loadeddata',function(){v.currentTime=parseFloat(P.get('t'));v.pause()},{once:true})}v.play();aplicaModo()}
+else conectar();
+aplicaModo();
+</script></body></html>

@@ -75,3 +75,42 @@ O que se mexe: molduras entrando pelas laterais, barrinha vermelha deslizando na
 Para conferir um instante exato sem esperar (teste): `?seek=12` congela as animações no segundo 12 (vale para `jogo-animado.html` e `intervalo-animado.html`).
 
 Pendente: nada disto foi testado dentro do OBS (o Samuel não pôde testar ainda).
+
+
+---
+
+# Câmera em tela cheia (`camera-cheia.html`) e moldura do chat (`chat-moldura.html`), v1 (30/11/2026)
+
+Camadas no OBS, de baixo para cima:
+1. Webcam em tela cheia: 0, 0, 1920 x 1080
+2. Fonte "Navegador" com `camera-cheia.html`: 0, 0, 1920 x 1080 (fundo transparente)
+3. Fonte "Navegador" com `chat-moldura.html`: 0, 0, 1920 x 1080 (liga e desliga no olhinho)
+4. Chat (fonte Navegador da plataforma): 30, 30, 380 x 420. A fonte exata do chat ainda não foi definida.
+
+O que acontece em `camera-cheia.html`:
+- O Sapão sobe do canto de baixo, fica uns 12 segundos, desce e some. Volta depois de cerca de 75 segundos (varia de 50 a 100).
+- Em 30% das aparições, no lugar do Sapão vem a cruz da Ordem de Cristo (a mesma do peito dele), entrando girando e crescendo e saindo girando e diminuindo.
+- A cada aparição o canto troca: baixo à direita, depois baixo à esquerda.
+- Um raio branco com contorno preto corre pela borda a cada uns 7 segundos (varia). Em cerca de 1 vez a cada 8 ele sai vermelho.
+
+Opções no endereço do arquivo: `?visivel=12` (segundos na tela), `?oculto=75` (segundos sumido, em média), `?raio=7` (segundos entre raios, em média), `?cruz=0.3` (chance da cruz), `?inicio=6` (segundos até a primeira aparição), `?leve=1` (sem brilho no raio), `?fundo=1` (fundo marrom de teste, só para ver no navegador), `?forcar=sapao` ou `?forcar=cruz` (só para testar).
+
+Limite desta versão: conferi quadros parados e o laço rodando sem erro num navegador de teste. Fluidez e peso no PC dele ainda não foram testados.
+
+
+---
+
+# Câmera em tela cheia v2 (`camera-cheia-v2.html`), 30/11/2026
+
+Substitui a v1 (`camera-cheia.html`, que fica guardada). Mesmas camadas no OBS: webcam 1920 x 1080 embaixo, este arquivo por cima como fonte Navegador 1920 x 1080 (fundo transparente), com "Atualizar navegador quando a cena ficar ativa" marcado.
+
+O que faz:
+- Raio elétrico no estilo de moldura animada: linha fina e viva em toda a borda, arcos fortes e crepitantes nos 4 cantos, e 4 arcos que correm devagar pelas bordas, com ramificações e faíscas. Tudo se refaz 15 vezes por segundo e nunca some. Cada arco tem um brilho largo e um clarão suave em volta, que ilumina a imagem perto da borda.
+- Cor do raio: branco e preto se alternam com fade de 2 segundos (branco por 20 a 40 s, preto por 9 a 18 s). O preto leva um halo branco para aparecer em qualquer fundo.
+- Vermelho nunca é a cor do raio e é raro: a cada 14 a 32 s, um só ponto do raio (um canto ou um arco que corre) solta ramificações e faíscas vermelhas, com uma luz vermelha leve em volta, por 3 a 6 s, e depois some devagar.
+- Sapão e cruz ficam no meio de baixo e saem de trás da linha do raio, que nunca é cortada. O Sapão sobe com esticada e achatada, balança parado e sai agachando e descendo. A cruz sobe girando e crescendo e sai girando e diminuindo.
+- Fica sumido cerca de 75 s e aparece por 12 s; 30% das vezes é a cruz.
+
+Opções no endereço: `?visivel=12`, `?oculto=75`, `?cruz=0.3`, `?inicio=6`, `?fps=15` (menos é mais leve), `?leve=1` (10 fps, sem brilho extra), `?cor=branco` ou `?cor=preto` (fixa a cor), `?vermelho=0.5` (fixa a quantidade de faíscas vermelhas, de 0 a 1), `?forcar=sapao` ou `?forcar=cruz` e `?fundo=1` (só para teste no navegador).
+
+Limite: conferi quadros reais num navegador de teste, sem erros. Peso no PC dele dentro do OBS ainda não foi medido.

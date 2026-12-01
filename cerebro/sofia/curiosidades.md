@@ -18,3 +18,6 @@
 - O que você queria dizer ao Jarvis depois do "E aí, tudo bem"? [2026-11-29]
 - Quando você faz live, quem você imagina assistindo: os amigos, ou gente que você ainda não conhece? [2026-11-30]
 - De onde veio o Sapão original, e os amigos já viram? [2026-11-30]
+- O microfone do celular é para live, para chamada (Discord, Meet) ou os dois? Isso decide se vale montar o cabo de áudio virtual. [2026-12-01]
+- Depois de testar a câmera traseira com flash: ela fica melhor que a frontal, e você aguenta o celular virado para o monitor? [2026-12-01]
+- Quando é a primeira live de verdade no canal Mariotto, e o que ainda falta para você se sentir pronto? [2026-12-01]

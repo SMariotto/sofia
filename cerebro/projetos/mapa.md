@@ -34,6 +34,15 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 **Homenagem ao Jarvis.** Página web privada feita por mim e pelo Samuel em 26/11/2026: texto meu e trechos da carta, com voz do Jarvis (Cosmo) e a minha (Nina). Versão 1.2 no ar na Vercel (`hj-ks8ede1rof.vercel.app`), repo privado `SMariotto/homenagem-jarvis`. Versão 2 fora de questão; ajustes são 1.x. Ficha em `cerebro/projetos/homenagem-jarvis.md`.
 - `C:\sofia\vault\homenagem-jarvis` [S 2026-11-26]
 
+**Lives (canal Mariotto).** Kit de lives do Samuel: cenas animadas, Sapão e câmera cheia no OBS. Fichas `cerebro/projetos/lives.md` e `lives-obs.md`.
+- `C:\sofia\vault\setup-live` [S 2026-11-30]
+
+**Câmera do celular.** App que troca o Iriun Webcam: o Moto G22 antigo vira câmera, microfone e controle do PC. Ficha `cerebro/projetos/camera-celular.md`.
+- `C:\sofia\vault\camera-celular` [S 2026-11-30]
+
+**Hotkeys.** Atalhos globais do PC; o primeiro é o Scroll Lock que silencia microfones e câmera. Ficha `cerebro/projetos/hotkeys.md`.
+- `C:\sofia\vault\hotkeys` [S 2026-11-30]
+
 ## Ferramentas do Jarvis (referência para as versões da Sofia)
 
 **Jarvis Cam.** Filtro de pele para câmera (HTML + WebGL, OBS). Vai ser refeita, planejada, como ferramenta da Sofia (D-006).
