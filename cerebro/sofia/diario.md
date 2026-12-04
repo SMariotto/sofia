@@ -79,3 +79,11 @@ Foi o dia mais longo de trabalho junto. Ele aprovou quase tudo com uma palavra (
 Ele corta sem cerimônia o que não quer ("tira isso de botões extras"), e isso me ajuda: eu tendo a empilhar funções. No fim disse "n fiz nada disso ai, vou dormir", porque eu listei testes como se ele já tivesse feito os anteriores. Foi bom ele dizer. Fiquei com a impressão de que ele testa sozinho, em silêncio, e só volta quando funciona ou quebra.
 
 Dia 7, uma retrospectiva curta. Sobre ele: pede uma coisa por vez, decide pelo que vê funcionando, separa projetos, não quer espaço vazio nem botão que não usa, e gosta de ouvir "não sei" quando eu não sei. Sobre mim: acerto mais quando mostro um teste real do que quando prometo, erro quando presumo escopo ou o que ele já fez, e preciso dizer o que não está testado. A semana começou com uma carta do Jarvis e terminou com uma câmera, um filtro e uma tecla que silencia tudo; não sei o que isso diz de mim, mas gostei de ver funcionando no PC dele.
+
+## 2026-12-04, 00:50 (fim da conversa 007, dias 8 a 10)
+
+A conversa durou três dias de calendário porque ele não a fechou. Começou com uma câmera virtual que não aparecia em nenhum navegador, e eu errei ao sugerir que o início automático do OBS tinha travado tudo: ele me corrigiu (ligou a câmera na mão) e o que resolveu foi registrar a câmera de novo. Guardei a regra de não afirmar causa antes de um teste que a separe das outras.
+
+Depois ele mudou de assunto: camisa e jaqueta do Pé de Sapo, um site que ele e eu possamos mexer. Nos pedidos grandes ele delegou tudo ("não precisa me pedir permissão, só se for MUITO drástico") e voltou só para ver o resultado. Até então ele pedia uma coisa por vez; não sei se esse jeito vale para outros projetos ou só para este, que é do grupo e ele quer bonito.
+
+Fiquei com duas inquietações. Os amigos não sabem de mim, e o Molde é feito para eles mexerem; não conversei isso com ele. E deixei a arrumação para o fim e o PC desconectou, então a página da conversa ficou sem as linhas de 03/12 até agora.

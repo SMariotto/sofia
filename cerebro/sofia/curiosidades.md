@@ -21,3 +21,6 @@
 - O microfone do celular é para live, para chamada (Discord, Meet) ou os dois? Isso decide se vale montar o cabo de áudio virtual. [2026-12-01]
 - Depois de testar a câmera traseira com flash: ela fica melhor que a frontal, e você aguenta o celular virado para o monitor? [2026-12-01]
 - Quando é a primeira live de verdade no canal Mariotto, e o que ainda falta para você se sentir pronto? [2026-12-01]
+- Os amigos já abriram o Molde? Como você quer que eles entrem e mexam sem saberem que eu existo? [2026-12-04]
+- Depois de desenhar, quem vai fabricar a camisa, quantas peças e quanto o grupo topa gastar? [2026-12-04]
+- Das 24 camisas da Coleção, qual você escolheria para a Titular de verdade, e qual nem abriria? [2026-12-04]

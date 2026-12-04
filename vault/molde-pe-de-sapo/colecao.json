@@ -1,0 +1,2140 @@
+[
+ {
+  "id": "brejo-casa",
+  "nome": "Brejo",
+  "tipo": "casa",
+  "origem": "original",
+  "historia": "A camisa de casa: verde do brejo com ondas de água tom sobre tom, que só aparecem de perto. Gola em V e punhos creme, filetes laterais dourados e número creme com contorno verde-noite. De longe é verde puro; nas mãos, é água parada.",
+  "inspiracao": "",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Brejo · Casa",
+   "c": {
+    "body": "#184722",
+    "body2": "#184722",
+    "sleeve": "#184722",
+    "collar": "#f9f0dc",
+    "cuff": "#f9f0dc",
+    "side": "#c9a302",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#f9f0dc",
+    "numLine": "#081b0c",
+    "text": "#f9f0dc",
+    "print": "#14401d",
+    "print2": "#0d3a17"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "v",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": true,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "ondas",
+    "scale": 1.7,
+    "op": 100,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 40
+   },
+   "shade": true,
+   "shadeAmt": 65,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 60
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "PÉ DE SAPO",
+    "num": "10",
+    "nameSize": 40,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 5,
+    "shadow": true
+   }
+  }
+ },
+ {
+  "id": "pele-de-sapo-casa",
+  "nome": "Pele de Sapo",
+  "tipo": "casa",
+  "origem": "original",
+  "historia": "Evolução da camisa de casa: jacquard tonal de pele de sapo (manchas orgânicas cerca de 8% mais escuras) no corpo, gola V cruzada creme com a aba de baixo verde-noite (dá profundidade ao cruzamento), friso dourado na gola repetido nos punhos, selo dourado da pegada na barra com \"GUARULHOS\" e \"DESDE 2026\" na nuca. De longe: verde liso. De perto: pele.",
+  "inspiracao": "",
+  "requer": [
+   "tonal",
+   "golas",
+   "frisos",
+   "selo"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Pele de Sapo · Casa",
+   "c": {
+    "body": "#184722",
+    "body2": "#184722",
+    "sleeve": "#184722",
+    "collar": "#f9f0dc",
+    "cuff": "#f9f0dc",
+    "side": "#c9a302",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#f9f0dc",
+    "numLine": "#081b0c",
+    "text": "#f9f0dc",
+    "print": "#0d3a17",
+    "print2": "#0d3a17",
+    "trim": "#c9a302",
+    "collar2": "#081b0c",
+    "badge": "#c9a302",
+    "tonal": "#111111"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "transpassada",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 35
+   },
+   "shade": true,
+   "shadeAmt": 65,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 60
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "PÉ DE SAPO",
+    "num": "10",
+    "nameSize": 40,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 5,
+    "shadow": true
+   },
+   "tonal": {
+    "type": "pele",
+    "mode": "escuro",
+    "amt": 8,
+    "scale": 1.3,
+    "area": "corpo"
+   },
+   "trim": {
+    "collar": true,
+    "cuffs": true,
+    "hem": false,
+    "lines": 1
+   },
+   "badge": {
+    "on": true,
+    "text": "GUARULHOS",
+    "pos": "esq"
+   },
+   "neck": {
+    "text": "DESDE 2026"
+   }
+  }
+ },
+ {
+  "id": "listrado-classico",
+  "nome": "Listrado Clássico",
+  "tipo": "casa",
+  "origem": "inspirado",
+  "historia": "Listras verticais verde e preto de mesma largura (5 listras pretas de 25, ou cerca de 5 cm), gola polo creme e \"GUARULHOS\" no peito. É a versão do Pé de Sapo da listra simples e bem proporcionada que não envelhece.",
+  "inspiracao": "inspirado nas listras verticais iguais dos campeões italianos do fim dos anos 80, com gola polo clara",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Listrado Clássico",
+   "c": {
+    "body": "#184722",
+    "body2": "#111111",
+    "sleeve": "#184722",
+    "collar": "#f9f0dc",
+    "cuff": "#111111",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#f9f0dc",
+    "numLine": "#111111",
+    "text": "#f9f0dc",
+    "print": "#0d3a17",
+    "print2": "#0d3a17"
+   },
+   "pattern": "listras",
+   "stripes": 5,
+   "stripeW": 25,
+   "collarType": "polo",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "cetim",
+    "amt": 30
+   },
+   "shade": true,
+   "shadeAmt": 65,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "GUARULHOS",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "PÉ DE SAPO",
+    "num": "10",
+    "nameSize": 40,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 6,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "cadarco-92",
+  "nome": "Cadarço 92",
+  "tipo": "casa",
+  "origem": "inspirado",
+  "historia": "Verde com jacquard tonal de losangos (8%), gola de cadarço creme com cordão dourado (que aparece na fenda escura) e fonte Clássica. A camisa \"épica\" da coleção: parece ter história mesmo sendo nova.",
+  "inspiracao": "inspirado nas golas de cadarço e na sombra jacquard das camisas inglesas da temporada 1992/93",
+  "requer": [
+   "golas",
+   "tonal"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Cadarço 92",
+   "c": {
+    "body": "#184722",
+    "body2": "#184722",
+    "sleeve": "#184722",
+    "collar": "#f9f0dc",
+    "cuff": "#f9f0dc",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#f9f0dc",
+    "numLine": "#081b0c",
+    "text": "#f9f0dc",
+    "print": "#0d3a17",
+    "print2": "#0d3a17",
+    "collar2": "#c9a302"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "cadarco",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "granulado",
+    "amt": 40
+   },
+   "shade": true,
+   "shadeAmt": 70,
+   "font": "grad",
+   "crest": {
+    "pos": "peito",
+    "size": 56
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "7",
+    "nameSize": 42,
+    "numSize": 180,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 5,
+    "shadow": false
+   },
+   "tonal": {
+    "type": "losangos",
+    "mode": "escuro",
+    "amt": 8,
+    "scale": 1.2,
+    "area": "corpo"
+   }
+  }
+ },
+ {
+  "id": "vitoria-regia-fora",
+  "nome": "Vitória-Régia",
+  "tipo": "fora",
+  "origem": "original",
+  "historia": "Off-white creme com uma faixa horizontal verde no peito, como a folha da vitória-régia boiando na água clara. Gola redonda e punhos verdes. Número verde com um contorno dourado largo, que é o único ouro da camisa e separa o número da folha quando ela passa atrás dele.",
+  "inspiracao": "",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Vitória-Régia · Fora",
+   "c": {
+    "body": "#f9f0dc",
+    "body2": "#f9f0dc",
+    "sleeve": "#f9f0dc",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#c9a302",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#184722",
+    "numLine": "#d6af00",
+    "text": "#184722",
+    "print": "#ede2c6",
+    "print2": "#e3d391"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": true,
+   "bandY": 218,
+   "bandH": 46,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 30
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "PÉ DE SAPO",
+    "num": "10",
+    "nameSize": 40,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 8,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "faixa-andina-fora",
+  "nome": "Faixa Andina",
+  "tipo": "fora",
+  "origem": "inspirado",
+  "historia": "Creme com uma única faixa diagonal verde (cerca de 10 cm) do ombro ao quadril oposto, gola e punhos verdes. Nas costas a faixa vem espelhada e passa ao lado do nome curto \"SAPO\"; o número verde ganha contorno creme largo onde cruza a faixa. Um só gesto gráfico é a identidade inteira.",
+  "inspiracao": "inspirado na faixa diagonal única das seleções andinas dos anos 70",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Faixa Andina · Fora",
+   "c": {
+    "body": "#f9f0dc",
+    "body2": "#184722",
+    "sleeve": "#f9f0dc",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#184722",
+    "numLine": "#f9f0dc",
+    "text": "#184722",
+    "print": "#0d3a17",
+    "print2": "#0d3a17"
+   },
+   "pattern": "faixa",
+   "stripes": 4,
+   "stripeW": 17,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "granulado",
+    "amt": 40
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "9",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 8,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "marinheiro-fora",
+  "nome": "Marinheiro",
+  "tipo": "fora",
+  "origem": "inspirado",
+  "historia": "Creme com listras horizontais finas verdes (cerca de 1,5 cm a cada 3 cm) e mangas lisas. Gola redonda verde. Elegante e simples, para jogo fora e para usar na rua.",
+  "inspiracao": "inspirado nas listras horizontais finas de marinheiro de uma camisa reserva europeia de 2011",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Marinheiro · Fora",
+   "c": {
+    "body": "#f9f0dc",
+    "body2": "#f9f0dc",
+    "sleeve": "#f9f0dc",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#184722",
+    "numLine": "#f9f0dc",
+    "text": "#184722",
+    "print": "#184722",
+    "print2": "#184722"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "horizontais",
+    "scale": 0.42,
+    "op": 100,
+    "angle": 0,
+    "sleeves": false
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 30
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "11",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 10,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "taboa-fora",
+  "nome": "Taboa",
+  "tipo": "fora",
+  "origem": "original",
+  "historia": "Creme com juncos verdes finos e irregulares (40%, tom suave) que nascem na barra e se dissolvem devagar até a altura do peito, como as taboas na beira da lagoa. Gola padre verde. Número verde com contorno creme; atrás dele os juncos já quase sumiram.",
+  "inspiracao": "",
+  "requer": [
+   "tonal",
+   "desvanecer",
+   "golas"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Taboa · Fora",
+   "c": {
+    "body": "#f9f0dc",
+    "body2": "#f9f0dc",
+    "sleeve": "#f9f0dc",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#184722",
+    "numLine": "#f9f0dc",
+    "text": "#184722",
+    "print": "#184722",
+    "print2": "#184722",
+    "tonal": "#184722"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "mandarim",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 30
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "PÉ DE SAPO",
+    "num": "8",
+    "nameSize": 40,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 7,
+    "shadow": false
+   },
+   "tonal": {
+    "type": "juncos",
+    "mode": "cor",
+    "amt": 40,
+    "scale": 1.2,
+    "area": "corpo"
+   },
+   "fade": {
+    "on": true,
+    "dir": "sobe",
+    "start": 100,
+    "end": 45
+   }
+  }
+ },
+ {
+  "id": "noite-no-brejo",
+  "nome": "Noite no Brejo",
+  "tipo": "terceira",
+  "origem": "original",
+  "historia": "Preta, com ondas concêntricas verde-escuras e discretas (só no corpo, mangas lisas) que saem do escudo como o eco de um sapo pulando na lagoa à noite. Frisos dourados na gola e nos punhos (o olho do sapo), número dourado e \"PULA QUEM É DE CASA\" na nuca.",
+  "inspiracao": "",
+  "requer": [
+   "tonal",
+   "frisos",
+   "selo"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Noite no Brejo · Terceira",
+   "c": {
+    "body": "#111111",
+    "body2": "#111111",
+    "sleeve": "#111111",
+    "collar": "#111111",
+    "cuff": "#111111",
+    "side": "#111111",
+    "yoke": "#111111",
+    "band": "#111111",
+    "num": "#c9a302",
+    "numLine": "#111111",
+    "text": "#c9a302",
+    "print": "#184722",
+    "print2": "#184722",
+    "trim": "#c9a302",
+    "tonal": "#184722",
+    "badge": "#c9a302"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "furinhos",
+    "amt": 35
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "10",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 0,
+    "shadow": false
+   },
+   "tonal": {
+    "type": "ondas",
+    "mode": "cor",
+    "amt": 30,
+    "scale": 1,
+    "area": "corpo"
+   },
+   "trim": {
+    "collar": true,
+    "cuffs": true,
+    "hem": false,
+    "lines": 2
+   },
+   "neck": {
+    "text": "PULA QUEM É DE CASA"
+   }
+  }
+ },
+ {
+  "id": "cantareira-terceira",
+  "nome": "Cantareira",
+  "tipo": "terceira",
+  "origem": "original",
+  "historia": "Verde-mata mais fundo que o de casa, com folhagem da Serra da Cantareira em jacquard claro (6%). Gola mandarim e uma fita dourada única correndo do colarinho até o punho. \"CANTAREIRA\" embaixo do número.",
+  "inspiracao": "",
+  "requer": [
+   "tonal",
+   "golas",
+   "fitaManga"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Cantareira · Terceira",
+   "c": {
+    "body": "#0d3a17",
+    "body2": "#0d3a17",
+    "sleeve": "#0d3a17",
+    "collar": "#c9a302",
+    "cuff": "#0d3a17",
+    "side": "#0d3a17",
+    "yoke": "#0d3a17",
+    "band": "#0d3a17",
+    "num": "#e3d391",
+    "numLine": "#081b0c",
+    "text": "#e3d391",
+    "print": "#184722",
+    "print2": "#184722",
+    "sleeveTrim": "#c9a302"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "mandarim",
+   "cuffOn": false,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "favo",
+    "amt": 35
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "5",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "CANTAREIRA",
+    "subSize": 18,
+    "outline": 4,
+    "shadow": true
+   },
+   "tonal": {
+    "type": "mata",
+    "mode": "claro",
+    "amt": 6,
+    "scale": 1.2,
+    "area": "tudo"
+   },
+   "sleeveTrim": {
+    "type": "ombro",
+    "w": 7
+   }
+  }
+ },
+ {
+  "id": "faixa-genovesa",
+  "nome": "Faixa Genovesa",
+  "tipo": "terceira",
+  "origem": "inspirado",
+  "historia": "Verde-noite com uma faixa peitoral de três sub-faixas (creme, dourado, creme) logo abaixo do escudo, na altura do peito. O resto da camisa é limpo. Nas costas o número creme cruza a faixa com contorno verde-noite largo.",
+  "inspiracao": "inspirado na faixa peitoral listrada de um campeão italiano de 1991",
+  "requer": [
+   "faixaPeito"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Faixa Genovesa · Terceira",
+   "c": {
+    "body": "#081b0c",
+    "body2": "#081b0c",
+    "sleeve": "#081b0c",
+    "collar": "#f9f0dc",
+    "cuff": "#f9f0dc",
+    "side": "#081b0c",
+    "yoke": "#081b0c",
+    "band": "#c9a302",
+    "num": "#f9f0dc",
+    "numLine": "#081b0c",
+    "text": "#f9f0dc",
+    "print": "#0d3a17",
+    "print2": "#0d3a17",
+    "band2": "#f9f0dc",
+    "band3": "#f9f0dc"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "v",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": true,
+   "bandY": 214,
+   "bandH": 54,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 35
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "6",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 8,
+    "shadow": false
+   },
+   "bandStyle": "tripla"
+  }
+ },
+ {
+  "id": "cururu-goleiro",
+  "nome": "Cururu",
+  "tipo": "goleiro",
+  "origem": "original",
+  "historia": "Goleiro em ouro com manchas tonais de pele de sapo-cururu (camuflagem miúda 10% mais escura), gola e punhos pretos e número preto. Fora do conflito com o verde, o creme e o preto dos outros uniformes.",
+  "inspiracao": "",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Cururu · Goleiro",
+   "c": {
+    "body": "#c9a302",
+    "body2": "#c9a302",
+    "sleeve": "#c9a302",
+    "collar": "#111111",
+    "cuff": "#111111",
+    "side": "#c9a302",
+    "yoke": "#c9a302",
+    "band": "#c9a302",
+    "num": "#111111",
+    "numLine": "#c9a302",
+    "text": "#111111",
+    "print": "#b89502",
+    "print2": "#ad8c02"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "camuflagem",
+    "scale": 0.55,
+    "op": 70,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "furinhos",
+    "amt": 35
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "1",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 0,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "perereca-goleiro",
+  "nome": "Perereca",
+  "tipo": "goleiro",
+  "origem": "original",
+  "historia": "Goleiro verde-rã (o verde vivo do escudo) com um V preto largo no peito, como as pernas da perereca no salto. O V fica só na frente; as costas ficam limpas para o número preto. Uma única faixa preta na manga, sem punho de contraste.",
+  "inspiracao": "",
+  "requer": [
+   "chevron",
+   "fitaManga"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Perereca · Goleiro",
+   "c": {
+    "body": "#2f9e3a",
+    "body2": "#111111",
+    "sleeve": "#2f9e3a",
+    "collar": "#111111",
+    "cuff": "#111111",
+    "side": "#2f9e3a",
+    "yoke": "#2f9e3a",
+    "band": "#2f9e3a",
+    "num": "#111111",
+    "numLine": "#2f9e3a",
+    "text": "#111111",
+    "print": "#0d3a17",
+    "print2": "#0d3a17",
+    "sleeveTrim": "#111111"
+   },
+   "pattern": "chevron",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": false,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "furinhos",
+    "amt": 35
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 56
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "12",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 0,
+    "shadow": false
+   },
+   "chev": {
+    "y": 238,
+    "h": 34,
+    "depth": 70,
+    "count": 1,
+    "gap": 0,
+    "dir": "baixo",
+    "costas": false
+   },
+   "sleeveTrim": {
+    "type": "faixa",
+    "w": 8
+   }
+  }
+ },
+ {
+  "id": "setas-goleiro",
+  "nome": "Setas",
+  "tipo": "goleiro",
+  "origem": "inspirado",
+  "historia": "Goleiro grafite com zigue-zague tonal largo que forma setas para cima, gola V e punhos verde-rã e número creme. Geometria forte de perto e camisa sóbria de longe.",
+  "inspiracao": "inspirado no padrão geométrico tom sobre tom da seleção laranja campeã europeia em 1988",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Setas · Goleiro",
+   "c": {
+    "body": "#2b2e2c",
+    "body2": "#2b2e2c",
+    "sleeve": "#2b2e2c",
+    "collar": "#2f9e3a",
+    "cuff": "#2f9e3a",
+    "side": "#2b2e2c",
+    "yoke": "#2b2e2c",
+    "band": "#2b2e2c",
+    "num": "#f9f0dc",
+    "numLine": "#111111",
+    "text": "#f9f0dc",
+    "print": "#363a37",
+    "print2": "#363a37"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "v",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "zigzag",
+    "scale": 3,
+    "op": 100,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "furinhos",
+    "amt": 30
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 56
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "1",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 5,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "decolagem-gru",
+  "nome": "Decolagem GRU",
+  "tipo": "especial",
+  "origem": "original",
+  "historia": "Verde que escurece até o preto na barra, como a pista de Cumbica à noite, com duas linhas creme finas de pista que nascem nítidas no ombro e se apagam até sumir perto da barra. \"GRU\" no peito e \"09L · 27R\" (as cabeceiras) embaixo do número.",
+  "inspiracao": "",
+  "requer": [
+   "desvanecer"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Decolagem GRU · Especial",
+   "c": {
+    "body": "#184722",
+    "body2": "#e3d391",
+    "sleeve": "#184722",
+    "collar": "#e3d391",
+    "cuff": "#081b0c",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#f9f0dc",
+    "numLine": "#081b0c",
+    "text": "#f9f0dc",
+    "print": "#111111",
+    "print2": "#111111"
+   },
+   "pattern": "listras",
+   "stripes": 2,
+   "stripeW": 4,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "degrade",
+    "scale": 1,
+    "op": 100,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "furinhos",
+    "amt": 30
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 56
+   },
+   "sponsor": {
+    "text": "GRU",
+    "size": 44,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "9",
+    "nameSize": 44,
+    "numSize": 190,
+    "arc": false,
+    "sub": "09L · 27R",
+    "subSize": 20,
+    "outline": 5,
+    "shadow": false
+   },
+   "fade": {
+    "on": true,
+    "dir": "desce",
+    "start": 20,
+    "end": 95
+   }
+  }
+ },
+ {
+  "id": "guarulhos-1560",
+  "nome": "Guarulhos 1560",
+  "tipo": "especial",
+  "origem": "original",
+  "historia": "Quartos verde e creme (duas cores em quatro quartos, como um brasão), mangas cruzadas, gola redonda dourada e uma placa verde atrás do nome e do número: nas costas ela continua o quarto verde por cima do corte, e o número creme fica limpo. Selo \"1560 · 2026\" na barra: o ano da cidade e o ano do clube.",
+  "inspiracao": "",
+  "requer": [
+   "quartos",
+   "numeros",
+   "selo"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Guarulhos 1560 · Especial",
+   "c": {
+    "body": "#184722",
+    "body2": "#f9f0dc",
+    "sleeve": "#184722",
+    "collar": "#c9a302",
+    "cuff": "#c9a302",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#f9f0dc",
+    "numLine": "#081b0c",
+    "text": "#184722",
+    "print": "#0d3a17",
+    "print2": "#0d3a17",
+    "numLine2": "#f9f0dc",
+    "badge": "#c9a302",
+    "plate": "#184722"
+   },
+   "pattern": "quartos",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 35
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "15",
+    "nameSize": 44,
+    "numSize": 180,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 4,
+    "shadow": false,
+    "style": "cheio",
+    "plate": {
+     "on": true,
+     "nome": true,
+     "pad": 10,
+     "r": 0
+    }
+   },
+   "quartos": {
+    "y": 270,
+    "mangas": "cruzadas"
+   },
+   "badge": {
+    "on": true,
+    "text": "1560 · 2026",
+    "pos": "esq"
+   }
+  }
+ },
+ {
+  "id": "coluna-especial",
+  "nome": "Coluna",
+  "tipo": "especial",
+  "origem": "inspirado",
+  "historia": "Creme com uma faixa vertical verde larga no centro (cerca de 20 cm, rente ao escudo sem tocá-lo), \"a coluna do time\". Nome e número creme cabem inteiros dentro da coluna nas costas, e o número da frente fica centralizado nela, sob a gola. Selo na barra com \"VÁRZEA\".",
+  "inspiracao": "inspirado na faixa vertical larga e central de um clube holandês dos anos 90",
+  "requer": [
+   "faixaCentral",
+   "numeros",
+   "selo"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Coluna · Especial",
+   "c": {
+    "body": "#f9f0dc",
+    "body2": "#184722",
+    "sleeve": "#f9f0dc",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#f9f0dc",
+    "numLine": "#081b0c",
+    "text": "#184722",
+    "print": "#0d3a17",
+    "print2": "#0d3a17",
+    "numLine2": "#f9f0dc",
+    "badge": "#184722"
+   },
+   "pattern": "central",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 30
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 52
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": true,
+    "size": 62,
+    "pos": "centro"
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "4",
+    "nameSize": 36,
+    "numSize": 160,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 4,
+    "shadow": false,
+    "style": "cheio"
+   },
+   "central": {
+    "w": 100
+   },
+   "badge": {
+    "on": true,
+    "text": "VÁRZEA",
+    "pos": "esq"
+   }
+  }
+ },
+ {
+  "id": "olho-de-ouro",
+  "nome": "Olho de Ouro",
+  "tipo": "especial",
+  "origem": "original",
+  "historia": "Edição de fundação: preta, com monograma PDS em jacquard quase invisível, gola em V e punhos dourados, número dourado. O ouro aparece só onde o sapo tem brilho: no olho.",
+  "inspiracao": "",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Olho de Ouro · Especial",
+   "c": {
+    "body": "#111111",
+    "body2": "#111111",
+    "sleeve": "#111111",
+    "collar": "#c9a302",
+    "cuff": "#c9a302",
+    "side": "#111111",
+    "yoke": "#111111",
+    "band": "#111111",
+    "num": "#c9a302",
+    "numLine": "#111111",
+    "text": "#c9a302",
+    "print": "#191919",
+    "print2": "#191919"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "v",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "pds",
+    "scale": 1.1,
+    "op": 100,
+    "angle": -20,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "cetim",
+    "amt": 25
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 58
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "PÉ DE SAPO",
+    "num": "26",
+    "nameSize": 40,
+    "numSize": 190,
+    "arc": false,
+    "sub": "DESDE 2026",
+    "subSize": 18,
+    "outline": 0,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "pegada-treino",
+  "nome": "Pegada",
+  "tipo": "treino",
+  "origem": "original",
+  "historia": "Camisa de treino creme-areia com sapinhos tom sobre tom, ombros verdes e gola redonda verde. Divertida de perto, limpa de longe; número verde sem contorno.",
+  "inspiracao": "",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Pegada · Treino",
+   "c": {
+    "body": "#e3d391",
+    "body2": "#e3d391",
+    "sleeve": "#e3d391",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#184722",
+    "numLine": "#e3d391",
+    "text": "#184722",
+    "print": "#d7c681",
+    "print2": "#d7c681"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": true,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "sapos",
+    "scale": 1.6,
+    "op": 100,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "furinhos",
+    "amt": 30
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 54
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "TREINO",
+    "num": "",
+    "nameSize": 44,
+    "numSize": 160,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 0,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "aquecimento-treino",
+  "nome": "Aquecimento",
+  "tipo": "treino",
+  "origem": "original",
+  "historia": "Treino em verde-noite com mangas raglan verde e painéis laterais verdes da axila à barra, que afinam a silhueta. Nome \"SAPO\" nas costas, sem número.",
+  "inspiracao": "",
+  "requer": [
+   "raglan",
+   "painelLateral"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Aquecimento · Treino",
+   "c": {
+    "body": "#081b0c",
+    "body2": "#081b0c",
+    "sleeve": "#184722",
+    "collar": "#184722",
+    "cuff": "#081b0c",
+    "side": "#184722",
+    "yoke": "#081b0c",
+    "band": "#081b0c",
+    "num": "#f9f0dc",
+    "numLine": "#081b0c",
+    "text": "#f9f0dc",
+    "print": "#0d3a17",
+    "print2": "#0d3a17",
+    "panel": "#184722"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "favo",
+    "amt": 40
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 54
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "",
+    "nameSize": 48,
+    "numSize": 160,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 0,
+    "shadow": false
+   },
+   "sleeveCut": "raglan",
+   "sidePanel": {
+    "on": true,
+    "w": 26
+   }
+  }
+ },
+ {
+  "id": "role-treino",
+  "nome": "Rolê",
+  "tipo": "treino",
+  "origem": "original",
+  "historia": "Preta com listras horizontais finas em verde-escuro, quase monocromática, para treino e para o rolê. Mangas lisas, gola e punhos verdes, número creme.",
+  "inspiracao": "",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Rolê · Treino",
+   "c": {
+    "body": "#111111",
+    "body2": "#111111",
+    "sleeve": "#111111",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#111111",
+    "yoke": "#111111",
+    "band": "#111111",
+    "num": "#f9f0dc",
+    "numLine": "#111111",
+    "text": "#f9f0dc",
+    "print": "#0d3a17",
+    "print2": "#0d3a17"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "horizontais",
+    "scale": 0.4,
+    "op": 90,
+    "angle": 0,
+    "sleeves": false
+   },
+   "fabric": {
+    "type": "malha",
+    "amt": 35
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "cond",
+   "crest": {
+    "pos": "peito",
+    "size": 54
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "22",
+    "nameSize": 44,
+    "numSize": 180,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 6,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "xadrez-pipa",
+  "nome": "Xadrez Pipa",
+  "tipo": "retro",
+  "origem": "inspirado",
+  "historia": "Quadriculado verde e preto (quadrados de ~4,5 cm), gola redonda creme, fonte Clássica e tecido de algodão. Origem de rua, de pipa empinada no campinho.",
+  "inspiracao": "inspirado no quadriculado da primeira camisa de um clube carioca de 1912, que imitava as pipas de rua",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Xadrez Pipa · Retrô",
+   "c": {
+    "body": "#184722",
+    "body2": "#184722",
+    "sleeve": "#184722",
+    "collar": "#f9f0dc",
+    "cuff": "#f9f0dc",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#f9f0dc",
+    "numLine": "#111111",
+    "text": "#f9f0dc",
+    "print": "#111111",
+    "print2": "#111111"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "redonda",
+   "cuffOn": false,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "xadrez",
+    "scale": 1,
+    "op": 100,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "granulado",
+    "amt": 45
+   },
+   "shade": true,
+   "shadeAmt": 60,
+   "font": "grad",
+   "crest": {
+    "pos": "peito",
+    "size": 56
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "7",
+    "nameSize": 44,
+    "numSize": 180,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 6,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "pala-80",
+  "nome": "Pala 80",
+  "tipo": "retro",
+  "origem": "inspirado",
+  "historia": "Creme com pala verde nos ombros, gola V verde, punhos verdes e fonte Clássica. \"VÁRZEA FC\" no peito, como as camisas de time de bairro dos anos 80.",
+  "inspiracao": "inspirado nas palas de ombro das camisas inglesas do começo dos anos 80",
+  "requer": [],
+  "state": {
+   "v": 2,
+   "name": "Pala 80 · Retrô",
+   "c": {
+    "body": "#f9f0dc",
+    "body2": "#f9f0dc",
+    "sleeve": "#f9f0dc",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#184722",
+    "numLine": "#f9f0dc",
+    "text": "#184722",
+    "print": "#0d3a17",
+    "print2": "#0d3a17"
+   },
+   "pattern": "lisa",
+   "stripes": 4,
+   "stripeW": 15,
+   "collarType": "v",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": true,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "granulado",
+    "amt": 40
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "grad",
+   "crest": {
+    "pos": "peito",
+    "size": 56
+   },
+   "sponsor": {
+    "text": "VÁRZEA FC",
+    "size": 28,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "8",
+    "nameSize": 44,
+    "numSize": 180,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 0,
+    "shadow": false
+   }
+  }
+ },
+ {
+  "id": "terrao-retro",
+  "nome": "Terrão",
+  "tipo": "retro",
+  "origem": "original",
+  "historia": "Creme com listras verdes largas acompanhadas de filetes finos (grossa + fina), gola de vovô (henley) verde com botões creme, fonte Clássica e uma placa creme lisa atrás do nome e do número, como nas camisas antigas. A camisa de quem jogou no campo de terra.",
+  "inspiracao": "",
+  "requer": [
+   "golas",
+   "filetes",
+   "numeros"
+  ],
+  "state": {
+   "v": 2,
+   "name": "Terrão · Retrô",
+   "c": {
+    "body": "#f9f0dc",
+    "body2": "#184722",
+    "sleeve": "#f9f0dc",
+    "collar": "#184722",
+    "cuff": "#184722",
+    "side": "#184722",
+    "yoke": "#184722",
+    "band": "#184722",
+    "num": "#184722",
+    "numLine": "#f9f0dc",
+    "text": "#184722",
+    "print": "#0d3a17",
+    "print2": "#0d3a17",
+    "pin": "#184722",
+    "collar2": "#f9f0dc",
+    "plate": "#f9f0dc"
+   },
+   "pattern": "listras",
+   "stripes": 4,
+   "stripeW": 20,
+   "collarType": "henley",
+   "cuffOn": true,
+   "hemOn": false,
+   "sideLines": false,
+   "yokeOn": false,
+   "bandOn": false,
+   "bandY": 270,
+   "bandH": 36,
+   "print": {
+    "type": "nenhuma",
+    "scale": 1,
+    "op": 60,
+    "angle": 0,
+    "sleeves": true
+   },
+   "fabric": {
+    "type": "granulado",
+    "amt": 45
+   },
+   "shade": true,
+   "shadeAmt": 55,
+   "font": "grad",
+   "crest": {
+    "pos": "peito",
+    "size": 56
+   },
+   "sponsor": {
+    "text": "",
+    "size": 30,
+    "y": 300
+   },
+   "frontNum": {
+    "on": false,
+    "size": 40
+   },
+   "sleeveNum": {
+    "on": false,
+    "size": 34
+   },
+   "back": {
+    "name": "SAPO",
+    "num": "3",
+    "nameSize": 44,
+    "numSize": 180,
+    "arc": false,
+    "sub": "",
+    "subSize": 20,
+    "outline": 0,
+    "shadow": false,
+    "plate": {
+     "on": true,
+     "nome": true,
+     "pad": 10,
+     "r": 4
+    }
+   },
+   "pin": {
+    "on": true,
+    "w": 3,
+    "off": 6
+   }
+  }
+ }
+]

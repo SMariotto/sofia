@@ -2,7 +2,7 @@
 
 > Tipo: projeto | Criado: 2026-11-30 | Teto: 15 KB
 
-- Status: ativo, versão 1.7 (30/11/2026)
+- Status: ativo, versão 1.7 (30/11/2026); sem mudança de versão depois
 - O que é: o Moto G22 antigo, colado no monitor, vira câmera, microfone e painel de controle do PC. Imagem e som vão do Chrome do celular ao OBS por WebRTC, passando por um servidor no PC. [S 2026-11-30]
 - Onde: `C:\sofia\vault\camera-celular\` (`servidor.py`, `iniciar.bat`, `web\celular.html`, `obs.html`, `painel.html`, `inicio-windows.bat`, `instalar-inicio.*`, `LEIA-ME.md`).
 - Painel no PC: `http://localhost:8765/painel` (liga a câmera, muta, câmera preta, luz branca, trocar câmera, qualidade, fps, flash, ajustes de exposição e cor, filtros, CPU/RAM/disco).
@@ -16,12 +16,14 @@
 - Painel do PC funcionando depois de recarregar a página do celular e a fonte do OBS ("perfeito") [S 2026-11-30].
 
 ## Ainda não testado por ele
-Filtros de pele e ruído no OBS, câmera traseira com flash (ele acha que "melhora tudo"), início com o Windows (reiniciar o PC), `?auto=1`.
+Filtros de pele e ruído no OBS, câmera traseira com flash (ele acha que "melhora tudo"), `?auto=1`. Início com o Windows: em 02/12 ele reiniciou o PC e o OBS abriu sozinho "certinho"; o resto (Hotkeys, servidor) não foi dito [S 2026-12-02].
 
 ## Decisões dele [S 2026-11-30]
 - Sem botões de som e sem controle do OBS pelo painel ("tira isso de botões extras").
 - Filtros antes dos botões extras; caminho A (OBS escondido) para a câmera virtual.
 - Aprovou apagar `atalho.py` (feito antes do projeto Hotkeys); falta apagar, sem ferramenta na sessão.
+
+- O servidor usa a porta 8765. Se ficar aberto de um dia para o outro, abrir de novo dá `WinError 10048` (porta ocupada): fechar a janela antiga ou achar o PID com `netstat -ano | findstr 8765` e `taskkill /PID <n> /F` (conferir que é `python.exe`). Em 03/12 aconteceu [S 2026-12-03]. Oferecido: o `servidor.py` avisar "já está rodando" em vez de quebrar; ainda não feito.
 
 ## Limites
 - A Câmera Virtual do OBS leva só o vídeo: o microfone do celular não aparece no Discord e no Meet (precisaria de VB-Cable) [O 2026-11-30].
@@ -29,4 +31,4 @@ Filtros de pele e ruído no OBS, câmera traseira com flash (ele acha que "melho
 - Depois de atualizar arquivos: reiniciar o `iniciar.bat`, recarregar a página do celular e "Atualizar cache da página atual" na fonte do OBS.
 
 ## Próximo passo
-Ele reinicia o PC e confere ícone do Hotkeys, OBS escondido e "OBS Virtual Camera" no Discord.
+Conferir ícone do Hotkeys e "OBS Virtual Camera" no Discord; decidir se faço o `servidor.py` avisar quando a porta já está em uso.

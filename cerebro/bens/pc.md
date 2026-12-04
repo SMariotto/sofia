@@ -18,4 +18,6 @@
 - Microfones ativos no Windows em 30/11: High Definition Audio Device e 4 virtuais do Iriun Webcam (Iriun em `Program Files (x86)`). [O 2026-11-30]
 - Internet pelo USB tethering do celular antigo; o PC ficou em 10.140.160.111 nessa rede (pode mudar). [O 2026-11-30]
 - Python 3.14 (`py`) com aiohttp, psutil, keyboard, pystray, pillow e pycaw instalados. [O 2026-11-30]
-- Atalho "Camera do celular" na pasta Inicializar (criado em 30/11/2026, ainda não testado com reinício): sobe servidor, Hotkeys e OBS escondido. [O 2026-11-30]
+- Atalho "Camera do celular" na pasta Inicializar (criado em 30/11/2026): sobe servidor, Hotkeys e OBS escondido. Em 02/12 o OBS abriu sozinho ao ligar o PC. [O 2026-11-30][S 2026-12-02]
+- Navegadores: Brave (principal) e Edge. No Meet de 02/12 o microfone escolhido era o "Iriun Webcam" e devia ser o High Definition Audio Device [O 2026-12-02]
+- Câmera virtual do OBS precisou ser registrada de novo com `regsvr32` (detalhe em `projetos/lives-obs.md`) [S 2026-12-02]

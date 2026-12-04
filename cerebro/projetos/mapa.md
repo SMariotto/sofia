@@ -24,6 +24,7 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 
 **Pé de Sapo FC.** Time amador do Samuel e dos amigos (verde `#184722` e amarelo-ouro). Modelo 3D realista do jogador feito em 25/11: ele achou "bem ruim", parado até ele decidir. Também é o nome do time deles no Pro Clubs do FIFA 26 (jogam Samuel e Felipe) [S 2026-11-27].
 - `VAULT\projetos\pe-de-sapo`
+- **Molde Pé de Sapo** (editor de camisa e jaqueta, v5 desde 03/12): artefato privado do Claude; ficha `cerebro/projetos/molde-pe-de-sapo.md`; backup em `C:\sofia\vault\molde-pe-de-sapo` [S 2026-12-02]
 
 **AES (American Elite School).** High school americano à distância; a mãe paga. Ticket de cobrança de US$ 720 esperando resposta; eletivas de graduação pendentes.
 - `VAULT\documentos\american-elite-school`
@@ -79,3 +80,8 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 ## Estado em 27/11/2026 [S 2026-11-27]
 - Argon: uma pizzaria pediu reunião; Matheus faz a ligação em 28/11. BRIEF publicado, testado ponta a ponta no endereço real, Matheus e Felipe aprendendo a usar. Pix e termo ficaram fora do formulário por enquanto.
 - Brasilero 3D: pausado de novo por causa da Argon; falta a rodada de perguntas [J] e o teste do H8.1 no celular.
+
+## Estado em 04/12/2026
+- Pé de Sapo FC: ganhou o Molde (v5, 24 modelos na Coleção); jaqueta depois da aprovação da camisa [O 2026-12-03].
+- Câmera do celular e Hotkeys: seguem como estavam; o OBS abriu sozinho ao ligar o PC em 02/12 [S]. O Meet ficou sem câmera virtual até registrar de novo a OBS Virtual Camera (ver `lives-obs.md`).
+- AES: Período B acaba em 06/12; esperando a Glaucia achar o e-mail [S 2026-12-02].

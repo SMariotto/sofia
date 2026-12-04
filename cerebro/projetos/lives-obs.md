@@ -24,3 +24,10 @@
 - Teste longo (30+ minutos) com o Fall Guys; fonte do chat do Fall Guys ainda indefinida.
 - Bitrate por plataforma, regra de idade do LivePix.
 - Apagar `cena-jogo-pc.*` e `cena-jogo-celular.*` só com OK dele.
+
+## Câmera virtual sumida nos navegadores [S/O 2026-12-02]
+- Sintoma: OBS dizia "Interromper câmera virtual" (ligada), mas no Meet, no Brave e no Edge a "OBS Virtual Camera" dava prévia girando e `NotReadableError: Could not start video source`.
+- Não resolveram: F5, limpar permissões do Meet, trocar de navegador, desligar a aceleração gráfica do Brave, reiniciar o OBS, reiniciar o serviço "Servidor de Quadros de Câmera do Windows".
+- Resolveu (15:58): no cmd como administrador, em `OBS Studio\core\win-dshow\data`, `regsvr32 /u /s obs-virtualcam-module64.dll` e depois `regsvr32 /i /s obs-virtualcam-module64.dll`. Imagem voltou no webcamtests e no Meet (1920x1080). Causa exata não confirmada (suspeita: registro antigo ou quebrado).
+- Na versão Steam do OBS 33 a pasta é `core\win-dshow\data`, não `data\obs-plugins\win-dshow`.
+- O OBS abriu sozinho ao ligar o PC (início automático funcionou); a câmera virtual ele ligou na mão.

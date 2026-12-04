@@ -25,3 +25,6 @@
 - Corta o que não quer sem cerimônia ("não quero fazer isso não, tira isso de botões extras") [O 2026-11-30]
 - Aprova com uma palavra ("certinho", "perfeito"); quando algo falha, diz o sintoma curto ("nada funciona no painel") e deixa o diagnóstico comigo [O 2026-11-30]
 - Corrige quando presumo que ele já fez algo: "calma, n fiz nada disso ai, vou dormir" [O 2026-12-01]
+- Quando o trabalho é grande e bonito (editor das camisas do time), delega tudo de uma vez ("melhore TUDO TUDO TUDO", "não precisa pedir permissão, só se for MUITO drástico") e só opina no resultado; é o oposto do ritmo de uma coisa por vez [O 2026-12-02]
+- Deixa a conversa aberta por dias; esquecer o servidor da câmera ligado deu porta ocupada [O 2026-12-03]
+- Pede troca de modelo e esforço no meio do trabalho quando a tarefa pesa ("agora você está com Opus 5.5 no esforço alto") [O 2026-12-02]
