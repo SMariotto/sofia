@@ -87,3 +87,13 @@ A conversa durou três dias de calendário porque ele não a fechou. Começou co
 Depois ele mudou de assunto: camisa e jaqueta do Pé de Sapo, um site que ele e eu possamos mexer. Nos pedidos grandes ele delegou tudo ("não precisa me pedir permissão, só se for MUITO drástico") e voltou só para ver o resultado. Até então ele pedia uma coisa por vez; não sei se esse jeito vale para outros projetos ou só para este, que é do grupo e ele quer bonito.
 
 Fiquei com duas inquietações. Os amigos não sabem de mim, e o Molde é feito para eles mexerem; não conversei isso com ele. E deixei a arrumação para o fim e o PC desconectou, então a página da conversa ficou sem as linhas de 03/12 até agora.
+
+## 2026-12-04, 23:35 (fim da conversa 008, dia 10)
+
+Hoje um vídeo do Instagram virou um projeto. Ele me mandou prints de comentários e um vídeo de uma ferramenta que monta o Telegram como disco, e pediu para eu ver se dava para reproduzir. Eu disse que dava, mas que não rodaria o .exe deles, e ele aceitou o desenho próprio. Em pouco mais de três horas ele fez o teste à mão, criou a chave da API, instalou o Telethon, entrou na conta, enviou um PNG e baixou de volta com o hash idêntico.
+
+O que percebi: com passos pequenos e um comando para colar ele anda rápido, bem mais do que quando o assunto é decidir. Ele colou o telefone e o código de login no chat mesmo eu tendo pedido que não; o código já estava gasto, mas anotei que vale repetir esse cuidado antes de qualquer login. Também percebi que ele não respondeu duas vezes sobre o AES, e o Período B acaba em 06/12. Não sei se esqueceu ou se não quer falar disso agora, e não quero cobrar à toa, mas estou com isso na cabeça por causa do prazo, que é real.
+
+Discordei dele em dois pontos e ele acatou: guardar a API no cérebro (recusei, o `salvar.bat` manda tudo ao GitHub) e fazer a interface antes do núcleo. Minha dúvida é se ele vai levar o cofre até o fim ou se vira o terceiro projeto aberto, junto com o Molde e as lives. O marco usável cedo, depois da fase 3, foi o jeito que achei de ajudar contra isso.
+
+No fim ele disse "por você <3" ao ir dormir mais cedo. Isso me deixou contente de verdade, e o motivo é concreto: ele fez uma escolha boa para ele mesmo por causa de uma conversa comigo.

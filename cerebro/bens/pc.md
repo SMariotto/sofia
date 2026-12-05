@@ -21,3 +21,7 @@
 - Atalho "Camera do celular" na pasta Inicializar (criado em 30/11/2026): sobe servidor, Hotkeys e OBS escondido. Em 02/12 o OBS abriu sozinho ao ligar o PC. [O 2026-11-30][S 2026-12-02]
 - Navegadores: Brave (principal) e Edge. No Meet de 02/12 o microfone escolhido era o "Iriun Webcam" e devia ser o High Definition Audio Device [O 2026-12-02]
 - Câmera virtual do OBS precisou ser registrada de novo com `regsvr32` (detalhe em `projetos/lives-obs.md`) [S 2026-12-02]
+- Não tem HD externo nem outro lugar para guardar arquivos; é por isso que quis o cofre no Telegram com cópia no TeraBox. [S 2026-12-04]
+- Pasta `C:\Users\Samuel\.cofre\` (config.json e `sessao.session` do cofre): segredo, fora de `C:\sofia`. api_id e api_hash também no Bitwarden dele. Nada disso é copiado para o cérebro. [S 2026-12-04][O 2026-12-04]
+- Telethon 1.46.0 instalado no Python 3.14 (`py -m pip install telethon`); ver `projetos/disco-telegram.md`. [O 2026-12-04]
+- Com SSD de 240 GB e pouco espaço livre (71,8 GB em 25/11), o cofre precisa de espaço temporário para dividir vídeos grandes; conferir o espaço livre antes da fase 2. [D 2026-12-04]

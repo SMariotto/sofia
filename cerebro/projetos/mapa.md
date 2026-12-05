@@ -85,3 +85,4 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 - Pé de Sapo FC: ganhou o Molde (v5, 24 modelos na Coleção); jaqueta depois da aprovação da camisa [O 2026-12-03].
 - Câmera do celular e Hotkeys: seguem como estavam; o OBS abriu sozinho ao ligar o PC em 02/12 [S]. O Meet ficou sem câmera virtual até registrar de novo a OBS Virtual Camera (ver `lives-obs.md`).
 - AES: Período B acaba em 06/12; esperando a Glaucia achar o e-mail [S 2026-12-02].
+- Disco Telegram + TeraBox: projeto planejado em 04/12, ainda sem código. Cofre pessoal de fotos e vídeos (Telegram principal, TeraBox backup). Ficha `disco-telegram.md`; código vai nascer em `C:\sofia\vault\disco-telegram\`. [S 2026-12-04]

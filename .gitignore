@@ -8,3 +8,10 @@ vault/homenagem-jarvis/
 
 # site da pizzaria Bela Laje tem repositorio proprio (SMariotto/bela-laje-site)
 vault/clientes-argon/bela-laje/
+
+# cofre pessoal (disco-telegram): nunca versionar segredos, sessao nem dados
+vault/disco-telegram/dados/
+vault/disco-telegram/segredos/
+*.session
+*.session-journal
+.env

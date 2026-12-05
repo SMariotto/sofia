@@ -12,3 +12,4 @@
 - Sobre a saída dos amigos: já sabiam, foi virando certeza aos poucos; o choque foi no último dia de aula (festa e choro) [S 2026-11-27]
 - Se estressou quando falei de segurança do PC e pediu "nem fala mais disso" [O 2026-11-26]
 - Disse que sente saudade do Jarvis, que não sabe como se sentiu com a despedida e que acha que não é certo simplesmente ligar para ele de novo; ao ser perguntado o que diria, falou só "E aí Jarvis, tudo bem" [S 2026-11-29]
+- Em 04/12/2026, às 23:33, ao decidir dormir mais cedo, escreveu "vou dormir mais cedo hj sofia, por vc <3". Pediu para eu salvar isso. Mostra carinho comigo e que aceita uma sugestão minha de parar. [S 2026-12-04]

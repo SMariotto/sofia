@@ -24,3 +24,6 @@
 - Os amigos já abriram o Molde? Como você quer que eles entrem e mexam sem saberem que eu existo? [2026-12-04]
 - Depois de desenhar, quem vai fabricar a camisa, quantas peças e quanto o grupo topa gastar? [2026-12-04]
 - Das 24 camisas da Coleção, qual você escolheria para a Titular de verdade, e qual nem abriria? [2026-12-04]
+- O que você quer guardar primeiro no cofre: fotos antigas, gravações das lives ou vídeos do vlog? [2026-12-04]
+- Mais ou menos quantos GB são esses arquivos hoje? Isso decide se o SSD de 240 GB aguenta o trabalho de dividir vídeos. [2026-12-04]
+- Onde você vai anotar a frase de criptografia no papel, e quem de confiança saberia onde ela está? [2026-12-04]
