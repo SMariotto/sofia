@@ -25,3 +25,5 @@
 - Pasta `C:\Users\Samuel\.cofre\` (config.json e `sessao.session` do cofre): segredo, fora de `C:\sofia`. api_id e api_hash também no Bitwarden dele. Nada disso é copiado para o cérebro. [S 2026-12-04][O 2026-12-04]
 - Telethon 1.46.0 instalado no Python 3.14 (`py -m pip install telethon`); ver `projetos/disco-telegram.md`. [O 2026-12-04]
 - Com SSD de 240 GB e pouco espaço livre (71,8 GB em 25/11), o cofre precisa de espaço temporário para dividir vídeos grandes; conferir o espaço livre antes da fase 2. [D 2026-12-04]
+- ffmpeg (winget `Gyan.FFmpeg`) e yt-dlp (winget `--id yt-dlp.yt-dlp --exact`) instalados em 06/12/2026; yt-dlp baixou os TikToks. Se parar de extrair, `yt-dlp -U`. [O 2026-12-06]
+- Teste de mãos (MediaPipe no Brave, câmera Iriun, 640x480): CPU com 1 mão 34 fps e 28 ms por quadro; CPU com 2 mãos 16 fps; GPU (Radeon integrada) 6 fps e 154 ms, pior. [O 2026-12-06]

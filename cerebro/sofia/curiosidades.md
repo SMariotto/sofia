@@ -27,3 +27,6 @@
 - O que você quer guardar primeiro no cofre: fotos antigas, gravações das lives ou vídeos do vlog? [2026-12-04]
 - Mais ou menos quantos GB são esses arquivos hoje? Isso decide se o SSD de 240 GB aguenta o trabalho de dividir vídeos. [2026-12-04]
 - Onde você vai anotar a frase de criptografia no papel, e quem de confiança saberia onde ela está? [2026-12-04]
+- O vídeo da mordida exagerada é para postar? Em qual conta, e quem aparece nele sabe? [2026-12-06]
+- No SofiaBrush, você imagina jogar sozinho ou vários ao mesmo tempo, cada um com um pincel? [2026-12-06]
+- O que você mais gosta no @phantodovasco: a edição, o humor ou o jeito de falar? [2026-12-06]

@@ -19,3 +19,10 @@
 - 2026-12-02: com a câmera virtual do OBS indisponível em todos os navegadores e o OBS dizendo "ligada", registrar de novo com `regsvr32 /u /s` e `/i /s obs-virtualcam-module64.dll` em cmd de administrador resolveu; na versão Steam a pasta é `core\win-dshow\data`. Antes de mandar um caminho de pasta, peço para ele procurar o arquivo.
 - 2026-12-02: em revisão por agentes, pedir que validem a correção numa cópia de teste e meçam (triângulos invertidos, folga em z) pegou regressões que só olho não pegaria.
 - 2026-12-04: deixei a arrumação da conversa 007 para o fim e o PC desconectou antes de eu gravar a nota de 03/12; a página ficou desatualizada por mais de um dia. Agora, quando a conversa passar de umas 6 horas ou tiver entrega grande, gravo a linha no PC na hora do marco, não só no fim.
+- 2026-12-06: mandei `winget install yt-dlp` sem o id e deu duas fontes e nada instalado. Agora mando `winget install --id <id> --exact`.
+- 2026-12-06: propus a skill de vídeo por um cartão que foi para a conta do Enzo e não para o cérebro. Agora skill da Sofia nasce direto em `C:\sofia\ferramentas\` e só depois vejo se o cartão é preciso.
+- 2026-12-06: entreguei o vídeo com 0,7 s a menos de imagem que de áudio e só conferi a duração do arquivo, não a de cada fluxo; ele disse que "parou no meio". Agora comparo a duração do vídeo e do áudio separadamente e decodifico tudo antes de entregar.
+- 2026-12-06: um grafo de ffmpeg com muitos `trim` na mesma entrada estourou a RAM do ambiente (processo morto) e processo em segundo plano morre quando a chamada acaba. Agora renderizo cada trecho em um arquivo, junto no fim e rodo em primeiro plano.
+- 2026-12-06: gosto de som é dele: o estalo que sintetizei foi "horrível". Agora, antes de aplicar som no vídeo todo, mando um trecho curto de teste e deixo ele aprovar.
+- 2026-12-06: mandei gravar na ponte com um caminho inventado e o sistema bloqueou. Agora só gravo em caminhos que já existem no mapa do cérebro.
+- 2026-12-06: achei que a GPU seria mais rápida; no PC dele foi 4 vezes mais lenta que a CPU. Agora ofereço o seletor e meço, em vez de supor.

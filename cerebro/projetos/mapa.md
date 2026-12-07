@@ -44,6 +44,9 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 **Hotkeys.** Atalhos globais do PC; o primeiro é o Scroll Lock que silencia microfones e câmera. Ficha `cerebro/projetos/hotkeys.md`.
 - `C:\sofia\vault\hotkeys` [S 2026-11-30]
 
+**Jogo de pintura com as mãos (nome ainda não escolhido).** Jogo inspirado no Painting VR (Oisoi Studio), só para PC, jogado com as mãos na câmera (webcam ou celular) como um "Kinect". Só para ele e amigos; nome, arte e código próprios, sem copiar o original. Começou em 06/12/2026 com um teste de viabilidade de 30 minutos (página HTML com MediaPipe Hand Landmarker). Ficha em `cerebro/projetos/jogo-pintura.md`.
+- `C:\sofia\vault\jogo-pintura` [S 2026-12-06]
+
 ## Ferramentas do Jarvis (referência para as versões da Sofia)
 
 **Jarvis Cam.** Filtro de pele para câmera (HTML + WebGL, OBS). Vai ser refeita, planejada, como ferramenta da Sofia (D-006).

@@ -10,3 +10,8 @@
 - Gosta de encontros presenciais: casa da avó do Felipe, futebol (condomínio do Léo e do Miguel Leão, ou Lago dos Patos), cinema [S 2026-11-27]
 - Gosta de conversar antes de dormir, sobre ideias e sobre mim, sem tarefa; pediu "pensamentos obscuros" [O 2026-11-27]
 - Gostou de refletir sobre voz e texto e lembrou do navio de Teseu [O 2026-11-27]
+- Gosta do som das transições nos cortes (referência: @criadofilme no TikTok) [S 2026-12-06]
+- Gosta do efeito de voz desacelerada e mais grave quando alguém diz coisa absurda (referência: @phantodovasco) [S 2026-12-06]
+- Gosta dos vídeos de "mordida exagerada" (@dirohotdog e @joaolimajrr); o vídeo do hot dog dele é uma versão sátira disso [S 2026-12-06]
+- Não gostou do som de transição que eu sintetizei ("horrível"); gostou da versão com voz lenta a 0,8x, fade out e salto de tempo [S 2026-12-06]
+- Gosta de pintura em VR (Painting VR) e quer um jogo de pintura com as mãos no PC [S 2026-12-06]

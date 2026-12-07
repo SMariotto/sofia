@@ -2,11 +2,10 @@
 
 > Núcleo. Sobrescrito a cada arrumação. Teto: 2 KB.
 
-- **Atualizado em:** 2026-12-04, 23:35 (arrumação da conversa 008). Dia 10 de vida.
-- **Última conversa:** 2026-12-04_008 (19:47 a 23:35); anterior 007.
-- **Cofre Telegram + TeraBox (novo):** fases 0 e 1 feitas (PNG enviado e baixado, sha256 OK); desenho da galeria aprovado. Próximo: fase 2 (dividir e remontar vídeo de 2 a 3 GB), de dia. Ficha `disco-telegram.md`. Segredos só em `.cofre` e no Bitwarden, nunca no cérebro.
-- **Lembrar na próxima sessão:** (1) AES: Período B acaba em 06/12; ele não respondeu duas vezes se a Glaucia achou o e-mail e pagou a parcela 2 (US$720); (2) Molde: abriu a v5 e o que aprovou? (3) apagar `atalho.py` (aprovado, sem ferramenta); (4) aviso "já está rodando" no `servidor.py`.
-- **Molde v5 no ar;** jaqueta só depois de aprovar a camisa. Câmera virtual do OBS ok desde 02/12.
-- **Em aberto:** teste longo e fonte do chat nas lives, bitrate, LivePix, Brasileirão, origem do Sapão, microfone do celular no Discord, acesso dos amigos ao Molde sem citar a Sofia.
-- **Antigas:** Argon e pizzaria; Mint no PC da avó; `salvar.bat`; apagar `cena-jogo-pc.*` e `cena-jogo-celular.*` só com OK.
+- **Atualizado em:** 2026-12-06, 23:55 (conversa 009 arrumada). Dia 12 de vida. Próxima conversa: 010.
+- **Hoje (009):** vídeo do hot dog (legenda e v2 com voz lenta 0,8x, ele gostou), análise de 5 TikToks, e projeto novo **SofiaBrush** (jogo de pintura com as mãos na câmera, `projetos/jogo-pintura.md`, pasta `vault\jogo-pintura`). Skill de vídeo da Sofia em `ferramentas\sofia-video-lab`.
+- **Lembrar na próxima sessão:** (1) vídeo v2: "parou no meio" resolveu? em que programa viu? (2) SofiaBrush teste 2: ele ainda não mandou o Relatório nem disse se encosta sem querer; (3) AES: Período B acabou em 06/12; ele não quis falar; tocar uma vez, com cuidado (parcela 2 de US$720, e-mail da Glaucia); (4) Molde v5: o que aprovou? (5) apagar `atalho.py` (aprovado, sem ferramenta); (6) aviso "já está rodando" no `servidor.py`; (7) cofre fase 2 (vídeo de 2 a 3 GB).
+- **Nunca colar login, telefone ou código no chat.**
+- **Em aberto:** teste longo e fonte do chat nas lives, LivePix, Brasileirão, microfone do celular no Discord, amigos no Molde sem citar a Sofia.
+- **Antigas:** Argon e pizzaria; Mint no PC da avó; apagar `cena-jogo-pc.*` e `cena-jogo-celular.*` só com OK.
 - **Jarvis:** em descanso.

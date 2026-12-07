@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SofiaBrush (teste 2): pincel na mão</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  html,body{margin:0;height:100%;background:#111;color:#eee;font:14px system-ui,Segoe UI,sans-serif;overflow:hidden}
+  #top{position:fixed;left:0;right:0;top:0;height:44px;box-sizing:border-box;padding:6px 10px;background:#000c;z-index:5;
+       display:flex;gap:10px;align-items:center;flex-wrap:nowrap;white-space:nowrap;overflow:hidden}
+  #top select,#top button{background:#222;color:#eee;border:1px solid #444;border-radius:6px;padding:4px 8px;font:inherit}
+  #top button{cursor:pointer}
+  #top button:hover{background:#333}
+  #msg{opacity:.85;overflow:hidden;text-overflow:ellipsis}
+  #stage{position:absolute;left:50%;top:44px;transform:translateX(-50%);background:#000}
+  #stage>*{position:absolute;left:0;top:0;width:100%;height:100%}
+  #video{transform:scaleX(-1);opacity:.45}
+  #help{position:fixed;left:0;right:0;bottom:0;padding:4px 10px;background:#000c;font-size:12px;opacity:.9;z-index:5}
+  #rep{position:fixed;right:10px;top:54px;width:min(440px,90vw);height:280px;z-index:6;display:none;background:#000e;color:#eee;border:1px solid #555;border-radius:6px;padding:8px;font:12px ui-monospace,Consolas,monospace}
+</style>
+</head>
+<body>
+<div id="top">
+  <button id="go">Iniciar câmera</button>
+  <select id="cam" title="Câmera"></select>
+  <select id="res" title="Resolução"><option value="640x480">640x480</option><option value="1280x720">1280x720</option></select>
+  <select id="dele" title="Onde o modelo roda"><option value="CPU">modelo: CPU</option><option value="GPU">modelo: GPU (lenta aqui)</option></select>
+  <label>suavização <input id="smooth" type="range" min="0.3" max="5" step="0.1" value="1.2" style="width:80px"></label>
+  <button id="cal" title="Espaço">Calibrar tela (Espaço)</button>
+  <button id="rel">Relatório</button>
+  <span id="msg">Carregando o modelo de mão...</span>
+</div>
+<div id="stage">
+  <video id="video" playsinline muted></video>
+  <canvas id="draw"></canvas>
+  <canvas id="ui"></canvas>
+</div>
+<textarea id="rep" readonly></textarea>
+<div id="help">Aponte o indicador: o pincel sai da sua mão. Empurre a mão para a frente (em direção à tela) para encostar o pincel; quanto mais empurra, mais pressão. Mergulhe nos potes da esquerda para pegar tinta (a gota cinza limpa); escolha o pincel na direita. Espaço: define onde é a "tela". C limpa · Z desfaz · S salva</div>
+
+<script type="module">
+import {FilesetResolver, HandLandmarker} from "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@latest/vision_bundle.mjs";
+
+const $ = id => document.getElementById(id);
+const video = $('video'), draw = $('draw'), ui = $('ui');
+const dctx = draw.getContext('2d'), uctx = ui.getContext('2d');
+const sel = $('cam'), msg = $('msg'), rep = $('rep');
+
+const POTS = ['#e63946','#f4a261','#ffd166','#06d6a0','#118ab2','#7b2cbf','#f5f5f5','#1b1b1b'];
+const BRUSHES = ['Redondo','Chato','Spray','Fino'];
+const BASE = [18, 20, 26, 7];
+const POT_R = 24, POT_X = 42, POT_Y = 70, POT_GAP = 14;     // + 1 gota de limpar no fim
+const RACK_X = () => W - 100, RACK_Y = 80, RACK_GAP = 74, RACK_R = 28;
+
+let landmarker = null, delegateUsed = '?', stream = null, running = false, fsetCache = null;
+let W = 640, H = 480, lastVT = -1;
+let minCut = 1.2, showVideo = true;
+let brushType = 0, loaded = null, load = 0;     // cor carregada no pincel e quanto resta
+const undo = [];
+
+const S = {inf: [], frames: 0, withHand: 0, losses: 0, recovered: 0, lossesTouch: 0, touches: 0, touchFlicker: 0,
+           jitterSum: 0, jitterN: 0, maxJump: 0, fpsCount: 0, fpsT: performance.now(), fps: 0, fpsAvg: [], start: null,
+           dN: 0, dMean: 0, dM2: 0, relMax: 0, relMin: 9};
+
+class OneEuro {
+  constructor(cut){ this.t = null; this.x = 0; this.dx = 0; this.dCut = 1.0; this.beta = 0.02; this.fixed = cut; }
+  alpha(c, dt){ const tau = 1 / (2 * Math.PI * c); return 1 / (1 + tau / dt); }
+  f(x, t){
+    if (this.t === null){ this.t = t; this.x = x; this.dx = 0; return x; }
+    const dt = Math.max(t - this.t, 1e-3);
+    const dx = (x - this.x) / dt;
+    const a = this.alpha(this.dCut, dt);
+    this.dx = a * dx + (1 - a) * this.dx;
+    const cut = (this.fixed || minCut) + this.beta * Math.abs(this.dx);
+    const a2 = this.alpha(cut, dt);
+    this.x = a2 * x + (1 - a2) * this.x;
+    this.t = t;
+    return this.x;
+  }
+}
+const hand = {
+  present: false, lostAt: null, fx: new OneEuro(), fy: new OneEuro(), fs: new OneEuro(3.0),
+  ax: 1, ay: 0, tipx: 0, tipy: 0, hs: 100, rel: 1, plane: null, calAcc: [], touching: false, onCnt: 0, offCnt: 0,
+  mode: null, lx: 0, ly: 0, lastToggle: 0, press: 0, fxPrev: null, ang: 0, brushPts: null, hist: []
+};
+hand.fx.fixed = 0; hand.fy.fixed = 0;   // posição segue a suavização do slider
+
+// ---------- câmera ----------
+async function listCams(current){
+  const d = await navigator.mediaDevices.enumerateDevices();
+  sel.innerHTML = '';
+  d.filter(x => x.kind === 'videoinput').forEach((x, i) => {
+    const o = document.createElement('option');
+    o.value = x.deviceId; o.textContent = x.label || ('Câmera ' + (i + 1));
+    sel.appendChild(o);
+  });
+  if (current) sel.value = current;
+}
+function fit(){
+  const aw = innerWidth, ah = innerHeight - 44 - 24;
+  const k = Math.min(aw / W, ah / H), st = $('stage');
+  st.style.width = Math.round(W * k) + 'px'; st.style.height = Math.round(H * k) + 'px';
+}
+async function startCam(){
+  try{
+    if (stream) stream.getTracks().forEach(t => t.stop());
+    const [rw, rh] = $('res').value.split('x').map(Number);
+    const v = {width: {ideal: rw}, height: {ideal: rh}, frameRate: {ideal: 30}};
+    if (sel.value) v.deviceId = {exact: sel.value};
+    stream = await navigator.mediaDevices.getUserMedia({video: v, audio: false});
+    video.srcObject = stream; await video.play();
+    const nw = video.videoWidth, nh = video.videoHeight;
+    if (nw !== W || nh !== H || draw.width !== nw){ W = nw; H = nh; draw.width = ui.width = W; draw.height = ui.height = H; }
+    fit();
+    await listCams(stream.getVideoTracks()[0].getSettings().deviceId);
+    S.start = performance.now(); running = true;
+    hand.plane = null; hand.calAcc = [];
+    msg.textContent = 'Câmera: ' + (sel.options[sel.selectedIndex]?.text || '?') + ' · ' + W + 'x' + H + ' · ' + delegateUsed;
+  }catch(e){ msg.textContent = 'Erro na câmera: ' + e.message; }
+}
+async function loadModel(){
+  try{
+    msg.textContent = 'Carregando o modelo (' + $('dele').value + ')...';
+    if (landmarker){ try{ landmarker.close(); }catch(e){} landmarker = null; }
+    const fs = fsetCache || (fsetCache = await FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@latest/wasm"));
+    const mk = delegate => HandLandmarker.createFromOptions(fs, {
+      baseOptions: {modelAssetPath: "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task", delegate},
+      runningMode: "VIDEO", numHands: 1,
+      minHandDetectionConfidence: 0.5, minHandPresenceConfidence: 0.5, minTrackingConfidence: 0.5
+    });
+    const want = $('dele').value;
+    try{ landmarker = await mk(want); delegateUsed = want; }
+    catch(e){ const o = want === 'GPU' ? 'CPU' : 'GPU'; landmarker = await mk(o); delegateUsed = o + ' (a ' + want + ' falhou)'; }
+    msg.textContent = 'Modelo pronto em ' + delegateUsed + (running ? '' : '. Clique em "Iniciar câmera".');
+  }catch(e){ msg.textContent = 'Erro ao carregar o modelo: ' + e.message + ' (precisa de internet)'; }
+}
+
+// ---------- desenho de pincel e carimbos ----------
+const hex2rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const rgb2css = (c, a = 1) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${a})`;
+function pushUndo(){ undo.push(dctx.getImageData(0, 0, W, H)); if (undo.length > 8) undo.shift(); }
+function stamp(x, y, bs, ang){
+  const a = load > 0.3 ? 1 : 0.05 + 0.95 * (load / 0.3);
+  dctx.globalAlpha = a; dctx.fillStyle = rgb2css(loaded);
+  if (brushType === 0 || brushType === 3){ dctx.beginPath(); dctx.arc(x, y, bs / 2, 0, 7); dctx.fill(); }
+  else if (brushType === 1){
+    dctx.save(); dctx.translate(x, y); dctx.rotate(ang + Math.PI / 2);
+    dctx.fillRect(-bs * 0.8, -bs * 0.2, bs * 1.6, bs * 0.4); dctx.restore();
+  } else {
+    for (let i = 0; i < 12; i++){
+      const r = Math.random() * bs * 1.1, th = Math.random() * 6.283;
+      dctx.beginPath(); dctx.arc(x + Math.cos(th) * r, y + Math.sin(th) * r, 1 + Math.random() * 2, 0, 7); dctx.fill();
+    }
+  }
+  dctx.globalAlpha = 1;
+}
+function stroke(x0, y0, x1, y1, bs, ang){
+  const d = Math.hypot(x1 - x0, y1 - y0), step = Math.max(1.5, bs * (brushType === 2 ? 0.8 : 0.22));
+  const n = Math.max(1, Math.ceil(d / step));
+  for (let i = 1; i <= n; i++) stamp(x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n, bs, ang);
+  load = Math.max(0, load - d / 3000);
+}
+
+// ---------- potes e suporte ----------
+const potPos = i => ({x: POT_X, y: POT_Y + i * (POT_R * 2 + POT_GAP)});
+function uiHit(x, y){
+  for (let i = 0; i <= POTS.length; i++){ const p = potPos(i); if (Math.hypot(x - p.x, y - p.y) < POT_R + 8) return {kind: 'pot', i}; }
+  for (let i = 0; i < BRUSHES.length; i++){ const rx = RACK_X(), ry = RACK_Y + i * RACK_GAP; if (Math.hypot(x - rx, y - ry) < RACK_R + 8) return {kind: 'rack', i}; }
+  return null;
+}
+function dip(i){
+  if (i === POTS.length){ loaded = null; load = 0; return; }              // gota: limpa o pincel
+  const c = hex2rgb(POTS[i]);
+  loaded = loaded ? [0, 1, 2].map(k => (loaded[k] + c[k]) / 2) : c;       // mergulhar de novo mistura 50%
+  load = 1;
+}
+
+// ---------- mão -> pincel ----------
+function onHands(res, t){
+  S.frames++;
+  const h = hand, n = res.landmarks ? res.landmarks.length : 0;
+  if (!n){
+    if (h.present){
+      if (h.lostAt === null){ h.lostAt = t; S.losses++; if (h.touching) S.lossesTouch++; }
+      if (t - h.lostAt > 0.12){ h.present = false; h.touching = false; h.mode = null; h.fxPrev = null; h.lostAt = null;
+        h.fx = new OneEuro(0); h.fy = new OneEuro(0); h.fs = new OneEuro(3.0); h.onCnt = h.offCnt = 0; }
+    }
+    return;
+  }
+  S.withHand++;
+  if (h.lostAt !== null){ S.recovered++; h.lostAt = null; }
+  h.present = true;
+  const lm = res.landmarks[0];
+  const P = p => ({x: (1 - p.x) * W, y: p.y * H});
+  const w = P(lm[0]), m5 = P(lm[5]), t8 = P(lm[8]), m9 = P(lm[9]), m17 = P(lm[17]);
+  const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+  h.hs = (dist(w, m9) + dist(m5, m17) * 1.35) / 2;
+  // direção do indicador (da base até a ponta), suavizada
+  let dx = t8.x - m5.x, dy = t8.y - m5.y; const L = Math.hypot(dx, dy) || 1; dx /= L; dy /= L;
+  h.ax = 0.6 * h.ax + 0.4 * dx; h.ay = 0.6 * h.ay + 0.4 * dy;
+  const L2 = Math.hypot(h.ax, h.ay) || 1; h.ax /= L2; h.ay /= L2;
+  h.ang = Math.atan2(h.ay, h.ax);
+  const rx = t8.x + h.ax * 0.45 * h.hs, ry = t8.y + h.ay * 0.45 * h.hs;     // ponta das cerdas
+  const x = h.fx.f(rx, t), y = h.fy.f(ry, t);
+  S.jitterSum += Math.hypot(rx - x, ry - y); S.jitterN++;
+  if (h.fxPrev){ const j = Math.hypot(x - h.fxPrev.x, y - h.fxPrev.y); if (j > S.maxJump) S.maxJump = j; }
+  h.fxPrev = {x, y}; h.tipx = x; h.tipy = y;
+  h.hist.push({x, y}); if (h.hist.length > 8) h.hist.shift();
+  h.brushPts = {b0: {x: m5.x - h.ax * 0.9 * h.hs, y: m5.y - h.ay * 0.9 * h.hs}, f0: {x: t8.x + h.ax * 0.08 * h.hs, y: t8.y + h.ay * 0.08 * h.hs},
+                f1: {x: t8.x + h.ax * 0.22 * h.hs, y: t8.y + h.ay * 0.22 * h.hs}};
+
+  // profundidade: tamanho da mão em relação ao "plano da tela"
+  const s = h.fs.f(h.hs / H, t);
+  if (h.plane === null){ h.calAcc.push(s); if (h.calAcc.length >= 20){ h.plane = h.calAcc.reduce((a, b) => a + b) / h.calAcc.length; msg.textContent = 'Tela calibrada. Empurre a mão para a frente para pintar.'; } return; }
+  h.rel = s / h.plane;
+  if (h.rel > S.relMax) S.relMax = h.rel; if (h.rel < S.relMin) S.relMin = h.rel;
+  if (!h.touching){                                    // ruído da profundidade com a mão "no ar"
+    S.dN++; const dd = h.rel - S.dMean; S.dMean += dd / S.dN; S.dM2 += dd * (h.rel - S.dMean);
+  }
+  const was = h.touching;
+  if (!h.touching){ if (h.rel > 1.10){ if (++h.onCnt >= 2){ h.touching = true; h.onCnt = 0; } } else h.onCnt = 0; h.offCnt = 0; }
+  else { if (h.rel < 1.05){ if (++h.offCnt >= 3){ h.touching = false; h.offCnt = 0; } } else h.offCnt = 0; h.onCnt = 0; }
+  if (was !== h.touching){ if (h.touching){ S.touches++; if (t - h.lastToggle < 0.15) S.touchFlicker++; } h.lastToggle = t; }
+  h.press = Math.max(0, Math.min(1, (h.rel - 1.08) / 0.30));
+
+  if (h.touching){
+    if (!was){
+      // ao empurrar a mão a ponta anda; usa a posição de uns 4 quadros atrás, de antes do empurrão
+      const q = h.hist[Math.max(0, h.hist.length - 5)] || {x, y};
+      const hit = uiHit(q.x, q.y);
+      if (hit && hit.kind === 'pot'){ dip(hit.i); h.mode = 'ui'; }
+      else if (hit && hit.kind === 'rack'){ brushType = hit.i; h.mode = 'ui'; }
+      else if (loaded && load > 0.01){ h.mode = 'paint'; pushUndo(); h.lx = q.x; h.ly = q.y; stroke(q.x, q.y, x, y, BASE[brushType] * (0.5 + h.press * 1.1), h.ang); h.lx = x; h.ly = y; }
+      else h.mode = 'dry';
+    } else if (h.mode === 'paint'){
+      if (loaded && load > 0.01){ stroke(h.lx, h.ly, x, y, BASE[brushType] * (0.5 + h.press * 1.1), h.ang); h.lx = x; h.ly = y; }
+    }
+  } else { h.mode = null; }
+}
+
+// ---------- tela ----------
+function drawBrush(){
+  const h = hand; if (!h.present || !h.brushPts) return;
+  const {b0, f0, f1} = h.brushPts, tip = {x: h.tipx, y: h.tipy};
+  const line = (a, b, w, c) => { uctx.beginPath(); uctx.moveTo(a.x, a.y); uctx.lineTo(b.x, b.y); uctx.lineWidth = w; uctx.strokeStyle = c; uctx.lineCap = 'round'; uctx.stroke(); };
+  line(b0, f0, 9, '#8a5a2b');            // cabo
+  line(f0, f1, 12, '#c4cad1');            // virola
+  line(f1, tip, brushType === 1 ? 16 : brushType === 3 ? 5 : 12, loaded ? rgb2css(loaded, 0.4 + 0.6 * load) : '#d9c7a1');   // cerdas
+  const r = Math.max(5, BASE[brushType] * (0.5 + h.press * 1.1) / 2);
+  uctx.beginPath(); uctx.arc(tip.x, tip.y, r, 0, 7); uctx.lineWidth = 3;
+  uctx.strokeStyle = h.touching ? '#ff3b3b' : '#3bff7a'; uctx.stroke();
+  if (h.touching && loaded){ uctx.globalAlpha = .5; uctx.fillStyle = rgb2css(loaded); uctx.fill(); uctx.globalAlpha = 1; }
+}
+function render(){
+  uctx.clearRect(0, 0, W, H);
+  for (let i = 0; i <= POTS.length; i++){
+    const p = potPos(i);
+    uctx.beginPath(); uctx.arc(p.x, p.y, POT_R, 0, 7);
+    uctx.fillStyle = i === POTS.length ? '#6d7a86' : POTS[i]; uctx.fill();
+    uctx.lineWidth = 3; uctx.strokeStyle = '#fff8'; uctx.stroke();
+    if (i === POTS.length){ uctx.fillStyle = '#fff'; uctx.font = '13px system-ui'; uctx.textAlign = 'center'; uctx.fillText('água', p.x, p.y + 4); }
+  }
+  for (let i = 0; i < BRUSHES.length; i++){
+    const rx = RACK_X(), ry = RACK_Y + i * RACK_GAP;
+    uctx.beginPath(); uctx.arc(rx, ry, RACK_R, 0, 7); uctx.fillStyle = i === brushType ? '#ffffffcc' : '#00000088'; uctx.fill();
+    uctx.lineWidth = 3; uctx.strokeStyle = '#fff8'; uctx.stroke();
+    uctx.fillStyle = i === brushType ? '#111' : '#fff';
+    if (i === 0){ uctx.beginPath(); uctx.arc(rx, ry, 8, 0, 7); uctx.fill(); }
+    else if (i === 1){ uctx.fillRect(rx - 14, ry - 4, 28, 8); }
+    else if (i === 2){ for (let k = 0; k < 9; k++){ uctx.beginPath(); uctx.arc(rx + Math.cos(k * 2.1) * (6 + k), ry + Math.sin(k * 2.1) * (6 + k) * 0.8, 1.8, 0, 7); uctx.fill(); } }
+    else { uctx.fillRect(rx - 14, ry - 1, 28, 2.5); }
+    uctx.font = '12px system-ui'; uctx.textAlign = 'center'; uctx.fillStyle = '#fff'; uctx.fillText(BRUSHES[i], rx, ry + RACK_R + 14);
+  }
+  // medidor de profundidade
+  const mx = W - 28, my0 = 330, my1 = 120, rel = hand.rel;
+  uctx.fillStyle = '#0008'; uctx.fillRect(mx - 8, my1, 16, my0 - my1);
+  const yOf = r => my0 - (Math.max(0.8, Math.min(1.5, r)) - 0.8) / 0.7 * (my0 - my1);
+  uctx.fillStyle = '#ff3b3b'; uctx.fillRect(mx - 12, yOf(1.10) - 1, 24, 3);
+  if (hand.present && hand.plane !== null){ uctx.beginPath(); uctx.arc(mx, yOf(rel), 8, 0, 7); uctx.fillStyle = hand.touching ? '#ff3b3b' : '#3bff7a'; uctx.fill(); }
+  uctx.fillStyle = '#fff'; uctx.font = '11px system-ui'; uctx.textAlign = 'center'; uctx.fillText('encosta', mx, my1 - 6);
+  // tinta no pincel
+  uctx.textAlign = 'left'; uctx.font = '15px system-ui'; uctx.fillStyle = '#fffd';
+  uctx.fillText('tinta: ' + (loaded ? (load * 100).toFixed(0) + '%' : 'sem tinta'), 90, 28);
+  uctx.textAlign = 'right';
+  uctx.fillText(delegateUsed.slice(0, 3) + ' · ' + S.fps.toFixed(0) + ' fps · ' + (S.inf.length ? avg(S.inf.slice(-60)).toFixed(0) : '-') + ' ms', W - 10, 28);
+  uctx.textAlign = 'left';
+  drawBrush();
+}
+const avg = a => a.reduce((x, y) => x + y, 0) / (a.length || 1);
+const pct = (a, p) => { const b = [...a].sort((x, y) => x - y); return b.length ? b[Math.min(b.length - 1, Math.floor(b.length * p))] : 0; };
+
+function loop(){
+  if (running && landmarker && video.readyState >= 2 && video.currentTime !== lastVT){
+    lastVT = video.currentTime;
+    const t0 = performance.now(); let res = null;
+    try{ res = landmarker.detectForVideo(video, t0); }catch(e){ msg.textContent = 'Erro: ' + e.message; }
+    const t1 = performance.now();
+    if (res){
+      S.inf.push(t1 - t0); if (S.inf.length > 900) S.inf.shift();
+      onHands(res, t1 / 1000);
+      S.fpsCount++;
+      if (t1 - S.fpsT >= 1000){ S.fps = S.fpsCount * 1000 / (t1 - S.fpsT); S.fpsAvg.push(S.fps); S.fpsCount = 0; S.fpsT = t1; }
+      render();
+    }
+  }
+  requestAnimationFrame(loop);
+}
+function report(){
+  const secs = S.start ? ((performance.now() - S.start) / 1000) : 0;
+  const sd = S.dN > 1 ? Math.sqrt(S.dM2 / (S.dN - 1)) : 0;
+  const lines = [
+    'Relatório SofiaBrush (teste 2, pincel na mão)',
+    'Câmera: ' + (sel.options[sel.selectedIndex]?.text || '?') + ' · ' + W + 'x' + H + ' · ' + delegateUsed + ' · suavização ' + minCut.toFixed(1),
+    'Tempo: ' + secs.toFixed(0) + ' s · quadros: ' + S.frames + ' · FPS médio ' + (S.fpsAvg.length ? avg(S.fpsAvg).toFixed(1) : '-'),
+    'Modelo por quadro: média ' + avg(S.inf).toFixed(1) + ' ms · p95 ' + pct(S.inf, 0.95).toFixed(1) + ' ms',
+    'Mão detectada em ' + (S.frames ? (100 * S.withHand / S.frames).toFixed(0) : 0) + '% dos quadros',
+    'Perdas de rastreio: ' + S.losses + ' (durante o toque: ' + S.lossesTouch + ', recuperadas em menos de 0,12 s: ' + S.recovered + ')',
+    'Toques na tela: ' + S.touches + ' (rápidos demais, <150 ms: ' + S.touchFlicker + ')',
+    'Profundidade (1,00 = plano calibrado): variou de ' + (S.relMin === 9 ? '-' : S.relMin.toFixed(2)) + ' a ' + S.relMax.toFixed(2) + '; ruído com a mão parada no ar (desvio) ' + sd.toFixed(3),
+    'Tremida da ponta (bruto x filtrado): ' + (S.jitterN ? (S.jitterSum / S.jitterN).toFixed(1) : '-') + ' px · maior salto num quadro: ' + S.maxJump.toFixed(0) + ' px'
+  ].join('\n');
+  rep.value = lines; rep.style.display = rep.style.display === 'block' ? 'none' : 'block';
+  if (navigator.clipboard) navigator.clipboard.writeText(lines).catch(() => {});
+  rep.select();
+}
+function calibrate(){ hand.plane = null; hand.calAcc = []; msg.textContent = 'Segure a mão onde você quer a "tela" por um instante...'; }
+
+$('go').onclick = startCam; sel.onchange = startCam; $('res').onchange = startCam; $('dele').onchange = loadModel;
+$('smooth').oninput = e => { minCut = parseFloat(e.target.value); };
+$('rel').onclick = report; $('cal').onclick = calibrate;
+addEventListener('resize', fit);
+addEventListener('keydown', e => {
+  const k = e.key.toLowerCase();
+  if (e.code === 'Space'){ e.preventDefault(); calibrate(); }
+  else if (k === 'c'){ pushUndo(); dctx.clearRect(0, 0, W, H); }
+  else if (k === 'z'){ const u = undo.pop(); if (u) dctx.putImageData(u, 0, 0); }
+  else if (k === 'v'){ showVideo = !showVideo; video.style.opacity = showVideo ? .45 : 0; }
+  else if (k === 's'){ const a = document.createElement('a'); draw.toBlob(b => { a.href = URL.createObjectURL(b); a.download = 'sofiabrush.png'; a.click(); }); }
+});
+window.__sb = {onHands, render, S, hand, dip, get state(){ return {brushType, loaded, load}; }};
+loadModel();
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
