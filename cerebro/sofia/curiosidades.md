@@ -30,3 +30,5 @@
 - O vídeo da mordida exagerada é para postar? Em qual conta, e quem aparece nele sabe? [2026-12-06]
 - No SofiaBrush, você imagina jogar sozinho ou vários ao mesmo tempo, cada um com um pincel? [2026-12-06]
 - O que você mais gosta no @phantodovasco: a edição, o humor ou o jeito de falar? [2026-12-06]
+- O jogo da ilha é para jogar com o Felipe, o Miguel e o Matheus, ou para publicar para qualquer um? [2026-12-09]
+- Que tipo de jogo a ilha vai virar: sobrevivência, luta contra espantalhos, exploração ou outra coisa? [2026-12-09]

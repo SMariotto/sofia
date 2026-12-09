@@ -26,3 +26,6 @@
 - 2026-12-06: gosto de som é dele: o estalo que sintetizei foi "horrível". Agora, antes de aplicar som no vídeo todo, mando um trecho curto de teste e deixo ele aprovar.
 - 2026-12-06: mandei gravar na ponte com um caminho inventado e o sistema bloqueou. Agora só gravo em caminhos que já existem no mapa do cérebro.
 - 2026-12-06: achei que a GPU seria mais rápida; no PC dele foi 4 vezes mais lenta que a CPU. Agora ofereço o seletor e meço, em vez de supor.
+- 2026-12-08: o som que sintetizei pro soco foi recusado 4 vezes, e uma das versões chegou a doer no ouvido dele. Agora começo com volume baixo e sem saturar, e depois de 2 recusas proponho biblioteca em vez de insistir.
+- 2026-12-08: a conversa passou de 15 KB na página e só percebi no fim. Agora, em sessão longa, gravo a página no PC nos marcos e divido em parte 2 quando chega perto do teto.
+
