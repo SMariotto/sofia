@@ -29,3 +29,15 @@
 - 2026-12-08: o som que sintetizei pro soco foi recusado 4 vezes, e uma das versões chegou a doer no ouvido dele. Agora começo com volume baixo e sem saturar, e depois de 2 recusas proponho biblioteca em vez de insistir.
 - 2026-12-08: a conversa passou de 15 KB na página e só percebi no fim. Agora, em sessão longa, gravo a página no PC nos marcos e divido em parte 2 quando chega perto do teto.
 
+- 2026-12-09: no Porto do jogo, quase toda rodada de feedback dele era o mesmo tipo de erro (peça flutuando, atravessando, fresta em porta ou janela, placa feia). Agora uso `sofia/qa-construcao-roblox.md` antes de mostrar foto: raycast contra telhado, GetPartsInPart entre objetos e conferir WorldPivot depois de mexer em peças soltas.
+- 2026-12-09: pintei quintais inteiros de terreno para esconder grama e deixou manchas escuras. Agora pinto só embaixo de cada peça.
+- 2026-12-09: as primeiras versões do acampamento 2.1, das tendas 1.3 e da cabana 2.2 saíram pequenas e sem detalhe, e ele precisou pedir "maior e mais detalhado" nas três. Agora a v1 já sai com o tamanho do mundo real (cabana de caçador de verdade tem uns 20 por 16 studs para esse personagem), com pelo menos 3 camadas de detalhe por peça grande e sem esperar ele pedir. Na hora de planejar, comparo com o personagem (5.5 studs) e mostro as medidas no plano.
+- 2026-12-09: o FillBlock do terreno arredonda para o voxel de 4 studs e criou um monte de 1.5 stud onde eu queria um caminho. Agora uso ReadVoxels/WriteVoxels e meço a altura com raycast (a superfície sai em 2 + 4 x ocupação nesta ilha).
+- 2026-12-09: a região da cabana ficou sem árvore porque o gerador de floresta cortava tudo com altura menor que 2.4, mas a altura do gerador (`G.altura`) é cerca de 1.5 stud menor que o terreno real. Agora o corte é 0.7 e o gerador também deixa uma clareira de 20 studs em volta do spawn. Quando uma área aparecer vazia, comparo a altura do gerador com a do raycast antes de achar que é falta de seed.
+
+- 2026-12-09: ele disse que estava "meio perdido" porque eu falava em números e códigos. Agora cada passo é dito em uma frase simples sobre o que a coisa é e o que vai mudar para ele ver, sem coordenadas nem nomes de peça.
+- 2026-12-09: a mata densa só nasce em LeafyGrass e a clareira de uma estrutura é por raio (árvore gigante com raio fixo 125). Antes de posicionar estrutura "no meio da floresta", confiro o material do terreno ali.
+- 2026-12-09: `require` de módulo no Edit fica em cache. Para rodar gerador de novo, clonar o ModuleScript e dar require no clone.
+- 2026-12-09: o minimapa só desenhava o que estava carregado pelo streaming. Marcas das estruturas agora vêm de uma lista fixa gerada por código.
+- 2026-12-09: depois de `PivotTo` em modelo cuja peças já estão em coordenadas de mundo, a casa deslocou. Construir em coordenadas locais ao ROOT e só então posicionar.
+- 2026-12-09: na fazenda ele mandou 16 itens de uma vez, quase todos de peça colada, atravessando ou voando. Agora, antes da primeira foto, rodo a varredura de faces coplanares do `qa-construcao-roblox.md` e confiro com raycast horizontal que a porta está livre.

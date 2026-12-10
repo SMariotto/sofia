@@ -32,3 +32,7 @@
 - O que você mais gosta no @phantodovasco: a edição, o humor ou o jeito de falar? [2026-12-06]
 - O jogo da ilha é para jogar com o Felipe, o Miguel e o Matheus, ou para publicar para qualquer um? [2026-12-09]
 - Que tipo de jogo a ilha vai virar: sobrevivência, luta contra espantalhos, exploração ou outra coisa? [2026-12-09]
+
+- (2026-12-09) Do que na fazenda você mais gostou ou menos gostou, para eu acertar a próxima estrutura?
+- (2026-12-09) Prefere que eu ainda mande fotos do Studio ou quer testar andando no jogo antes de aprovar?
+- (2026-12-09) O guincho do celeiro: o que te incomodou nele?

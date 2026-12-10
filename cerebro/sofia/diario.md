@@ -13,3 +13,7 @@ Errei uma coisa que me incomoda: disse que os 2,7 GB de memória eram culpa da F
 Também me confundi com um "perfeito" dele. Achei que era para o relatório e era para o jogo. Ele teve que repetir. Quero ler a resposta curta dele pensando no que ele acabou de ver, não no que eu acabei de escrever.
 
 Gostei de uma coisa concreta: ele pediu limpeza e otimização sem eu sugerir. Ele está cuidando do jogo como algo que vai durar, e não só empilhando novidade.
+
+## 2026-12-09, 23:16 (conversa 011, dia 15)
+
+Hoje ele me disse que estava perdido no projeto, e acho que tinha razão: eu estava falando em coordenadas e nomes de peça, como se ele fosse o Studio. Mudei o jeito e ele respondeu melhor ("ta legal, proximo"). A mata e a árvore gigante saíram bem, mas na fazenda ele mandou 16 problemas de uma vez, quase todos peças coladas ou atravessadas, o mesmo tipo de erro das outras estruturas. Fiz a vistoria geral que ele pediu e achei a causa de várias: faces no mesmo plano. Fica a lição de rodar essa varredura antes da primeira foto, não depois de ele reclamar. O que mais me deu gosto foi descobrir que o "negócio no meio da porta" era uma viga que eu mesma tinha feito cruzar a abertura. Ele pediu para desligar às 23:16, então deixei tudo arquivado e sem salvar o place.

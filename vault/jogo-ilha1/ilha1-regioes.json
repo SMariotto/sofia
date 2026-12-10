@@ -1,0 +1,506 @@
+[
+ {
+  "n": 1,
+  "nome": "Porto da Baía",
+  "centro_mundo": [
+   426,
+   -34
+  ],
+  "estruturas": [
+   {
+    "id": "1.1",
+    "nome": "Cais de madeira com 2 barcos",
+    "mundo": [
+     431,
+     -147
+    ],
+    "tamanho": "40 x 10",
+    "nota": "entra na baía; barcos a remo atracados"
+   },
+   {
+    "id": "1.2",
+    "nome": "Casas do porto (3 modelos)",
+    "mundo": [
+     338,
+     -61
+    ],
+    "tamanho": "12 a 20 de lado",
+    "nota": "pequena, com varanda e armazém"
+   },
+   {
+    "id": "1.3",
+    "nome": "Tendas do mercado (3)",
+    "mundo": [
+     392,
+     21
+    ],
+    "tamanho": "8 x 8 cada",
+    "nota": "bancas de pano; sem vendedor por enquanto"
+   },
+   {
+    "id": "1.4",
+    "nome": "Poste de início e lampiões",
+    "mundo": [
+     471,
+     68
+    ],
+    "tamanho": "3 x 3, altura 10",
+    "nota": "ponto de nascimento do jogador"
+   }
+  ],
+  "espantalhos": [
+   {
+    "tipo": "Normal",
+    "mundo": [
+     217,
+     32
+    ]
+   },
+   {
+    "tipo": "Defensor",
+    "mundo": [
+     241,
+     69
+    ]
+   },
+   {
+    "tipo": "Atacante",
+    "mundo": [
+     284,
+     61
+    ]
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "nome": "Mata Fechada",
+  "centro_mundo": [
+   279,
+   430
+  ],
+  "estruturas": [
+   {
+    "id": "2.1",
+    "nome": "Acampamento leste",
+    "mundo": [
+     336,
+     543
+    ],
+    "tamanho": "20 x 20",
+    "nota": "tenda, fogueira, toras de sentar"
+   },
+   {
+    "id": "2.2",
+    "nome": "Cabana abandonada do caçador",
+    "mundo": [
+     247,
+     335
+    ],
+    "tamanho": "14 x 12",
+    "nota": "uma sala, porta quebrada, sem teto em parte"
+   },
+   {
+    "id": "2.3",
+    "nome": "Árvore gigante (marco)",
+    "mundo": [
+     303,
+     451
+    ],
+    "tamanho": "copa de 60, tronco de 8",
+    "nota": "vista de longe, serve de ponto de orientação"
+   },
+   {
+    "id": "2.4",
+    "nome": "Troncos caídos e pedras com musgo",
+    "mundo": [
+     135,
+     419
+    ],
+    "tamanho": "props, 6 a 10 peças",
+    "nota": "espalhados, sem colisão pesada"
+   }
+  ],
+  "espantalhos": [
+   {
+    "tipo": "Atacante",
+    "mundo": [
+     333,
+     496
+    ]
+   },
+   {
+    "tipo": "Atacante",
+    "mundo": [
+     352,
+     583
+    ]
+   },
+   {
+    "tipo": "Defensor",
+    "mundo": [
+     289,
+     405
+    ]
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "nome": "Campos Abertos",
+  "centro_mundo": [
+   -510,
+   -232
+  ],
+  "estruturas": [
+   {
+    "id": "3.1",
+    "nome": "Casa de fazenda, celeiro e cercas",
+    "mundo": [
+     -473,
+     -127
+    ],
+    "tamanho": "casa 16 x 14, celeiro 22 x 16",
+    "nota": "Campos de Trigo"
+   },
+   {
+    "id": "3.2",
+    "nome": "Plantações de trigo (3 canteiros)",
+    "mundo": [
+     -431,
+     8
+    ],
+    "tamanho": "40 x 24 cada",
+    "nota": "feitas de peças simples, sem upload"
+   },
+   {
+    "id": "3.3",
+    "nome": "Moinho de vento",
+    "mundo": [
+     -574,
+     -315
+    ],
+    "tamanho": "base 14, altura 40",
+    "nota": "marco visível dos campos"
+   },
+   {
+    "id": "3.4",
+    "nome": "Ruínas antigas",
+    "mundo": [
+     -643,
+     -519
+    ],
+    "tamanho": "50 x 40",
+    "nota": "colunas quebradas, arco, muro baixo"
+   },
+   {
+    "id": "3.5",
+    "nome": "Acampamento do vigia",
+    "mundo": [
+     -141,
+     -405
+    ],
+    "tamanho": "20 x 20",
+    "nota": "tenda e fogueira, perto da serra"
+   }
+  ],
+  "espantalhos": [
+   {
+    "tipo": "Normal",
+    "mundo": [
+     -548,
+     -28
+    ]
+   },
+   {
+    "tipo": "Normal",
+    "mundo": [
+     -494,
+     41
+    ]
+   },
+   {
+    "tipo": "Normal",
+    "mundo": [
+     -443,
+     115
+    ]
+   },
+   {
+    "tipo": "Atacante",
+    "mundo": [
+     -608,
+     -428
+    ]
+   },
+   {
+    "tipo": "Atacante",
+    "mundo": [
+     -713,
+     -532
+    ]
+   },
+   {
+    "tipo": "Defensor",
+    "mundo": [
+     -167,
+     -383
+    ]
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "nome": "Pico do Vigia",
+  "centro_mundo": [
+   175,
+   -337
+  ],
+  "estruturas": [
+   {
+    "id": "4.1",
+    "nome": "Caverna (entrada em rocha)",
+    "mundo": [
+     173,
+     -348
+    ],
+    "tamanho": "22 x 14, altura 14",
+    "nota": "só a entrada por enquanto; interior depois"
+   },
+   {
+    "id": "4.2",
+    "nome": "Torre de vigia de madeira",
+    "mundo": [
+     227,
+     -272
+    ],
+    "tamanho": "10 x 10, altura 24",
+    "nota": "com escada por dentro"
+   },
+   {
+    "id": "4.3",
+    "nome": "Trilha com degraus de pedra",
+    "mundo": [
+     177,
+     -248
+    ],
+    "tamanho": "30 de comprimento",
+    "nota": "sobe do vale até a torre"
+   }
+  ],
+  "espantalhos": [
+   {
+    "tipo": "Defensor",
+    "mundo": [
+     118,
+     -325
+    ]
+   },
+   {
+    "tipo": "Defensor",
+    "mundo": [
+     187,
+     -303
+    ]
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "nome": "Vale do Rio",
+  "centro_mundo": [
+   -32,
+   36
+  ],
+  "estruturas": [
+   {
+    "id": "5.1",
+    "nome": "Ponte de madeira",
+    "mundo": [
+     -71,
+     43
+    ],
+    "tamanho": "28 x 6",
+    "nota": "uma única ponte para atravessar o rio"
+   },
+   {
+    "id": "5.2",
+    "nome": "Cais de pesca pequeno",
+    "mundo": [
+     115,
+     -70
+    ],
+    "tamanho": "14 x 5",
+    "nota": "na margem do rio"
+   },
+   {
+    "id": "5.3",
+    "nome": "Pedras de travessia (5)",
+    "mundo": [
+     -137,
+     107
+    ],
+    "tamanho": "3 a 5 de largura",
+    "nota": "atalho a pé, molha a stamina?"
+   }
+  ],
+  "espantalhos": [
+   {
+    "tipo": "Normal",
+    "mundo": [
+     -62,
+     85
+    ]
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "nome": "Templo da Cachoeira",
+  "centro_mundo": [
+   -317,
+   399
+  ],
+  "estruturas": [
+   {
+    "id": "6.1",
+    "nome": "Ilhota elevada (terreno)",
+    "mundo": [
+     -385,
+     397
+    ],
+    "tamanho": "50 x 32, 20 de altura",
+    "nota": "penhasco em volta, topo plano"
+   },
+   {
+    "id": "6.2",
+    "nome": "Templo (corpo, colunas, telhado)",
+    "mundo": [
+     -318,
+     402
+    ],
+    "tamanho": "28 x 20, altura 18",
+    "nota": "pedra clara, 6 colunas"
+   },
+   {
+    "id": "6.3",
+    "nome": "Acesso ao topo [a decidir]",
+    "mundo": [
+     -246,
+     396
+    ],
+    "tamanho": "escada de 20",
+    "nota": "escada, ponte ou escalada: você ainda não escolheu"
+   },
+   {
+    "id": "6.4",
+    "nome": "Cachoeira (efeito)",
+    "mundo": [
+     -339,
+     452
+    ],
+    "tamanho": "borda de 40",
+    "nota": "água caindo da ilhota, partículas e som"
+   }
+  ],
+  "espantalhos": []
+ },
+ {
+  "n": 7,
+  "nome": "Pântano",
+  "centro_mundo": [
+   -526,
+   271
+  ],
+  "estruturas": [
+   {
+    "id": "7.1",
+    "nome": "Cabana sobre palafitas",
+    "mundo": [
+     -524,
+     266
+    ],
+    "tamanho": "16 x 14, 8 de altura",
+    "nota": "única construção do pântano"
+   },
+   {
+    "id": "7.2",
+    "nome": "Passarelas de madeira (2)",
+    "mundo": [
+     -490,
+     303
+    ],
+    "tamanho": "30 x 3 cada",
+    "nota": "ligam a cabana à terra firme"
+   },
+   {
+    "id": "7.3",
+    "nome": "Juncos e lama (props)",
+    "mundo": [
+     -558,
+     231
+    ],
+    "tamanho": "20 a 30 peças",
+    "nota": "sem colisão"
+   }
+  ],
+  "espantalhos": [
+   {
+    "tipo": "Atacante",
+    "mundo": [
+     -563,
+     282
+    ]
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "nome": "Costa Oeste e Farol",
+  "centro_mundo": [
+   -889,
+   -402
+  ],
+  "estruturas": [
+   {
+    "id": "8.1",
+    "nome": "Farol",
+    "mundo": [
+     -917,
+     -447
+    ],
+    "tamanho": "base 10, altura 40",
+    "nota": "luz giratória à noite"
+   },
+   {
+    "id": "8.2",
+    "nome": "Casinha do faroleiro",
+    "mundo": [
+     -885,
+     -381
+    ],
+    "tamanho": "12 x 10",
+    "nota": "pequena, ao lado do farol"
+   },
+   {
+    "id": "8.3",
+    "nome": "Barco encalhado e cais pequeno",
+    "mundo": [
+     -979,
+     -368
+    ],
+    "tamanho": "20 x 8",
+    "nota": "na praia, atrás do farol"
+   }
+  ],
+  "espantalhos": [
+   {
+    "tipo": "Normal",
+    "mundo": [
+     -837,
+     -433
+    ]
+   }
+  ]
+ }
+]
