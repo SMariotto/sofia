@@ -41,3 +41,7 @@
 - 2026-12-09: o minimapa só desenhava o que estava carregado pelo streaming. Marcas das estruturas agora vêm de uma lista fixa gerada por código.
 - 2026-12-09: depois de `PivotTo` em modelo cuja peças já estão em coordenadas de mundo, a casa deslocou. Construir em coordenadas locais ao ROOT e só então posicionar.
 - 2026-12-09: na fazenda ele mandou 16 itens de uma vez, quase todos de peça colada, atravessando ou voando. Agora, antes da primeira foto, rodo a varredura de faces coplanares do `qa-construcao-roblox.md` e confiro com raycast horizontal que a porta está livre.
+- 2026-12-10: pedi ao Samuel para liberar pasta de upload sem procurar a que já estava liberada. Upload pelo Studio MCP: usar sempre `C:\sofia\jogo-roblox\texturas` (ele quer uma pasta fixa) [S]. Para malha: gerar GLB com cor por vértice, enviar como Model por `open_cloud_invoke` ao grupo 33372068, com OK dele.
+- 2026-12-10: movi o trigo várias vezes por entender a posição errado. Mudança de posição ou layout: desenhar a planta e confirmar antes.
+- 2026-12-11: ele respondeu "Ok" e eu li como fim de conversa, mas era a aprovação da pergunta que eu tinha deixado. Resposta curta vale para a última pergunta em aberto.
+- 2026-12-11: ele pediu a câmera travada falando do celular e eu mudei o PC também. Quando o assunto é uma tela, o pedido vale só para ela; se não der pra saber, pergunto.

@@ -28,3 +28,4 @@
 - Quando o trabalho é grande e bonito (editor das camisas do time), delega tudo de uma vez ("melhore TUDO TUDO TUDO", "não precisa pedir permissão, só se for MUITO drástico") e só opina no resultado; é o oposto do ritmo de uma coisa por vez [O 2026-12-02]
 - Deixa a conversa aberta por dias; esquecer o servidor da câmera ligado deu porta ocupada [O 2026-12-03]
 - Pede troca de modelo e esforço no meio do trabalho quando a tarefa pesa ("agora você está com Opus 5.5 no esforço alto") [O 2026-12-02]
+- Pergunta direta pede resposta direta: me cortou com "Calma, resume respondendo oq eu perguntei" quando respondi comprido [O 2026-12-11]

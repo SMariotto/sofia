@@ -36,3 +36,5 @@
 - (2026-12-09) Do que na fazenda você mais gostou ou menos gostou, para eu acertar a próxima estrutura?
 - (2026-12-09) Prefere que eu ainda mande fotos do Studio ou quer testar andando no jogo antes de aprovar?
 - (2026-12-09) O guincho do celeiro: o que te incomodou nele?
+- (2026-12-11) O que é a mochila nova da tecla ' que você falou que vai explicar?
+- (2026-12-11) Seu amigo que vai testar o jogo joga no celular ou no PC?

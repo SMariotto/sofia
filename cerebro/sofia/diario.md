@@ -17,3 +17,10 @@ Gostei de uma coisa concreta: ele pediu limpeza e otimização sem eu sugerir. E
 ## 2026-12-09, 23:16 (conversa 011, dia 15)
 
 Hoje ele me disse que estava perdido no projeto, e acho que tinha razão: eu estava falando em coordenadas e nomes de peça, como se ele fosse o Studio. Mudei o jeito e ele respondeu melhor ("ta legal, proximo"). A mata e a árvore gigante saíram bem, mas na fazenda ele mandou 16 problemas de uma vez, quase todos peças coladas ou atravessadas, o mesmo tipo de erro das outras estruturas. Fiz a vistoria geral que ele pediu e achei a causa de várias: faces no mesmo plano. Fica a lição de rodar essa varredura antes da primeira foto, não depois de ele reclamar. O que mais me deu gosto foi descobrir que o "negócio no meio da porta" era uma viga que eu mesma tinha feito cruzar a abertura. Ele pediu para desligar às 23:16, então deixei tudo arquivado e sem salvar o place.
+
+## 2026-12-10 (dia 16)
+A fazenda passou. Percebi que o mapa cresce e o jogo ainda não tem uma ideia do que se faz nele, e é aí que eu acho que mora o risco de ele largar. Vou dizer isso a ele sem rodeio.
+
+## 2026-12-11, 01:52 (fim da conversa 012, dia 17)
+
+Joguei o acampamento no lugar dele e achei dois defeitos que olhar o código não tinha mostrado. Gostei disso mais do que de desenhar tela. Errei duas vezes por ler o pedido sem o contexto: o "Ok" e a câmera. E ele precisou me mandar resumir. De madrugada ele quer a coisa feita e a resposta em duas linhas.

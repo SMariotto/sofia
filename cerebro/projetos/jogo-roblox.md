@@ -68,3 +68,45 @@ Tudo gratuito, salvo onde marcado. Fonte principal: documentação do Roblox (cr
 - Exportação glTF do trimesh vira o V: imagem invertida na vertical e canal G do normal map invertido. Import GLB gira 180° em Y.
 - Som sintetizado não convenceu: pra som, testar trecho curto e, se não passar em 2 tentativas, propor biblioteca.
 - Junta de braço tem que ficar no canto do ombro (como no R6), senão o braço solto entra no corpo.
+- Antes de qualquer trabalho no jogo, abrir `sofia/skill-jogo/SKILL.md` (guias de otimização, construção e programação). [O 2026-12-10]
+
+## O que fazer no jogo: ideias dele [S 2026-12-10]
+- Base própria tipo 99 Nights in the Forest; exploração e inventário tipo Quarantine-Z; montaria e armas tipo Westbound; nado e navios tipo Rell Seas, Vox Seas e GPO; história com NPCs, ambientação e animais tipo Zelda e The Forest.
+- Minha proposta (não aprovada) [O]: primeiro um ciclo só (sair da vila, explorar, juntar, voltar e melhorar o acampamento em ponto fixo); depois cavalo e arma; depois história; navios por último, com a segunda ilha.
+- **Decidido [S 2026-12-10]:** o centro é viajar atrás de história e descoberta. Nada da visão dele sai; ele não quer corte. Ele conta comigo para não deixar abandonar.
+- Ordem proposta, cada etapa jogável [O]: 1) sair da vila, ouvir uma pista, achar um lugar escondido, inventário pequeno (5 min); 2) cavalo; 3) animais e armas; 4) acampamento e base; 5) navio e segunda ilha. Cada etapa: ele joga e o Felipe pode testar.
+
+## Etapa 1: primeira descoberta (montada 2026-12-10) [O]
+- Spawn agora no porto (430,-135), virado para a árvore gigante; posição antiga no atributo `PosAnterior` do SpawnLocation (fazenda).
+- `workspace.Bau_Arvore`, `ReplicatedStorage.Itens`, `Remotes.Inventario`, `ServerScriptService.Inventario`, `StarterPlayerScripts.InventarioUI`. Itens só valem na sessão (não salvam ainda).
+- Caminho porto ao baú: 569 studs. O jogo desliga o nado de propósito (`SemNadar`): religar quando chegar o mar.
+- Baú e bolsa v2 [O 2026-12-10]: modelos 101804991002549 (corpo) e 99757086385693 (tampa), atlas 74167389708133, som 74585393160980, faísca 88103116844317 (grupo). Cena em `InventarioUI`; v1 no `ServerStorage.Arquivo_Ilha0`. Modelo GLB entra virado 180° no Y.
+
+## História, dia 1 (ideia do Samuel) [S 2026-12-10]
+1. Chega na ilha (menu e cena no futuro) e conhece o velho, dono do galpão, que oferece dormir lá.
+2. Galpão trancado. Chaves num baú na casa do velho, também trancado.
+3. O neto brincou com a chave do baú, perdeu na floresta e aponta a direção. Chave no chão, segurar T.
+4. Anoitece, barulho no caminho de volta, ele vai por outro lado e chega no acampamento; tira o machado do tronco e usa contra o que estiver na frente.
+5. Velho abre o baú (some em fade) e o galpão; o cavalo pula nele; cama no 2º andar; fim do dia 1.
+- Dia 2 (resumo dele): buscar feno na fazenda.
+- Diálogo [O 2026-12-10]: `workspace.NPCs.Velho` (dummy R6 provisório), `ReplicatedStorage.Dialogos`, `DialogoUI`, `ServerScriptService.Historia` (atributo `Etapa`). Voz: ruído soprado soa como explosão; usar só voz contínua (`vault\jogo-ilha1\velho\gerar_fala_v3.py`).
+- Voz do velho [O 2026-12-10]: "hmm" da biblioteca de áudio do Roblox (ids em `Dialogos.voz`), sem upload. Exceção ao "nada pronto", pedida por ele nesta voz [S 2026-12-10].
+
+## NPCs com vida (mais pra frente) [S 2026-12-10]
+- Todo NPC sempre fazendo algo, livre no mapa mas preso a uma rotina, variando de leve.
+- Quem terminou a quest 100% vê o velho na casa dele ou na varanda.
+- Falta salvar o progresso entre sessões (hoje `Etapa` zera ao sair) [O].
+- Caminhada atual [O]: `StarterPlayerScripts.VelhoAnda`, pontos fixos até a porta, só na tela de cada jogador.
+
+## Velho: como está (2026-12-10) [O]
+- Vestido no jogo: barba 89173637370183, chapéu 103372315148364, bengala 95067169137938, camisa 79230960754717, calça 138426368129017, rosto 75695124576833. Cópia sem roupa em `Arquivo_Ilha0.Velho_sem_roupa`.
+- `VelhoAnda`: caminho contorna os varais da carroça; ele para a 16, traz o jogador a 28 (só com `Etapa` 1), chama com "hmm" e balão.
+- Casa do velho: `Casa_1_2_pequenaA` (385,..,-120), a da cerca em frente ao galpão.
+- Não há `PlayerModule` nos PlayerScripts dele: nunca esperar por ele (travou o script no teste).
+
+## Casa do velho (2026-12-10) [O]
+- `Casa_1_2_pequenaA.CasaVelho_Interior`: porta aberta, camas dele e do neto, mesa, lareira. Originais (casa fechada, baú na floresta) em `Arquivo_Ilha0`.
+- Baú em (375.4,8.35,-120), atributo `Base`; trancado até o jogador ter `TemChaveBau`.
+- Neto [O]: `workspace.NPCs.Neto` (R6 em 0.68, pirata: camisa, calça, rosto, cabelo, chapéu, tapa-olho, espada), `NetoBrinca`, nós `n_*`; `Etapa` 3 = sabe onde está a chave (árvore gigante).
+- Chave do baú [O]: `ChaveFloresta`, remoto `PegarChave`, `Etapa` 4 = tem a chave. Etapa 5 = velho leva até em casa; 6 = baú aberto e sumido, chave do galpão. Drama da volta pronto (`DramaVolta`, `Etapa` 4, `Acampamento_2_1`; velho de lampião na saída da mata). Próximo: cavalo, cama.
+- Galpão [O]: `Galpao_Interior` e `PortaGalpao` (abre com `Etapa`>=6, segurar T); originais em `Arquivo_Ilha0`. Árvores nossas desde 10/12: `ArvoresMoldes` (7 espécies x 5), `LODFloresta` sorteia por posição; arvorezona = `Malha` + `Colisao`; folhas e casca com textura nossa; regiões em `FlorestaEspecies`. Falta: cavalo, fim do dia, salvar.
