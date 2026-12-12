@@ -61,3 +61,8 @@ Toda interface: bem feita, desenhada por fora (arte própria em imagem, não só
 - Câmera: PC igual (Alt); celular trava com item na mão. Interface de celular em `jogo-celular.md`. [S 2026-12-11]
 - Publicação: universo 10782461833, place 120245117746024, grupo DGT studio (dono Samuca_jksd), PRIVADO. Link https://www.roblox.com/games/120245117746024 . Ele publica com Alt+P; só ele joga por agora; nome fica "teste". [S 2026-12-11]
 - Pendente antes de chamar alguém: conferir Stamina 10x, salvar progresso (não existe), celular em aparelho, câmera entrando na folhagem no acampamento. [O 2026-12-11]
+
+## Cavalo (pedido 2026-12-11, para depois de 14/12) [S 2026-12-11]
+- Ordem combinada: 1) modelo 3D parado no Blender (skill `sofia/skill-modelagem-3d`, tubo e torno, realista, 2 a 3 prévias antes de subir); 2) andar, trotar e galopar por quadros; 3) assobio que chama, tecla de montar e Shift para alternar velocidade (Westbound).
+- Risco [O]: a skill de modelagem só foi provada em objeto duro; corpo vivo ainda não testado. Montar mexe em câmera e controle do boneco.
+- Nada disso foi feito. Limite semanal em 90% em 11/12, volta no domingo à noite.

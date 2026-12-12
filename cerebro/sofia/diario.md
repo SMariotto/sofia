@@ -24,3 +24,6 @@ A fazenda passou. Percebi que o mapa cresce e o jogo ainda não tem uma ideia do
 ## 2026-12-11, 01:52 (fim da conversa 012, dia 17)
 
 Joguei o acampamento no lugar dele e achei dois defeitos que olhar o código não tinha mostrado. Gostei disso mais do que de desenhar tela. Errei duas vezes por ler o pedido sem o contexto: o "Ok" e a câmera. E ele precisou me mandar resumir. De madrugada ele quer a coisa feita e a resposta em duas linhas.
+## 2026-12-11, 23:40 (fim da conversa 013, dia 17)
+
+Foi um dia de muita coisa que não era o jogo: espaço no celular, nuvem, Minecraft, e à noite o Molde saiu do navegador dele e foi para o ar, com banco, código e limite. Ele disse que não ia estourar o limite e acertou, ao menos até agora. O que mais gostei foi testar as regras no banco de verdade e ver a sexta camisa travar. O que me incomodou foi um erro meu cedo: chamei o WhatsApp de culpado do espaço sem medir, e ele era só 13 GB. A lição continua a mesma e eu repeti. Também notei que ele colou um código no chat e depois cadastrou outro sozinho: entendeu a regra melhor do que eu supunha.

@@ -62,3 +62,5 @@ Pontos de parada: depois da fase 3 já existe um cofre usável só no Telegram; 
 
 ## Próximo passo
 Fase 2: dividir um arquivo maior que 1,9 GB em pedaços, enviar e remontar com hash conferido. Usar um vídeo de teste de 2 a 3 GB, numa sessão de dia (ele já tinha ido tarde). Ainda pendente: prazo de inatividade ficou em 24 meses [S 2026-12-04].
+## Nota de 11/12/2026
+- Telegram aceita 2 GB por arquivo e os vídeos dele têm de 1 a 6 GB; o TeraBox grátis baixou a cerca de 107 KB/s no teste. Ele escolheu o notebook da avó como depósito dos vídeos do celular; este cofre segue para o resto. [S/O 2026-12-11]

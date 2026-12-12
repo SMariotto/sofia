@@ -29,3 +29,5 @@
 - Deixa a conversa aberta por dias; esquecer o servidor da câmera ligado deu porta ocupada [O 2026-12-03]
 - Pede troca de modelo e esforço no meio do trabalho quando a tarefa pesa ("agora você está com Opus 5.5 no esforço alto") [O 2026-12-02]
 - Pergunta direta pede resposta direta: me cortou com "Calma, resume respondendo oq eu perguntei" quando respondi comprido [O 2026-12-11]
+- Quando uma tarefa de vários passos pesa ("não tenho cabeça pra isso"), ele troca pela solução local mais simples: parou a nuvem e copiou tudo para o notebook da avó [O 2026-12-11]
+- Escolhe o caminho mais completo mesmo com o limite de tokens quase no fim (Supabase às 23h, com 93%) e aposta que dá; foi certo desta vez [O 2026-12-11]

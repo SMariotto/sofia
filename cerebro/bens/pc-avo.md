@@ -12,3 +12,4 @@
 - Segundo pente de RAM melhoraria o vídeo integrado (canal duplo). [D 2026-11-29]
 - Pendrives: Cruzer Blade 64 GB = F: samuel (com dados dele, 45,8 GB livres); Cruzer Blade vermelho 16 GB = G: MARIOTTO (vazio, para o Mint); prateado 16 GB = D: PROVA com pasta de videoaulas + E: RUFUS_BOOT (não mexer). [S 2026-11-29]
 - Ordem: baixar Mint em linuxmint.com, gravar no G: com Rufus (GPT, UEFI), salvar arquivos da avó no F:, trocar SATA para AHCI, instalar. [D 2026-11-29]
+- Em 11/12/2026 o notebook da avó (160 GB livres) virou depósito dos vídeos do celular, que só existem lá e no celular. Instalar o Mint nesse disco apagaria a cópia: conflito com o plano do Mint. [S/D 2026-12-11]

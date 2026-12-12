@@ -24,3 +24,10 @@
 
 ## Próximo passo
 Ele abrir a v5, dizer o que aprovou e o que quer mudar; aí a jaqueta.
+## Versão web (11/12/2026, conversa 013)
+- No ar: https://molde-pds.vercel.app (conta Vercel dele, Hobby, projeto molde-pds). Código: repo privado `SMariotto/molde-pds`; cópia de trabalho em `vault\molde-pe-de-sapo-web\` e a pasta do repo em `C:\molde-pds` (fora do C:\sofia, para não aninhar repositórios). Para publicar: o `index.html` vai para lá e ele roda `git add`, `git commit`, `git push`; a Vercel publica sozinha. Eu não consigo dar push daqui.
+- Banco: Supabase, org `pds`, projeto `molde-pds` (São Paulo). A página usa só a chave pública (publishable); nenhuma chave secreta em lugar nenhum. As regras ficam no servidor (funções `salvar_camisa`, `apagar_camisa`, `verificar_codigo`): modelos oficiais só leitura; apagar só marca como apagado e guarda a versão no histórico; apagar e editar oficial exige o código do dono (3 cliques em Excluir modelo); 5 camisas novas a cada 30 min no total; cada pessoa só edita o que criou; 5 códigos errados travam 15 min. O código ele cadastrou e trocou sozinho; nunca guardei.
+- Oficiais agora (backup de 11/12, 23:08): Felipe, Original, Matheus, Samuel. Os antigos (Titular, Reserva, Camisa III e cópia) seguem em `vault\molde-pe-de-sapo\designs\`. Backups dele em `C:\Users\Samuel\Pictures\camisas-pds\`.
+- Editor novo: seção "Ordem das camadas" (12 camadas, setas; padrão igual ao antigo) e botões "Baixar todos os modelos" e "Restaurar de um backup".
+- Limites: o plano grátis do Supabase pausa o projeto após cerca de 1 semana sem uso e não tem backup automático. Testei no navegador automático, não no Brave dele.
+- Pendente: escudo, texto e número ainda são uma camada só; modelos que ele criou no navegador antes não estão no banco (subir com Restaurar, conta no limite de 5); quem dos amigos pode criar camisas não foi discutido.

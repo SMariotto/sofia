@@ -38,3 +38,6 @@
 - (2026-12-09) O guincho do celeiro: o que te incomodou nele?
 - (2026-12-11) O que é a mochila nova da tecla ' que você falou que vai explicar?
 - (2026-12-11) Seu amigo que vai testar o jogo joga no celular ou no PC?
+- (2026-12-11) Os vídeos copiados no notebook da sua avó abrem direito? Conferiu alguns antes de apagar do celular?
+- (2026-12-11) Quais dos amigos vão poder criar camisas no site, e quais só olhar?
+- (2026-12-11) Qual das 4 camisas (Felipe, Original, Matheus, Samuel) é a titular de verdade para mandar fabricar?

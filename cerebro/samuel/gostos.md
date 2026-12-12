@@ -16,3 +16,4 @@
 - Não gostou do som de transição que eu sintetizei ("horrível"); gostou da versão com voz lenta a 0,8x, fade out e salto de tempo [S 2026-12-06]
 - Gosta de pintura em VR (Painting VR) e quer um jogo de pintura com as mãos no PC [S 2026-12-06]
 - Em cenário de jogo gosta de simetria natural: equilibrado sem ficar perfeito nem jogado torto. [S 2026-12-10]
+- Joga Minecraft pelo TLauncher, com mods e shaders; o Minecraft em Rust (Horizon) não serve, então desistiu [S 2026-12-11]
