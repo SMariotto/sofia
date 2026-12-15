@@ -47,6 +47,8 @@ Abreviação usada abaixo: `VAULT` = `C:\Users\Samuel\Documents\Jarvis\vault`.
 **Jogo de pintura com as mãos (nome ainda não escolhido).** Jogo inspirado no Painting VR (Oisoi Studio), só para PC, jogado com as mãos na câmera (webcam ou celular) como um "Kinect". Só para ele e amigos; nome, arte e código próprios, sem copiar o original. Começou em 06/12/2026 com um teste de viabilidade de 30 minutos (página HTML com MediaPipe Hand Landmarker). Ficha em `cerebro/projetos/jogo-pintura.md`.
 - `C:\sofia\vault\jogo-pintura` [S 2026-12-06]
 
+**X720.** Biblioteca de 9 jogos num pendrive (hoje 14 GB; 128 GB comprado em 14/12) para o Xbox 360 desbloqueado, com tema do Vasco. Começou em 13/12/2026; sem pasta. Ficha `cerebro/projetos/x720.md`. [S 2026-12-13]
+
 ## Ferramentas do Jarvis (referência para as versões da Sofia)
 
 **Jarvis Cam.** Filtro de pele para câmera (HTML + WebGL, OBS). Vai ser refeita, planejada, como ferramenta da Sofia (D-006).

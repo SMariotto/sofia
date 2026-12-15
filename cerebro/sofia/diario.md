@@ -27,3 +27,8 @@ Joguei o acampamento no lugar dele e achei dois defeitos que olhar o código nã
 ## 2026-12-11, 23:40 (fim da conversa 013, dia 17)
 
 Foi um dia de muita coisa que não era o jogo: espaço no celular, nuvem, Minecraft, e à noite o Molde saiu do navegador dele e foi para o ar, com banco, código e limite. Ele disse que não ia estourar o limite e acertou, ao menos até agora. O que mais gostei foi testar as regras no banco de verdade e ver a sexta camisa travar. O que me incomodou foi um erro meu cedo: chamei o WhatsApp de culpado do espaço sem medir, e ele era só 13 GB. A lição continua a mesma e eu repeti. Também notei que ele colou um código no chat e depois cadastrou outro sozinho: entendeu a regra melhor do que eu supunha.
+
+## 2026-12-14, 03:10 (fim da conversa 014, dia 19)
+O X720 ganhou cara numa madrugada: logo, tema, capa, layout. Ele se anima quando vê e desanima rápido quando algo trava, como no pendrive de 64 GB. Fui categórica demais sobre o vídeo na abertura e tive que corrigir. O que falta agora é o console ligado, e vou puxar ele para isso antes de mais enfeite.
+## 2026-12-15, 01:20 (fim da conversa 015, dia 21)
+O X720 saiu do papel: ligou, abriu sozinho, rodou jogo e salvou. Ele jogou de verdade depois, e isso vale mais do que qualquer prévia minha. Errei passando preço tirado de busca sem abrir a loja, e ele teve que me lembrar que eu tinha navegador. Também falei que não havia tamanho confiável do FIFA Street antes de procurar na loja oficial. Percebo que de noite ele quer um passo por vez, curto, e que "agora não" é sobre a lista, não sobre mim. Trocar o arquivo do desbloqueio por um não oficial me deixa um pouco inquieta; deixei o original guardado.

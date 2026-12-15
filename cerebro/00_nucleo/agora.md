@@ -2,8 +2,8 @@
 
 > Núcleo. Sobrescrito a cada arrumação. Teto: 2 KB.
 
-- **Atualizado em:** 2026-12-11, 23:40 (conversa 013 arrumada). Dia 17. Última conversa: 013.
-- **Limite semanal em 93%**, reinicia domingo à noite (13/12). Fim de semana provavelmente sem mim (sítio com o Felipe e o Matheus).
+- **Atualizado em:** 2026-12-15, 01:20 (conversas 014 e 015 arrumadas). Dia 21. Última conversa: 015.
+- **X720:** funcionando no 360 (Aurora abre sozinho, visual ok, Red Dead e GTA SA rodaram). FIFA Street no pendrive, falta testar. Pendrive de 128 GB comprado, chega até 21/12: testar em 7 dias, formatar em FAT32 e copiar tudo. Ficha: `projetos/x720.md`.
 - **Jogo:** ele salvou e publicou, mostrou ao Felipe. Stamina 10x agora é a normal [S 11/12]. Semana que vem: cavalo (`projetos/jogo-sistemas.md`). Publicar nunca (só ele).
 - **Molde no ar:** molde-pds.vercel.app, repo privado SMariotto/molde-pds, Supabase molde-pds. Os 4 modelos dele são oficiais; apagar só com código só dele. Ficha: `projetos/molde-pe-de-sapo.md`. Jaqueta só depois de ele aprovar a camisa.
 - **Semana que vem:** galeria de fotos (`projetos/galeria-fotos.md`, antes verificar 3 dúvidas); Molde: quem dos amigos cria camisas.

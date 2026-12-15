@@ -17,3 +17,5 @@
 - Gosta de pintura em VR (Painting VR) e quer um jogo de pintura com as mãos no PC [S 2026-12-06]
 - Em cenário de jogo gosta de simetria natural: equilibrado sem ficar perfeito nem jogado torto. [S 2026-12-10]
 - Joga Minecraft pelo TLauncher, com mods e shaders; o Minecraft em Rust (Horizon) não serve, então desistiu [S 2026-12-11]
+- Em tema de tela gosta de fundo claro e visível, transparência, movimento contínuo e estilo Frutiger Aero; não gostou de bolhas [S 2026-12-14]
+- Gosta de escolher ele mesmo as capas, "a mais bonita" [S 2026-12-15]

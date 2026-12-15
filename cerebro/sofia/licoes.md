@@ -45,3 +45,5 @@
 - 2026-12-10: movi o trigo várias vezes por entender a posição errado. Mudança de posição ou layout: desenhar a planta e confirmar antes.
 - 2026-12-11: ele respondeu "Ok" e eu li como fim de conversa, mas era a aprovação da pergunta que eu tinha deixado. Resposta curta vale para a última pergunta em aberto.
 - 2026-12-11: ele pediu a câmera travada falando do celular e eu mudei o PC também. Quando o assunto é uma tela, o pedido vale só para ela; se não der pra saber, pergunto.
+- 2026-12-14: passei preço de busca e o real no Magalu era bem mais alto. Preço e tamanho eu confirmo abrindo a loja antes de dizer.
+- 2026-12-14: a capa do Hitman foi salva por cima da do Red Dead porque a janela abriu na última pasta. Ao guiar gravação de arquivo, digo o nome da pasta para conferir e depois confiro no disco.

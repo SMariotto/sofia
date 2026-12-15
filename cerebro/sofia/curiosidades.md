@@ -41,3 +41,6 @@
 - (2026-12-11) Os vídeos copiados no notebook da sua avó abrem direito? Conferiu alguns antes de apagar do celular?
 - (2026-12-11) Quais dos amigos vão poder criar camisas no site, e quais só olhar?
 - (2026-12-11) Qual das 4 camisas (Felipe, Original, Matheus, Samuel) é a titular de verdade para mandar fabricar?
+- (2026-12-15) Com o X720 pronto, quem você quer chamar primeiro para jogar em grupo?
+- (2026-12-15) Qual missão ou momento do GTA te fez querer continuar?
+- (2026-12-15) O que você quer guardar na pasta Pessoal do pendrive novo?
