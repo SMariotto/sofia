@@ -48,3 +48,4 @@ Colar pela área de transferência não funcionou. O que funcionou, pelo Brave c
 ## Estado final de 2026-12-16, 23:38 [S/O]
 - Ele vai apagar a conversa 016; esta ficha, o artefato "Camisas NoCorre" e a sacola dele no Brave guardam tudo. Depois do WhatsApp da NoCorre (00:30) ninguém conferiu se a loja respondeu. Nada foi enviado aos amigos, nada foi pago, nenhum Pix.
 - O relógio do PEX (pagar até 13h de 17/12 para chegar até 19/12) é pressão de venda. Pix dos amigos só depois da resposta da NoCorre e com tamanhos reais.
+- Backup dos 31 registros do artefato (modelo, preço falado, preço do site, taxa, link, Pix) em `projetos/camisas-nocorre-dados.md` [2026-12-17].
