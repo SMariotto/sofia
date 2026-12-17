@@ -44,3 +44,9 @@
 - (2026-12-15) Com o X720 pronto, quem você quer chamar primeiro para jogar em grupo?
 - (2026-12-15) Qual missão ou momento do GTA te fez querer continuar?
 - (2026-12-15) O que você quer guardar na pasta Pessoal do pendrive novo?
+- (2026-12-16) Quanto você quer ganhar por camisa: um valor fixo por peça ou uma porcentagem? E vai contar aos amigos?
+- (2026-12-16) A Glaucia achou o e-mail da AES e conseguiu entrar no painel? O que apareceu de saldo?
+- (2026-12-16) Qual camisa você vai pegar para você (Vasco, Barça ou outra), e quantas?
+- (2026-12-16) Você joga Shinobi Origins com os amigos ou sozinho? O kit Itochi + Golden Sand foi pensado para PvP ou para progredir?
+- (2026-12-16) O chakra aguentou o kit na primeira luta (Itochi, Golden Sand, Lightning e Earth)? Se faltou, o Earth sai pelo Wind?
+- (2026-12-16) A NoCorre respondeu sobre CNPJ, nota e o frete PEX? E quando você vai perguntar o tamanho aos amigos?

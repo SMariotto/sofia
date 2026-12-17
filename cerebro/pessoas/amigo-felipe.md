@@ -9,3 +9,4 @@
 - Projetos em comum: Argon Studio, Pé de Sapo FC, Pro Clubs
   - Aprendeu a usar o formulário BRIEF e o painel em 27/11 [S 2026-11-27]
 - 10/12/2026: jogaram FIFA e o Samuel mostrou o jogo do Roblox (do começo da sessão e depois da grande atualização); o Felipe não acreditava que foi feito em um dia. Possível sítio no fim de semana com o Felipe e o Matheus. [S 2026-12-11]
+- Camisas (14 a 16/12/2026): mostrou 10 modelos tailandesa de R$ 75 a 160; achou caro nas retrô, precisa da mãe e não sabe se deixa; ainda não confirmou. Ficha `projetos/camisas-nocorre.md` [S 2026-12-15]

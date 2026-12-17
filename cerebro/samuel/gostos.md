@@ -19,3 +19,5 @@
 - Joga Minecraft pelo TLauncher, com mods e shaders; o Minecraft em Rust (Horizon) não serve, então desistiu [S 2026-12-11]
 - Em tema de tela gosta de fundo claro e visível, transparência, movimento contínuo e estilo Frutiger Aero; não gostou de bolhas [S 2026-12-14]
 - Gosta de escolher ele mesmo as capas, "a mais bonita" [S 2026-12-15]
+- Joga Shinobi Origins [RELEASE] no Roblox; montou Akuma Itochi + Golden Sand, Lightning + Earth (ver `projetos/shinobi-origins.md`) [S/O 2026-12-16]
+- Gosta de arriscar spins quando a chance é boa e para sozinho no ponto que escolheu, depois de ouvir o conselho [O 2026-12-16]

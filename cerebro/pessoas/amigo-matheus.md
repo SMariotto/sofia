@@ -8,3 +8,4 @@
   - Na call de 26/11 não jogou o Pro Clubs, pelo que o Samuel acha porque não podia [S 2026-11-27]
 - Projetos em comum: Argon Studio, Pé de Sapo FC
   - Aprendeu a usar o formulário BRIEF e o painel em 27/11 e vai fazer a ligação com a pizzaria em 28/11 [S 2026-11-27]
+- Camisas (14 a 16/12/2026): quer cerca de 2 (Milan, Real Madrid, Portugal CR7, São Paulo preta, de R$ 70 a 140); só tem o dinheiro de Natal na semana que vem. Ficha `projetos/camisas-nocorre.md` [S 2026-12-15]
